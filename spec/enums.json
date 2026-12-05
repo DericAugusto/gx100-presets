@@ -1,0 +1,152 @@
+{
+  "enums": {
+    "AIRD PREAMP.TYPE": [
+      "TRANSPARENT",
+      "NATURAL",
+      "BOUTIQUE",
+      "SUPREME",
+      "MAXIMUM",
+      "JUGGERNAUT",
+      "X-CRUNCH",
+      "X-HI GAIN",
+      "X-MODDED",
+      "JC-120",
+      "TWIN COMBO",
+      "DELUXE COMBO",
+      "TWEED COMBO",
+      "DIAMOND AMP",
+      "BRIT STACK",
+      "RECTI STACK",
+      "MATCH COMBO",
+      "BG COMBO",
+      "ORNG STACK",
+      "BGNR UB METAL",
+      "X-ULTRA",
+      "X-OPTIMA",
+      "X-TITAN"
+    ],
+    "AIRD PREAMP.SP TYPE": [
+      "OFF",
+      "ORIGINAL",
+      "1x8\"",
+      "1x10\"",
+      "1x12\"",
+      "2x12\"",
+      "4x10\"",
+      "4x12\"",
+      "8x12\"",
+      "B1x15\"",
+      "B1x18\"",
+      "B2x15\"",
+      "B4x10\"",
+      "B8x10\"",
+      "USER1",
+      "USER2",
+      "USER3",
+      "USER4",
+      "USER5",
+      "USER6",
+      "USER7",
+      "USER8",
+      "USER9",
+      "USER10",
+      "USER11",
+      "USER12",
+      "USER13",
+      "USER14",
+      "USER15",
+      "USER16"
+    ],
+    "AIRD PREAMP.MIC TYPE": [
+      "DYN57",
+      "DYN421",
+      "CND451",
+      "CND87",
+      "RBN121",
+      "BLEND A",
+      "BLEND B",
+      "BLEND C",
+      "FLAT"
+    ],
+    "COMPRESSOR.TYPE": [
+      "BOSS COMP",
+      "D-COMP",
+      "ORANGE"
+    ],
+    "BOOSTER.TYPE": [
+      "MID BOOST",
+      "CLEAN BOOST",
+      "TREBLE BOOST"
+    ],
+    "OVERDRIVE.TYPE": [
+      "NATURAL OD",
+      "WARM OD",
+      "BLUES OD",
+      "OD-1",
+      "SD-1",
+      "CRUNCH",
+      "T-SCREAM",
+      "TURBO OD",
+      "CENTA OD"
+    ],
+    "DISTORTION.TYPE": [
+      "DIST",
+      "DS-1",
+      "A-DIST",
+      "FAT DS",
+      "LEAD DS",
+      "RAT",
+      "GUV DS",
+      "DIST+"
+    ],
+    "METAL DISTORTION.TYPE": [
+      "METAL DS",
+      "METAL ZONE",
+      "HM-2",
+      "METAL CORE"
+    ],
+    "FUZZ.TYPE": [
+      "OCT FUZZ",
+      "'60S FUZZ",
+      "MUFF FUZZ"
+    ],
+    "ANALOG DELAY.TYPE": [
+      "MONO",
+      "DIR/EFX"
+    ],
+    "REVERB.TYPE": [
+      "HALL S",
+      "HALL M",
+      "PLATE",
+      "ROOM",
+      "STUDIO"
+    ],
+    "WAH.WAH TYPE": [
+      "CRY WAH",
+      "VO WAH",
+      "FAT WAH",
+      "LIGHT WAH",
+      "7STRING WAH",
+      "RESO WAH"
+    ],
+    "CHORUS.TYPE": [
+      "MONO",
+      "DIR/EFX",
+      "STEREO",
+      "DUAL"
+    ]
+  },
+  "raw_notes": {
+    "REVERB.TIME": "tenths of a second (15 = 1.5 s)",
+    "PARAMETRIC EQ.LOW-MID FREQ": "index (16 = 800 Hz)",
+    "PARAMETRIC EQ.HIGH-MID FREQ": "index (20 = 2.00 kHz)",
+    "PARAMETRIC EQ.LOW CUT": "index (7 = 80.0 Hz)",
+    "PARAMETRIC EQ.HIGH CUT": "index (26 = 8.00 kHz)",
+    "ANALOG DELAY.HIGH CUT": "index (24 = 5.00 kHz)",
+    "REVERB.LOW CUT": "index (10 = 160 Hz)",
+    "REVERB.HIGH CUT": "index (9 = 5.00 kHz; list differs from DELAY HIGH CUT)",
+    "AIRD PREAMP.MIC DISTANCE": "index (0 = SHORT)",
+    "AIRD PREAMP.MIC POSITION": "centimetres (5 = 5 cm)",
+    "AIRD PREAMP.GAIN SW": "0 LOW, 1 MIDDLE, 2 HIGH (inferred)"
+  }
+}

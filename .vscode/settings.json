@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "*.tsl": "json"
+  },
+  "files.readonlyInclude": {
+    "backups/**": true
+  },
+  "editor.maxTokenizationLineLength": 100000,
+  "json.maxItemsComputed": 20000
+}

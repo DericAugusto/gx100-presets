@@ -1,0 +1,229 @@
+"""Generate the machine-readable GX-100 specification files in ``spec/``.
+
+Sources (see docs/sources.md):
+  * Roland GX-100 Parameter Guide v2.00, "TARGET list": order of parameters per effect.
+  * Roland GX-100 MIDI Implementation v2.00: effect type ids (0-82), block layout.
+  * Verified against a real BOSS TONE STUDIO backup (see docs/verification.md).
+
+Run: ``python tools/make_spec.py`` from the repository root.
+"""
+import json
+import pathlib
+
+SPEC_DIR = pathlib.Path(__file__).resolve().parent.parent / "spec"
+
+# Effect type id (byte 0 of a fxItem block) -> name, from the MIDI implementation.
+FX_TYPES = {
+  0: "AC GUITAR SIM", 1: "AC RESONANCE", 2: "AIRD PREAMP", 3: "AIRD BASS PREAMP",
+  4: "CHORUS", 5: "BASS CHORUS", 6: "PRIME CHORUS", 7: "CLASSIC VIBE",
+  8: "COMPRESSOR", 9: "X COMPRESSOR", 10: "X BASS COMP", 11: "DEFRETTER",
+  12: "BASS DEFRETTER", 13: "DELAY", 14: "DELAY PLUS", 15: "ANALOG DELAY",
+  16: "SPACE ECHO", 17: "SHIMMER DELAY", 18: "TWIST", 19: "WARP",
+  20: "PARAMETRIC EQ", 21: "GRAPHIC EQ", 22: "FLANGER", 23: "BASS FLANGER",
+  24: "PRIME FLANGER", 25: "BASS PRIME FLANGER", 26: "HARMONIST",
+  27: "BASS HARMONIST", 28: "PHRASE LOOP", 29: "DIVIDER", 30: "SPLITTER",
+  31: "MIXER", 32: "NOISE SUPPRESSOR", 33: "OCTAVE", 34: "POLY OCTAVE",
+  35: "BASS OCTAVE", 36: "BOOSTER", 37: "OVERDRIVE", 38: "BASS OVERDRIVE",
+  39: "DISTORTION", 40: "BASS DISTORTION", 41: "FUZZ", 42: "BASS FUZZ",
+  43: "X OVERDRIVE", 44: "X BASS OVERDRIVE", 45: "X DISTORTION", 46: "METAL DISTORTION",
+  47: "BASS METAL DISTORTION", 48: "OVERTONE", 49: "PAN", 50: "FOOT VOLUME",
+  51: "PEDAL BEND", 52: "BASS PEDAL BEND", 53: "WAH", 54: "BASS WAH",
+  55: "PHASER", 56: "BASS PHASER", 57: "PRIME PHASER", 58: "PRIME BASS PHASER",
+  59: "SCRIPT PHASER", 60: "PITCH SHIFTER", 61: "BASS PITCH SHIFTER", 62: "REVERB",
+  63: "REVERB PLUS", 64: "SHIMMER REVERB", 65: "TERA ECHO", 66: "RING MODULATOR",
+  67: "ROTARY", 68: "S-BEND", 69: "BASS S-BEND", 70: "SLOW GEAR",
+  71: "BASS SLOW GEAR", 72: "TOUCH WAH", 73: "BASS TOUCH WAH", 74: "TREMOLO",
+  75: "VIBRATO", 76: "PRIME VIBRATO", 77: "SEND/RETURN", 78: "SLICER",
+  79: "HUMANIZER", 80: "FEEDBACKER", 81: "SITAR SIM",
+  82: "AUTO WAH",
+}
+
+_SOLO = "SOLO SW, SOLO LEVEL"
+_HR = ", ".join(f"HR{v}: {n}" for v in (1, 2) for n in
+                ("C", "D3", "D", "E3", "E", "F", "F#", "G", "A3", "A", "B3", "B"))
+_CH = "RATE, DEPTH, EFFECT LEVEL, PRE-DELAY, WAVEFORM, LOW CUT, HIGH CUT"
+_CH_DUAL = ", ".join(f"{c}: {p.strip()}" for c in (1, 2) for p in
+                     ("RATE,DEPTH,EFFECT LEVEL,PRE-DELAY,WAVEFORM,LOW CUT,HIGH CUT").split(","))
+
+# Slot order of each guitar effect (TARGET list order, ON/OFF removed).
+# Slot n of a fxItem block = n-th name. Value status is tracked in VERIFIED below.
+SLOTS = {
+  "COMPRESSOR": "TYPE, SUSTAIN, ATTACK, LEVEL, TONE, DIRECT MIX",
+  "X COMPRESSOR": "ATTACK, LEVEL, TONE, RATIO, DIRECT MIX, SUSTAIN",
+  "BOOSTER": f"TYPE, BOOST, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "OVERDRIVE": f"TYPE, DRIVE, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "X OVERDRIVE": f"DRIVE, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "DISTORTION": f"TYPE, DIST, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "X DISTORTION": f"DRIVE, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "METAL DISTORTION": f"TYPE, DIST, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "FUZZ": f"TYPE, FUZZ, TONE, EFFECT LEVEL, BOTTOM, DIRECT MIX, {_SOLO}",
+  "AIRD PREAMP": ("TYPE, GAIN, LEVEL, BASS, MIDDLE, TREBLE, PRESENCE, GAIN SW, SOLO SW, "
+                  "SOLO LEVEL, BRIGHT SW, SAG, RESONANCE, DIRECT MIX, SP TYPE, MIC TYPE, "
+                  "MIC DISTANCE, MIC POSITION, MIC LEVEL"),
+  "PARAMETRIC EQ": ("LOW GAIN, HIGH GAIN, LEVEL, LOW-MID FREQ, LOW-MID Q, LOW-MID GAIN, "
+                    "HIGH-MID FREQ, HIGH-MID Q, HIGH-MID GAIN, LOW CUT, HIGH CUT"),
+  "GRAPHIC EQ": "31.5 Hz, 63 Hz, 125 Hz, 250 Hz, 500 Hz, 1 kHz, 2 kHz, 4 kHz, 8 kHz, 16 kHz, LEVEL",
+  "CHORUS": f"TYPE, DIRECT LEVEL, {_CH}, {_CH_DUAL}, OUTPUT MODE",
+  "PRIME CHORUS": f"{_CH}, SWEETNESS, BELL, OUTPUT MODE",
+  "FLANGER": "RATE, DEPTH, RESONANCE, MANUAL, STEP RATE, LOW CUT, EFFECT LEVEL, DIRECT MIX",
+  "PRIME FLANGER": ("RATE, DEPTH, RESONANCE, MANUAL, TURBO, WAVEFORM, STEP RATE, SEPARATION, "
+                    "EFFECT LEVEL, LOW DAMP, HIGH DAMP, DIRECT MIX, LOW CUT, HIGH CUT"),
+  "PHASER": "STAGE, RATE, DEPTH, RESONANCE, MANUAL, STEP RATE, EFFECT LEVEL, DIRECT MIX",
+  "SCRIPT PHASER": "RATE, DEPTH, EFFECT LEVEL, DIRECT MIX",
+  "PRIME PHASER": ("STAGE, RATE, DEPTH, RESONANCE, MANUAL, WAVEFORM, STEP RATE, BI-PHASE, "
+                   "SEPARATION, LOW DAMP, HIGH DAMP, LOW CUT, HIGH CUT, EFFECT LEVEL, DIRECT MIX"),
+  "CLASSIC VIBE": "MODE, RATE, DEPTH, EFFECT LEVEL",
+  "ROTARY": ("SPEED SELECT, SLOW RATE, FAST RATE, EFFECT LEVEL, RISE TIME, FALL TIME, "
+             "MIC DISTANCE, ROTOR/HORN, DRIVE, DIRECT MIX"),
+  "VIBRATO": "RATE, DEPTH, TRIGGER, RISE TIME, EFFECT LEVEL",
+  "PRIME VIBRATO": "RATE, DEPTH, COLOR, EFFECT LEVEL, TRIGGER, RISE TIME, DIRECT MIX",
+  "TREMOLO": "RATE, DEPTH, WAVEFORM, EFFECT LEVEL, TRIGGER, RISE TIME, DIRECT MIX",
+  "PAN": "RATE, DEPTH, WAVEFORM, EFFECT LEVEL, DIRECT MIX",
+  "RING MODULATOR": "INTELLIGENT, FREQUENCY, MOD RATE, MOD DEPTH, EFFECT LEVEL, DIRECT MIX",
+  "SLICER": "PATTERN, RATE, TRIGGER, EFFECT LEVEL, ATTACK, DUTY, DIRECT MIX",
+  "HUMANIZER": "MODE, VOWEL1, VOWEL2, SENS, RATE, DEPTH, MANUAL, LEVEL",
+  "PITCH SHIFTER": ("VOICE, DIRECT LEVEL, 1: PITCH, 1: MODE, 1: FINE, 1: PRE-DELAY, 1: LEVEL, "
+                    "1: FEEDBACK, 2: PITCH, 2: MODE, 2: FINE, 2: PRE-DELAY, 2: LEVEL"),
+  "HARMONIST": ("VOICE, 1: HARMONY, 1: LEVEL, 1: PRE-DELAY, 1: FEEDBACK, 2: HARMONY, "
+                f"2: LEVEL, 2: PRE-DELAY, DIRECT LEVEL, {_HR}"),
+  "OVERTONE": "LOWER LEVEL, UPPER LEVEL, UNISON LEVEL, DIRECT LEVEL, DETUNE, OUTPUT MODE, LOW, HIGH",
+  "OCTAVE": "-2 OCT, -1 OCT, DIRECT LEVEL",
+  "POLY OCTAVE": "RANGE, OCTAVE LEVEL, DIRECT LEVEL",
+  "DELAY": "TIME, FEEDBACK, EFFECT LEVEL, DIRECT LEVEL, HIGH CUT, CARRYOVER",
+  "DELAY PLUS": ("TYPE, DIRECT LEVEL, MOD RATE, MOD DEPTH, DUCK SENS, DUCK PRE, DUCK POST, "
+                 "CARRYOVER, TIME, FEEDBACK, EFFECT LEVEL, HIGH CUT, TAP TIME, AUTO TRIGGER, "
+                 "MODE, 1: TYPE, 1: TIME, 1: FEEDBACK, 1: EFFECT LEVEL, 1: HIGH CUT, "
+                 "2: HIGH CUT, 2: TYPE, 2: TIME, 2: FEEDBACK, 2: EFFECT LEVEL"),
+  "ANALOG DELAY": ("TYPE, TIME, FEEDBACK, EFFECT LEVEL, DIRECT LEVEL, HIGH CUT, MOD RATE, "
+                   "MOD DEPTH, DUCK SENS, DUCK PRE, DUCK POST, CARRYOVER"),
+  "SPACE ECHO": ("TIME, FEEDBACK, EFFECT LEVEL, DIRECT LEVEL, HIGH CUT, MOD RATE, MOD DEPTH, "
+                 "DUCK SENS, DUCK PRE, DUCK POST, HEAD, WOW FLUTTER, CARRYOVER"),
+  "SHIMMER DELAY": ("TIME, FEEDBACK, EFFECT LEVEL, DIRECT LEVEL, HIGH CUT, MOD RATE, MOD DEPTH, "
+                    "DUCK SENS, DUCK PRE, DUCK POST, PITCH, PITCH BALANCE, PITCH FEEDBACK, CARRYOVER"),
+  "TERA ECHO": "MODE, SPREAD TIME, FEEDBACK, EFFECT LEVEL, TONE, DIRECT LEVEL, TRIGGER, CARRYOVER",
+  "TWIST": "MODE, TRIGGER, LEVEL, RISE TIME, FALL TIME, FADE TIME, CARRYOVER",
+  "WARP": "TIME, TRIGGER, LEVEL, CARRYOVER",
+  "REVERB": ("TYPE, TIME, PRE-DELAY, EFFECT LEVEL, DENSITY, LOW CUT, HIGH CUT, DIRECT LEVEL, "
+             "CARRYOVER"),
+  "REVERB PLUS": ("TYPE, TIME, TONE, EFFECT LEVEL, DENSITY, PRE-DELAY, LOW CUT, HIGH CUT, "
+                  "LOW DAMP, HIGH DAMP, MOD RATE, MOD DEPTH, DUCK SENS, DUCK PRE, DUCK POST, "
+                  "DIRECT LEVEL, CARRYOVER"),
+  "SHIMMER REVERB": ("TIME, TONE, EFFECT LEVEL, DENSITY, PRE-DELAY, LOW CUT, HIGH CUT, LOW DAMP, "
+                     "HIGH DAMP, MOD RATE, MOD DEPTH, DUCK SENS, DUCK PRE, DUCK POST, "
+                     "DIRECT LEVEL, 1: PITCH, 2: PITCH, 1: LEVEL, 2: LEVEL, CARRYOVER"),
+  "AC GUITAR SIM": "BODY, LOW, HIGH, LEVEL",
+  "AC RESONANCE": "TYPE, RESONANCE, TONE, LEVEL",
+  "FEEDBACKER": ("MODE, TRIGGER, DEPTH, RISE TIME, OCT RISE TIME, FEEDBACK, OCT FEEDBACK, "
+                 "VIB RATE, VIB DEPTH"),
+  "SITAR SIM": "SENS, DEPTH, TONE, EFFECT LEVEL, RESONANCE, BUZZ, DIRECT MIX",
+  "SLOW GEAR": "SENS, RISE TIME, LEVEL",
+  "DEFRETTER": "SENS, DEPTH, TONE, EFFECT LEVEL, ATTACK, RESONANCE, DIRECT MIX",
+  "TOUCH WAH": ("FILTER MODE, POLARITY, SENS, FREQUENCY, RESONANCE, DECAY, EFFECT LEVEL, "
+                "DIRECT MIX"),
+  "AUTO WAH": ("FILTER MODE, RATE, DEPTH, EFFECT LEVEL, FREQUENCY, RESONANCE, WAVEFORM, "
+               "DIRECT MIX"),
+  "S-BEND": "TRIGGER, PITCH, RISE TIME, FALL TIME",
+  "WAH": "WAH TYPE, PEDAL POSITION, PEDAL MIN, PEDAL MAX, EFFECT LEVEL, DIRECT MIX",
+  "PEDAL BEND": "PITCH MIN, PITCH MAX, PEDAL POSITION, EFFECT LEVEL, DIRECT MIX",
+  "FOOT VOLUME": "PEDAL POSITION, VOLUME MIN, VOLUME MAX, CURVE",
+  "NOISE SUPPRESSOR": "THRESHOLD, RELEASE, DETECT",
+  "SEND/RETURN": "MODE, SEND LEVEL, RETURN LEVEL, ADJUST, INVERT",
+  "PHRASE LOOP": "LOOP LEVEL",
+}
+
+# Effects whose slot order was confirmed against a real BOSS TONE STUDIO export
+# (screenshots of memory U50-4 compared byte by byte, see docs/verification.md).
+VERIFIED = ["COMPRESSOR", "X DISTORTION", "AIRD PREAMP", "NOISE SUPPRESSOR",
+            "PARAMETRIC EQ", "ANALOG DELAY", "REVERB"]
+
+# Stored enum values (raw value -> label). Lists are in STORED order, which can
+# differ from the order shown in the Roland manual (see AIRD PREAMP TYPE).
+ENUMS = {
+  "AIRD PREAMP.TYPE": [
+    "TRANSPARENT", "NATURAL", "BOUTIQUE", "SUPREME", "MAXIMUM", "JUGGERNAUT",
+    "X-CRUNCH", "X-HI GAIN", "X-MODDED", "JC-120", "TWIN COMBO", "DELUXE COMBO",
+    "TWEED COMBO", "DIAMOND AMP", "BRIT STACK", "RECTI STACK", "MATCH COMBO",
+    "BG COMBO", "ORNG STACK", "BGNR UB METAL", "X-ULTRA", "X-OPTIMA", "X-TITAN"],
+  "AIRD PREAMP.SP TYPE": [
+    "OFF", "ORIGINAL", '1x8"', '1x10"', '1x12"', '2x12"', '4x10"', '4x12"', '8x12"',
+    'B1x15"', 'B1x18"', 'B2x15"', 'B4x10"', 'B8x10"'] + [f"USER{i}" for i in range(1, 17)],
+  "AIRD PREAMP.MIC TYPE": ["DYN57", "DYN421", "CND451", "CND87", "RBN121",
+                           "BLEND A", "BLEND B", "BLEND C", "FLAT"],
+  "COMPRESSOR.TYPE": ["BOSS COMP", "D-COMP", "ORANGE"],
+  "BOOSTER.TYPE": ["MID BOOST", "CLEAN BOOST", "TREBLE BOOST"],
+  "OVERDRIVE.TYPE": ["NATURAL OD", "WARM OD", "BLUES OD", "OD-1", "SD-1", "CRUNCH",
+                     "T-SCREAM", "TURBO OD", "CENTA OD"],
+  "DISTORTION.TYPE": ["DIST", "DS-1", "A-DIST", "FAT DS", "LEAD DS", "RAT", "GUV DS", "DIST+"],
+  "METAL DISTORTION.TYPE": ["METAL DS", "METAL ZONE", "HM-2", "METAL CORE"],
+  "FUZZ.TYPE": ["OCT FUZZ", "'60S FUZZ", "MUFF FUZZ"],
+  "ANALOG DELAY.TYPE": ["MONO", "DIR/EFX"],
+  "REVERB.TYPE": ["HALL S", "HALL M", "PLATE", "ROOM", "STUDIO"],
+  "WAH.WAH TYPE": ["CRY WAH", "VO WAH", "FAT WAH", "LIGHT WAH", "7STRING WAH", "RESO WAH"],
+  "CHORUS.TYPE": ["MONO", "DIR/EFX", "STEREO", "DUAL"],
+}
+
+# Value meaning for slots whose raw value is not the displayed value.
+# "index" = index into a list not yet extracted; use values seen in real presets.
+RAW_NOTES = {
+  "REVERB.TIME": "tenths of a second (15 = 1.5 s)",
+  "PARAMETRIC EQ.LOW-MID FREQ": "index (16 = 800 Hz)",
+  "PARAMETRIC EQ.HIGH-MID FREQ": "index (20 = 2.00 kHz)",
+  "PARAMETRIC EQ.LOW CUT": "index (7 = 80.0 Hz)",
+  "PARAMETRIC EQ.HIGH CUT": "index (26 = 8.00 kHz)",
+  "ANALOG DELAY.HIGH CUT": "index (24 = 5.00 kHz)",
+  "REVERB.LOW CUT": "index (10 = 160 Hz)",
+  "REVERB.HIGH CUT": "index (9 = 5.00 kHz; list differs from DELAY HIGH CUT)",
+  "AIRD PREAMP.MIC DISTANCE": "index (0 = SHORT)",
+  "AIRD PREAMP.MIC POSITION": "centimetres (5 = 5 cm)",
+  "AIRD PREAMP.GAIN SW": "0 LOW, 1 MIDDLE, 2 HIGH (inferred)",
+}
+
+# Display ranges (min, max) from the Parameter Guide for plain numeric parameters.
+RANGES = {
+  "AIRD PREAMP": {"GAIN": [0, 120], "LEVEL": [0, 100], "BASS": [0, 100], "MIDDLE": [0, 100],
+                  "TREBLE": [0, 100], "PRESENCE": [0, 100], "SAG": [-10, 10],
+                  "RESONANCE": [-10, 10], "DIRECT MIX": [0, 100], "MIC LEVEL": [0, 100],
+                  "SOLO LEVEL": [0, 100]},
+  "COMPRESSOR": {"SUSTAIN": [0, 100], "ATTACK": [0, 100], "LEVEL": [0, 100],
+                 "TONE": [-50, 50], "DIRECT MIX": [0, 100]},
+  "OVERDRIVE": {"DRIVE": [0, 120], "TONE": [-50, 50], "EFFECT LEVEL": [0, 100],
+                "BOTTOM": [-50, 50], "DIRECT MIX": [0, 100], "SOLO LEVEL": [0, 100]},
+  "X DISTORTION": {"DRIVE": [0, 120], "TONE": [-50, 50], "EFFECT LEVEL": [0, 100],
+                   "BOTTOM": [-50, 50], "DIRECT MIX": [0, 100], "SOLO LEVEL": [0, 100]},
+  "ANALOG DELAY": {"TIME": [12, 1210], "FEEDBACK": [0, 100], "EFFECT LEVEL": [0, 120],
+                   "DIRECT LEVEL": [0, 120], "MOD RATE": [0, 100], "MOD DEPTH": [0, 100]},
+  "DELAY": {"TIME": [1, 2010], "FEEDBACK": [0, 100], "EFFECT LEVEL": [0, 120],
+            "DIRECT LEVEL": [0, 100]},
+  "REVERB": {"TIME": [1, 100], "PRE-DELAY": [0, 200], "EFFECT LEVEL": [0, 100],
+             "DENSITY": [1, 10], "DIRECT LEVEL": [0, 100]},
+  "PARAMETRIC EQ": {"LOW GAIN": [-20, 20], "HIGH GAIN": [-20, 20], "LEVEL": [-20, 20],
+                    "LOW-MID GAIN": [-20, 20], "HIGH-MID GAIN": [-20, 20]},
+  "NOISE SUPPRESSOR": {"THRESHOLD": [0, 100], "RELEASE": [0, 100]},
+}
+RANGES["X OVERDRIVE"] = RANGES["X DISTORTION"]
+for _name in ("DISTORTION", "METAL DISTORTION", "FUZZ", "BOOSTER"):
+  RANGES[_name] = RANGES["OVERDRIVE"]
+
+
+def build():
+  """Write effects.json, fx_types.json and enums.json into ``spec/``."""
+  name_to_id = {name: type_id for type_id, name in FX_TYPES.items()}
+  effects = {}
+  for name, slots in SLOTS.items():
+    effects[name] = {
+      "type_id": name_to_id[name],
+      "slots": [s.strip() for s in slots.split(",")],
+      "slot_order_verified": name in VERIFIED,
+      "ranges": RANGES.get(name, {}),
+    }
+  SPEC_DIR.mkdir(exist_ok=True)
+  (SPEC_DIR / "effects.json").write_text(json.dumps(effects, indent=2), encoding="utf-8")
+  (SPEC_DIR / "fx_types.json").write_text(
+    json.dumps({str(k): v for k, v in FX_TYPES.items()}, indent=2), encoding="utf-8")
+  (SPEC_DIR / "enums.json").write_text(
+    json.dumps({"enums": ENUMS, "raw_notes": RAW_NOTES}, indent=2), encoding="utf-8")
+  print(f"effects: {len(effects)}, enums: {len(ENUMS)}")
+
+
+if __name__ == "__main__":
+  build()

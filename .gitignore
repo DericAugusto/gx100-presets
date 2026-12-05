@@ -1,0 +1,11 @@
+# User data (Roland liveset exports): never commit.
+backups/
+/*.tsl
+
+# Build output
+out/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/

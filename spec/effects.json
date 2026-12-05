@@ -1,0 +1,1271 @@
+{
+  "COMPRESSOR": {
+    "type_id": 8,
+    "slots": [
+      "TYPE",
+      "SUSTAIN",
+      "ATTACK",
+      "LEVEL",
+      "TONE",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "SUSTAIN": [
+        0,
+        100
+      ],
+      "ATTACK": [
+        0,
+        100
+      ],
+      "LEVEL": [
+        0,
+        100
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ]
+    }
+  },
+  "X COMPRESSOR": {
+    "type_id": 9,
+    "slots": [
+      "ATTACK",
+      "LEVEL",
+      "TONE",
+      "RATIO",
+      "DIRECT MIX",
+      "SUSTAIN"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "BOOSTER": {
+    "type_id": 36,
+    "slots": [
+      "TYPE",
+      "BOOST",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "OVERDRIVE": {
+    "type_id": 37,
+    "slots": [
+      "TYPE",
+      "DRIVE",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "X OVERDRIVE": {
+    "type_id": 43,
+    "slots": [
+      "DRIVE",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "DISTORTION": {
+    "type_id": 39,
+    "slots": [
+      "TYPE",
+      "DIST",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "X DISTORTION": {
+    "type_id": 45,
+    "slots": [
+      "DRIVE",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "METAL DISTORTION": {
+    "type_id": 46,
+    "slots": [
+      "TYPE",
+      "DIST",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "FUZZ": {
+    "type_id": 41,
+    "slots": [
+      "TYPE",
+      "FUZZ",
+      "TONE",
+      "EFFECT LEVEL",
+      "BOTTOM",
+      "DIRECT MIX",
+      "SOLO SW",
+      "SOLO LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "DRIVE": [
+        0,
+        120
+      ],
+      "TONE": [
+        -50,
+        50
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "BOTTOM": [
+        -50,
+        50
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "AIRD PREAMP": {
+    "type_id": 2,
+    "slots": [
+      "TYPE",
+      "GAIN",
+      "LEVEL",
+      "BASS",
+      "MIDDLE",
+      "TREBLE",
+      "PRESENCE",
+      "GAIN SW",
+      "SOLO SW",
+      "SOLO LEVEL",
+      "BRIGHT SW",
+      "SAG",
+      "RESONANCE",
+      "DIRECT MIX",
+      "SP TYPE",
+      "MIC TYPE",
+      "MIC DISTANCE",
+      "MIC POSITION",
+      "MIC LEVEL"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "GAIN": [
+        0,
+        120
+      ],
+      "LEVEL": [
+        0,
+        100
+      ],
+      "BASS": [
+        0,
+        100
+      ],
+      "MIDDLE": [
+        0,
+        100
+      ],
+      "TREBLE": [
+        0,
+        100
+      ],
+      "PRESENCE": [
+        0,
+        100
+      ],
+      "SAG": [
+        -10,
+        10
+      ],
+      "RESONANCE": [
+        -10,
+        10
+      ],
+      "DIRECT MIX": [
+        0,
+        100
+      ],
+      "MIC LEVEL": [
+        0,
+        100
+      ],
+      "SOLO LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "PARAMETRIC EQ": {
+    "type_id": 20,
+    "slots": [
+      "LOW GAIN",
+      "HIGH GAIN",
+      "LEVEL",
+      "LOW-MID FREQ",
+      "LOW-MID Q",
+      "LOW-MID GAIN",
+      "HIGH-MID FREQ",
+      "HIGH-MID Q",
+      "HIGH-MID GAIN",
+      "LOW CUT",
+      "HIGH CUT"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "LOW GAIN": [
+        -20,
+        20
+      ],
+      "HIGH GAIN": [
+        -20,
+        20
+      ],
+      "LEVEL": [
+        -20,
+        20
+      ],
+      "LOW-MID GAIN": [
+        -20,
+        20
+      ],
+      "HIGH-MID GAIN": [
+        -20,
+        20
+      ]
+    }
+  },
+  "GRAPHIC EQ": {
+    "type_id": 21,
+    "slots": [
+      "31.5 Hz",
+      "63 Hz",
+      "125 Hz",
+      "250 Hz",
+      "500 Hz",
+      "1 kHz",
+      "2 kHz",
+      "4 kHz",
+      "8 kHz",
+      "16 kHz",
+      "LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "CHORUS": {
+    "type_id": 4,
+    "slots": [
+      "TYPE",
+      "DIRECT LEVEL",
+      "RATE",
+      "DEPTH",
+      "EFFECT LEVEL",
+      "PRE-DELAY",
+      "WAVEFORM",
+      "LOW CUT",
+      "HIGH CUT",
+      "1: RATE",
+      "1: DEPTH",
+      "1: EFFECT LEVEL",
+      "1: PRE-DELAY",
+      "1: WAVEFORM",
+      "1: LOW CUT",
+      "1: HIGH CUT",
+      "2: RATE",
+      "2: DEPTH",
+      "2: EFFECT LEVEL",
+      "2: PRE-DELAY",
+      "2: WAVEFORM",
+      "2: LOW CUT",
+      "2: HIGH CUT",
+      "OUTPUT MODE"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PRIME CHORUS": {
+    "type_id": 6,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "EFFECT LEVEL",
+      "PRE-DELAY",
+      "WAVEFORM",
+      "LOW CUT",
+      "HIGH CUT",
+      "SWEETNESS",
+      "BELL",
+      "OUTPUT MODE"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "FLANGER": {
+    "type_id": 22,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "RESONANCE",
+      "MANUAL",
+      "STEP RATE",
+      "LOW CUT",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PRIME FLANGER": {
+    "type_id": 24,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "RESONANCE",
+      "MANUAL",
+      "TURBO",
+      "WAVEFORM",
+      "STEP RATE",
+      "SEPARATION",
+      "EFFECT LEVEL",
+      "LOW DAMP",
+      "HIGH DAMP",
+      "DIRECT MIX",
+      "LOW CUT",
+      "HIGH CUT"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PHASER": {
+    "type_id": 55,
+    "slots": [
+      "STAGE",
+      "RATE",
+      "DEPTH",
+      "RESONANCE",
+      "MANUAL",
+      "STEP RATE",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "SCRIPT PHASER": {
+    "type_id": 59,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PRIME PHASER": {
+    "type_id": 57,
+    "slots": [
+      "STAGE",
+      "RATE",
+      "DEPTH",
+      "RESONANCE",
+      "MANUAL",
+      "WAVEFORM",
+      "STEP RATE",
+      "BI-PHASE",
+      "SEPARATION",
+      "LOW DAMP",
+      "HIGH DAMP",
+      "LOW CUT",
+      "HIGH CUT",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "CLASSIC VIBE": {
+    "type_id": 7,
+    "slots": [
+      "MODE",
+      "RATE",
+      "DEPTH",
+      "EFFECT LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "ROTARY": {
+    "type_id": 67,
+    "slots": [
+      "SPEED SELECT",
+      "SLOW RATE",
+      "FAST RATE",
+      "EFFECT LEVEL",
+      "RISE TIME",
+      "FALL TIME",
+      "MIC DISTANCE",
+      "ROTOR/HORN",
+      "DRIVE",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "VIBRATO": {
+    "type_id": 75,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "TRIGGER",
+      "RISE TIME",
+      "EFFECT LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PRIME VIBRATO": {
+    "type_id": 76,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "COLOR",
+      "EFFECT LEVEL",
+      "TRIGGER",
+      "RISE TIME",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "TREMOLO": {
+    "type_id": 74,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "WAVEFORM",
+      "EFFECT LEVEL",
+      "TRIGGER",
+      "RISE TIME",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PAN": {
+    "type_id": 49,
+    "slots": [
+      "RATE",
+      "DEPTH",
+      "WAVEFORM",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "RING MODULATOR": {
+    "type_id": 66,
+    "slots": [
+      "INTELLIGENT",
+      "FREQUENCY",
+      "MOD RATE",
+      "MOD DEPTH",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "SLICER": {
+    "type_id": 78,
+    "slots": [
+      "PATTERN",
+      "RATE",
+      "TRIGGER",
+      "EFFECT LEVEL",
+      "ATTACK",
+      "DUTY",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "HUMANIZER": {
+    "type_id": 79,
+    "slots": [
+      "MODE",
+      "VOWEL1",
+      "VOWEL2",
+      "SENS",
+      "RATE",
+      "DEPTH",
+      "MANUAL",
+      "LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PITCH SHIFTER": {
+    "type_id": 60,
+    "slots": [
+      "VOICE",
+      "DIRECT LEVEL",
+      "1: PITCH",
+      "1: MODE",
+      "1: FINE",
+      "1: PRE-DELAY",
+      "1: LEVEL",
+      "1: FEEDBACK",
+      "2: PITCH",
+      "2: MODE",
+      "2: FINE",
+      "2: PRE-DELAY",
+      "2: LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "HARMONIST": {
+    "type_id": 26,
+    "slots": [
+      "VOICE",
+      "1: HARMONY",
+      "1: LEVEL",
+      "1: PRE-DELAY",
+      "1: FEEDBACK",
+      "2: HARMONY",
+      "2: LEVEL",
+      "2: PRE-DELAY",
+      "DIRECT LEVEL",
+      "HR1: C",
+      "HR1: D3",
+      "HR1: D",
+      "HR1: E3",
+      "HR1: E",
+      "HR1: F",
+      "HR1: F#",
+      "HR1: G",
+      "HR1: A3",
+      "HR1: A",
+      "HR1: B3",
+      "HR1: B",
+      "HR2: C",
+      "HR2: D3",
+      "HR2: D",
+      "HR2: E3",
+      "HR2: E",
+      "HR2: F",
+      "HR2: F#",
+      "HR2: G",
+      "HR2: A3",
+      "HR2: A",
+      "HR2: B3",
+      "HR2: B"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "OVERTONE": {
+    "type_id": 48,
+    "slots": [
+      "LOWER LEVEL",
+      "UPPER LEVEL",
+      "UNISON LEVEL",
+      "DIRECT LEVEL",
+      "DETUNE",
+      "OUTPUT MODE",
+      "LOW",
+      "HIGH"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "OCTAVE": {
+    "type_id": 33,
+    "slots": [
+      "-2 OCT",
+      "-1 OCT",
+      "DIRECT LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "POLY OCTAVE": {
+    "type_id": 34,
+    "slots": [
+      "RANGE",
+      "OCTAVE LEVEL",
+      "DIRECT LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "DELAY": {
+    "type_id": 13,
+    "slots": [
+      "TIME",
+      "FEEDBACK",
+      "EFFECT LEVEL",
+      "DIRECT LEVEL",
+      "HIGH CUT",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {
+      "TIME": [
+        1,
+        2010
+      ],
+      "FEEDBACK": [
+        0,
+        100
+      ],
+      "EFFECT LEVEL": [
+        0,
+        120
+      ],
+      "DIRECT LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "DELAY PLUS": {
+    "type_id": 14,
+    "slots": [
+      "TYPE",
+      "DIRECT LEVEL",
+      "MOD RATE",
+      "MOD DEPTH",
+      "DUCK SENS",
+      "DUCK PRE",
+      "DUCK POST",
+      "CARRYOVER",
+      "TIME",
+      "FEEDBACK",
+      "EFFECT LEVEL",
+      "HIGH CUT",
+      "TAP TIME",
+      "AUTO TRIGGER",
+      "MODE",
+      "1: TYPE",
+      "1: TIME",
+      "1: FEEDBACK",
+      "1: EFFECT LEVEL",
+      "1: HIGH CUT",
+      "2: HIGH CUT",
+      "2: TYPE",
+      "2: TIME",
+      "2: FEEDBACK",
+      "2: EFFECT LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "ANALOG DELAY": {
+    "type_id": 15,
+    "slots": [
+      "TYPE",
+      "TIME",
+      "FEEDBACK",
+      "EFFECT LEVEL",
+      "DIRECT LEVEL",
+      "HIGH CUT",
+      "MOD RATE",
+      "MOD DEPTH",
+      "DUCK SENS",
+      "DUCK PRE",
+      "DUCK POST",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "TIME": [
+        12,
+        1210
+      ],
+      "FEEDBACK": [
+        0,
+        100
+      ],
+      "EFFECT LEVEL": [
+        0,
+        120
+      ],
+      "DIRECT LEVEL": [
+        0,
+        120
+      ],
+      "MOD RATE": [
+        0,
+        100
+      ],
+      "MOD DEPTH": [
+        0,
+        100
+      ]
+    }
+  },
+  "SPACE ECHO": {
+    "type_id": 16,
+    "slots": [
+      "TIME",
+      "FEEDBACK",
+      "EFFECT LEVEL",
+      "DIRECT LEVEL",
+      "HIGH CUT",
+      "MOD RATE",
+      "MOD DEPTH",
+      "DUCK SENS",
+      "DUCK PRE",
+      "DUCK POST",
+      "HEAD",
+      "WOW FLUTTER",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "SHIMMER DELAY": {
+    "type_id": 17,
+    "slots": [
+      "TIME",
+      "FEEDBACK",
+      "EFFECT LEVEL",
+      "DIRECT LEVEL",
+      "HIGH CUT",
+      "MOD RATE",
+      "MOD DEPTH",
+      "DUCK SENS",
+      "DUCK PRE",
+      "DUCK POST",
+      "PITCH",
+      "PITCH BALANCE",
+      "PITCH FEEDBACK",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "TERA ECHO": {
+    "type_id": 65,
+    "slots": [
+      "MODE",
+      "SPREAD TIME",
+      "FEEDBACK",
+      "EFFECT LEVEL",
+      "TONE",
+      "DIRECT LEVEL",
+      "TRIGGER",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "TWIST": {
+    "type_id": 18,
+    "slots": [
+      "MODE",
+      "TRIGGER",
+      "LEVEL",
+      "RISE TIME",
+      "FALL TIME",
+      "FADE TIME",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "WARP": {
+    "type_id": 19,
+    "slots": [
+      "TIME",
+      "TRIGGER",
+      "LEVEL",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "REVERB": {
+    "type_id": 62,
+    "slots": [
+      "TYPE",
+      "TIME",
+      "PRE-DELAY",
+      "EFFECT LEVEL",
+      "DENSITY",
+      "LOW CUT",
+      "HIGH CUT",
+      "DIRECT LEVEL",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "TIME": [
+        1,
+        100
+      ],
+      "PRE-DELAY": [
+        0,
+        200
+      ],
+      "EFFECT LEVEL": [
+        0,
+        100
+      ],
+      "DENSITY": [
+        1,
+        10
+      ],
+      "DIRECT LEVEL": [
+        0,
+        100
+      ]
+    }
+  },
+  "REVERB PLUS": {
+    "type_id": 63,
+    "slots": [
+      "TYPE",
+      "TIME",
+      "TONE",
+      "EFFECT LEVEL",
+      "DENSITY",
+      "PRE-DELAY",
+      "LOW CUT",
+      "HIGH CUT",
+      "LOW DAMP",
+      "HIGH DAMP",
+      "MOD RATE",
+      "MOD DEPTH",
+      "DUCK SENS",
+      "DUCK PRE",
+      "DUCK POST",
+      "DIRECT LEVEL",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "SHIMMER REVERB": {
+    "type_id": 64,
+    "slots": [
+      "TIME",
+      "TONE",
+      "EFFECT LEVEL",
+      "DENSITY",
+      "PRE-DELAY",
+      "LOW CUT",
+      "HIGH CUT",
+      "LOW DAMP",
+      "HIGH DAMP",
+      "MOD RATE",
+      "MOD DEPTH",
+      "DUCK SENS",
+      "DUCK PRE",
+      "DUCK POST",
+      "DIRECT LEVEL",
+      "1: PITCH",
+      "2: PITCH",
+      "1: LEVEL",
+      "2: LEVEL",
+      "CARRYOVER"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "AC GUITAR SIM": {
+    "type_id": 0,
+    "slots": [
+      "BODY",
+      "LOW",
+      "HIGH",
+      "LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "AC RESONANCE": {
+    "type_id": 1,
+    "slots": [
+      "TYPE",
+      "RESONANCE",
+      "TONE",
+      "LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "FEEDBACKER": {
+    "type_id": 80,
+    "slots": [
+      "MODE",
+      "TRIGGER",
+      "DEPTH",
+      "RISE TIME",
+      "OCT RISE TIME",
+      "FEEDBACK",
+      "OCT FEEDBACK",
+      "VIB RATE",
+      "VIB DEPTH"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "SITAR SIM": {
+    "type_id": 81,
+    "slots": [
+      "SENS",
+      "DEPTH",
+      "TONE",
+      "EFFECT LEVEL",
+      "RESONANCE",
+      "BUZZ",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "SLOW GEAR": {
+    "type_id": 70,
+    "slots": [
+      "SENS",
+      "RISE TIME",
+      "LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "DEFRETTER": {
+    "type_id": 11,
+    "slots": [
+      "SENS",
+      "DEPTH",
+      "TONE",
+      "EFFECT LEVEL",
+      "ATTACK",
+      "RESONANCE",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "TOUCH WAH": {
+    "type_id": 72,
+    "slots": [
+      "FILTER MODE",
+      "POLARITY",
+      "SENS",
+      "FREQUENCY",
+      "RESONANCE",
+      "DECAY",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "AUTO WAH": {
+    "type_id": 82,
+    "slots": [
+      "FILTER MODE",
+      "RATE",
+      "DEPTH",
+      "EFFECT LEVEL",
+      "FREQUENCY",
+      "RESONANCE",
+      "WAVEFORM",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "S-BEND": {
+    "type_id": 68,
+    "slots": [
+      "TRIGGER",
+      "PITCH",
+      "RISE TIME",
+      "FALL TIME"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "WAH": {
+    "type_id": 53,
+    "slots": [
+      "WAH TYPE",
+      "PEDAL POSITION",
+      "PEDAL MIN",
+      "PEDAL MAX",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PEDAL BEND": {
+    "type_id": 51,
+    "slots": [
+      "PITCH MIN",
+      "PITCH MAX",
+      "PEDAL POSITION",
+      "EFFECT LEVEL",
+      "DIRECT MIX"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "FOOT VOLUME": {
+    "type_id": 50,
+    "slots": [
+      "PEDAL POSITION",
+      "VOLUME MIN",
+      "VOLUME MAX",
+      "CURVE"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "NOISE SUPPRESSOR": {
+    "type_id": 32,
+    "slots": [
+      "THRESHOLD",
+      "RELEASE",
+      "DETECT"
+    ],
+    "slot_order_verified": true,
+    "ranges": {
+      "THRESHOLD": [
+        0,
+        100
+      ],
+      "RELEASE": [
+        0,
+        100
+      ]
+    }
+  },
+  "SEND/RETURN": {
+    "type_id": 77,
+    "slots": [
+      "MODE",
+      "SEND LEVEL",
+      "RETURN LEVEL",
+      "ADJUST",
+      "INVERT"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  },
+  "PHRASE LOOP": {
+    "type_id": 28,
+    "slots": [
+      "LOOP LEVEL"
+    ],
+    "slot_order_verified": false,
+    "ranges": {}
+  }
+}

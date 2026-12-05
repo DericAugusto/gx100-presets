@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "tsl: refresh readable copies",
+      "detail": "Write out/<name>.pretty.tsl for every .tsl in backups/, tests/hardware/ and out/",
+      "type": "shell",
+      "command": "python3 tools/gx100_cli.py pretty-all",
+      "options": {"cwd": "${workspaceFolder}"},
+      "runOptions": {"runOn": "folderOpen"},
+      "presentation": {"reveal": "silent", "panel": "shared", "close": true},
+      "problemMatcher": []
+    },
+    {
+      "label": "tsl: open formatted view",
+      "detail": "Write a readable copy of the current .tsl file and open it",
+      "type": "shell",
+      "command": "python3 tools/gx100_cli.py pretty \"${file}\" --open",
+      "options": {"cwd": "${workspaceFolder}"},
+      "presentation": {"reveal": "silent", "panel": "shared", "close": true},
+      "problemMatcher": []
+    }
+  ]
+}
