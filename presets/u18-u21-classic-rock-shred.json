@@ -1,0 +1,2064 @@
+{
+  "title": "Banks U18-U21: US classic rock and shred",
+  "setup": [
+    "EXP1 (GX-100 #17) is a volume pedal in every preset of these banks: keep it toe down (full volume). Swells in Dreams and Free Bird come from it.",
+    "Vox wah: parked (off) for all 16 presets; none of these records documents a rocked wah.",
+    "Tuning: Eruption and I'm the One were recorded a half step down (Eb, likely). Tune the Strat down a half step for them, or play in standard (the presets do not pitch-shift). Hot for Teacher tuning is disputed (Eb or slightly sharp of E); everything else standard.",
+    "Levels: rhythm presets use AIRD LEVEL 65 like U01; solo presets (FREEBIRD SOLO, HOTEL SOLO, ERUPTION, BEAT IT, DOVER LEAD, DOVER ALT, CRAZY SOLO) add PARAMETRIC EQ LEVEL +3 dB. Clean presets (FREEBIRD INTRO, HOTEL CALI, DREAMS): match by ear at the first listening test and log it in knowledge/rig-calibration.md."
+  ],
+  "template_memory": 200,
+  "protected_slots": [
+    200
+  ],
+  "clear_assigns": true,
+  "allow_unverified": [],
+  "presets": [
+    {
+      "slot": 69,
+      "name": "LA GRANGE",
+      "song": "La Grange (ZZ Top, Tres Hombres 1973): intro, riff and solos",
+      "guitar": "Position 2 (humbucker inner coil + middle, the Strat sound Gibbons used), volume 10, tone 8; intro with volume 7. Position 1 for a thicker, Les Paul-like riff",
+      "live": "Intro: volume about 7 and a light touch, then volume 10 for the riff. CTL1 for the solos (small push, press again after). Pinch harmonics: bridge humbucker (position 1) and thumb grazing, not a setting.",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#la-grange-tres-hombres-1973---slot-u18-1-la-grange",
+      "notes": "Gibbons: a 1955 Strat 'straight guitar into amp', a 1968/69 Marshall Super Lead 100, 'pure tube distortion' (confirmed); the Les Paul for the heavier riff is disputed. BRIT STACK (Plexi) at medium gain with a mid push, no drive pedal; the 'mystery setting' of his 3-way switch is approximated by position 2. Knob settings unknown (the 5/6/7/6 numbers on tone sites are unsourced). CTL1 X DISTORTION at low drive is a live solo push, not on the record. The Cooper Time Cube doubling is only likely and mostly tied to Tush, so no delay; the twin-guitar overdubs cannot be played by one guitar. Tuning unknown, standard assumed.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 8,
+            "TONE": 5,
+            "EFFECT LEVEL": 62,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 62,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 70,
+            "TREBLE": 62,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.25 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 8,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 10,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 70,
+      "name": "FREEBIRD INTRO",
+      "song": "Free Bird (Lynyrd Skynyrd, 1973): Rossington slide intro and the clean verse",
+      "guitar": "Position 5 (neck), volume 10, tone 7; glass or metal slide",
+      "live": "Slide intro as loaded (slap echo on). CTL1 removes the echo for the clean arpeggiated verse chords; press again for the slide lines. EXP1 for swells.",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#free-bird-lynyrd-skynyrd-1973---slots-u18-2-freebird-intro-u18-3-freebird-solo",
+      "notes": "Rossington played slide on an SG (year disputed) in E-A-D-G-G-E tuning (B string down to G, confirmed): our standard-tuned Strat cannot give that doubled drawl unless the user retunes the B string to G. Amp for this track unknown (Marshalls and a Fender Twin were in the studio): TWIN COMBO at the edge of breakup, light compressor for slide sustain. Kooper 'helped get the delayed slide sound' (type unknown): ANALOG DELAY slap at 120 ms. Plate reverb (Studio One had an EMT plate). Neck pickup chosen for the warm SG-like tone; the SG pickup used is unknown. Clean amp: match level by ear. Mellotron and organ are not reproducible.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 35,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 45,
+            "LEVEL": 62,
+            "BASS": 40,
+            "MIDDLE": 60,
+            "TREBLE": 55,
+            "PRESENCE": 40,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 120,
+            "FEEDBACK": 10,
+            "EFFECT LEVEL": 30,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "4.00 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 18,
+            "PRE-DELAY": 20,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 71,
+      "name": "FREEBIRD SOLO",
+      "song": "Free Bird outro solo (Allen Collins)",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; position 2 for a thinner Firebird-like bite",
+      "live": "Loaded louder than the intro (+3 dB). The detuned double (PITCH SHIFTER) is on, like the double-tracked record; CTL1 removes it if fast runs smear. EXP1 for swells on held notes.",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#free-bird-lynyrd-skynyrd-1973---slots-u18-2-freebird-intro-u18-3-freebird-solo",
+      "notes": "Collins plays the whole outro, double-tracked (Kooper and Rossington, confirmed); guitar disputed (Firebird I more probable than the Explorer), amp unknown with Marshalls likely. BRIT STACK at moderate gain, a light compressor and a BOOSTER MID BOOST in front for the long sustain, as the tone file proposes (booster model not documented). PITCH SHIFTER with two voices at +/-7 cents and 18/28 ms approximates the double-tracking in mono (approximation; the harmonised parts need a second guitar). Delay and plate are mix choices, not documented. Solo level +3 dB by PARAMETRIC EQ.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 30,
+            "ATTACK": 55,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "BOOSTER",
+          "params": {
+            "TYPE": "MID BOOST",
+            "BOOST": 30,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 72,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 75,
+            "TREBLE": 58,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 3,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "PITCH SHIFTER",
+          "on": true,
+          "params": {
+            "VOICE": "2 MONO",
+            "DIRECT LEVEL": 100,
+            "1:PITCH": 0,
+            "1:MODE": "MEDIUM",
+            "1:FINE": 7,
+            "1:PRE-DELAY": 18,
+            "1:LEVEL": 30,
+            "1:FEEDBACK": 0,
+            "2:PITCH": 0,
+            "2:MODE": "MEDIUM",
+            "2:FINE": -7,
+            "2:PRE-DELAY": 28,
+            "2:LEVEL": 30
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 320,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 16,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 15,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 15,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "PITCH SHIFTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 72,
+      "name": "CARRY ON",
+      "song": "Carry On Wayward Son (Kansas, Leftoverture 1976): main riff and solo",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 9; chorus counter-line: position 4, volume 6",
+      "live": "Riff as loaded. CTL1 for the solo (small push). For the clean chorus counter-line use position 4 and guitar volume 6; the a cappella intro has no guitar.",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#carry-on-wayward-son-leftoverture-1976---slot-u18-4-carry-on",
+      "notes": "Williams: Gibson L6S (bright humbuckers) into a borrowed 100 W Marshall head (his red Marshall Lead was damaged), confirmed; Livgren's guitar and both players' settings are unknown. BRIT STACK at moderate-high gain, no drive pedal, presence up for the L6S brightness. The riff is doubled in unison by two guitars and the song leans on keys and acoustic: one guitar covers only the main riff and solo. The solo author (Williams 'winged it' vs a joint credit) is disputed. CTL1 X DISTORTION is a live push. Tuning unknown, standard assumed.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 5,
+            "EFFECT LEVEL": 62,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 68,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 65,
+            "TREBLE": 60,
+            "PRESENCE": 58,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 22,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 12,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 73,
+      "name": "HOTEL CALI",
+      "song": "Hotel California (Eagles, 1976): 12-string intro and verse arpeggios",
+      "guitar": "Position 4 (neck + middle), volume 10, tone 7; capo 7 to use the Em shapes of the tabs (optional)",
+      "live": "Intro and verses as loaded (Leslie swirl on). CTL1 turns the ROTARY off for a steadier sound under the vocal. Solo: memory 2 (HOTEL SOLO).",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#hotel-california-eagles-1976---slots-u19-1-hotel-cali-u19-2-hotel-solo",
+      "notes": "Felder's intro: a Takamine 12-string, its DeArmond pickup through an Echoplex and a Leslie (plus two small Orange amps), blended with a miked acoustic (confirmed). No 12-string here: AC GUITAR SIM for the acoustic body, PITCH SHIFTER voice 1 one octave up at low level for the octave strings and voice 2 detuned +8 cents for the unison courses (approximation; a real 12-string has unisons on the B and E strings only). ROTARY slow with dry signal kept (the acoustic mic was dry), ANALOG DELAY as the Echoplex (time unknown). Clean amp TRANSPARENT: match level by ear. Capo 7 comes from tab sites only.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 40,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 2,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AC GUITAR SIM",
+          "params": {
+            "BODY": 55,
+            "LOW": 50,
+            "HIGH": 56,
+            "LEVEL": 60
+          }
+        },
+        {
+          "type": "PITCH SHIFTER",
+          "params": {
+            "VOICE": "2 MONO",
+            "DIRECT LEVEL": 100,
+            "1:PITCH": 12,
+            "1:MODE": "MEDIUM",
+            "1:FINE": 0,
+            "1:PRE-DELAY": 0,
+            "1:LEVEL": 30,
+            "1:FEEDBACK": 0,
+            "2:PITCH": 0,
+            "2:MODE": "MEDIUM",
+            "2:FINE": 8,
+            "2:PRE-DELAY": 10,
+            "2:LEVEL": 40
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TRANSPARENT",
+            "GAIN": 30,
+            "LEVEL": 60,
+            "BASS": 45,
+            "MIDDLE": 50,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": -1,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "ROTARY",
+          "on": true,
+          "params": {
+            "SPEED SELECT": "SLOW",
+            "SLOW RATE": 40,
+            "FAST RATE": 80,
+            "EFFECT LEVEL": 55,
+            "RISE TIME": 50,
+            "FALL TIME": 50,
+            "MIC DISTANCE": 100,
+            "ROTOR/HORN": 50,
+            "DRIVE": 0,
+            "DIRECT MIX": 70
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 280,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 18,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 20,
+            "MOD DEPTH": 10,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 20,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ROTARY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 74,
+      "name": "HOTEL SOLO",
+      "song": "Hotel California solos and the harmonised outro (Felder and Walsh parts)",
+      "guitar": "Felder (Les Paul): position 1, volume 10, tone 8. Walsh (Telecaster): position 2, volume 10, tone 10, with CTL1",
+      "live": "Loaded for Felder's lines (+3 dB over rhythm). For Walsh's answers switch to position 2 and press CTL1 (brighter, Tele-like); press again for Felder. The harmonised outro needs a second guitar or a backing track.",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#hotel-california-eagles-1976---slots-u19-1-hotel-cali-u19-2-hotel-solo",
+      "notes": "Felder: 1959 Les Paul into a narrow-panel Tweed Deluxe 'just cranked up' (confirmed). TWEED COMBO (a tweed Bassman model, the closest tweed circuit) driven hard with some SAG for the tweed compression; settings unknown. Walsh played a Telecaster, the amp is disputed (Roland Cube 'I think', or a tweed): CTL1 adds a TREBLE BOOST at about unity level as a Tele-like brightness, an approximation. Delay and plate are mix choices (not documented). Solo level +3 dB by PARAMETRIC EQ.",
+      "effects": [
+        {
+          "type": "BOOSTER",
+          "on": false,
+          "params": {
+            "TYPE": "TREBLE BOOST",
+            "BOOST": 15,
+            "TONE": 10,
+            "EFFECT LEVEL": 50,
+            "BOTTOM": -10,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWEED COMBO",
+            "GAIN": 70,
+            "LEVEL": 65,
+            "BASS": 40,
+            "MIDDLE": 65,
+            "TREBLE": 55,
+            "PRESENCE": 45,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 3,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 350,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 15,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 15,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 15,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "BOOSTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 75,
+      "name": "DREAMS",
+      "song": "Dreams (Fleetwood Mac, Rumours 1977): fingerpicked part and swells",
+      "guitar": "Position 4 (neck + middle), volume 10, tone 7; fingers only, no pick",
+      "live": "Fingerpick softly; swell notes with EXP1 (heel down, then toe). CTL1 adds a slow, light Leslie (unconfirmed for this song).",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#dreams-rumours-1977---slot-u19-3-dreams",
+      "notes": "Buckingham: 1959 Strat (likely), fingerpicked, volume-pedal swells (Morley inferred), four signals blended (DI, miked amp, head, pedal) for a wide spread; amp unknown (Hiwatt era). No Hiwatt clean model: TWIN COMBO clean with a light compressor for even fingerpicking. A Leslie and a delay are mentioned by Caillat for his guitar in general, not for Dreams: ROTARY is off by default on CTL1, delay kept light (375 ms, a dotted 8th at about 120 BPM). Plate reverb for the wide ambience. Clean amp: match level by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 30,
+            "ATTACK": 60,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 30,
+            "LEVEL": 62,
+            "BASS": 45,
+            "MIDDLE": 50,
+            "TREBLE": 55,
+            "PRESENCE": 45,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "ROTARY",
+          "on": false,
+          "params": {
+            "SPEED SELECT": "SLOW",
+            "SLOW RATE": 30,
+            "FAST RATE": 80,
+            "EFFECT LEVEL": 45,
+            "RISE TIME": 50,
+            "FALL TIME": 50,
+            "MIC DISTANCE": 100,
+            "ROTOR/HORN": 50,
+            "DRIVE": 0,
+            "DIRECT MIX": 80
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 375,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 15,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "4.00 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 25,
+            "PRE-DELAY": 20,
+            "EFFECT LEVEL": 22,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ROTARY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 76,
+      "name": "THE CHAIN",
+      "song": "The Chain (Fleetwood Mac, Rumours 1977): rhythm and the ending solo",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; position 2 for a thinner Strat bite (more hum with the boost)",
+      "live": "Rhythm as loaded; guitar volume 5 for the plucked verse figure. Ending solo: press CTL1 (Stratoblaster-style boost), press again after it.",
+      "memory_level": 100,
+      "source": "knowledge/tones/classic-rock-us.md#the-chain-rumours-1977---slot-u19-4-the-chain",
+      "notes": "Buckingham: Strat with an Alembic Stratoblaster (about 12 dB of gain, confirmed by Rick Turner) at maximum into a Hiwatt Custom 100. No Hiwatt model: BRIT STACK with flatter mids and tight SAG (cleaner headroom, as in U01-1). CTL1 BOOSTER CLEAN BOOST plays the Stratoblaster for the solo; its level is near unity to keep the jump small. The verse riff is a Dobro (resonator): not reproducible, the guitar volume gives a cleaner pluck. Pickup unknown. ANALOG DELAY at low mix follows the tone file proposal, not the record (no effects documented). Tuning unknown, standard assumed.",
+      "effects": [
+        {
+          "type": "BOOSTER",
+          "on": false,
+          "params": {
+            "TYPE": "CLEAN BOOST",
+            "BOOST": 60,
+            "TONE": 5,
+            "EFFECT LEVEL": 50,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 60,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 55,
+            "TREBLE": 60,
+            "PRESENCE": 60,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": -2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 25,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 280,
+            "FEEDBACK": 10,
+            "EFFECT LEVEL": 12,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 10,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 10,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "BOOSTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 77,
+      "name": "ERUPTION",
+      "song": "Eruption (Van Halen, 1978)",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 10; tuned a half step down (Eb)",
+      "live": "Phaser on for the whole piece, as on the record. Before the final dive and harmonic press CTL1 for the long echo (Univox); it rings over the memory change (CARRYOVER ON).",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#eruption-van-halen-1978---slots-u20-1-eruption",
+      "notes": "Frankenstrat (one PAF-type humbucker) into a 1968 Marshall Super Lead on a Variac at 80-85 V, controls all up (confirmed). Brown sound: BRIT STACK at medium-high gain with SAG +4 for the Variac sag (the Variac is not modelled), BRIGHT off and HIGH CUT 8 kHz for its softer top. MXR Phase 90 on for the solo (Eddie, likely): SCRIPT PHASER before the amp, slow. BOOSTER MID BOOST at low boost stands for the MXR 6-band EQ mid push and the Echoplex preamp (likely, Kehew). The flanger is disputed for this track and left out. CTL1 SPACE ECHO is the Univox echo of the final harmonic (time and feedback guessed). Chamber reverb (HALL S) small. Solo level +3 dB. Eb tuning is likely, not confirmed.",
+      "effects": [
+        {
+          "type": "BOOSTER",
+          "on": true,
+          "params": {
+            "TYPE": "MID BOOST",
+            "BOOST": 25,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": -5,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "SCRIPT PHASER",
+          "on": true,
+          "params": {
+            "RATE": 30,
+            "DEPTH": 100,
+            "EFFECT LEVEL": 100,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 78,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 70,
+            "TREBLE": 65,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 4,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 25,
+            "RELEASE": 50,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "SPACE ECHO",
+          "on": false,
+          "params": {
+            "TIME": 420,
+            "FEEDBACK": 45,
+            "EFFECT LEVEL": 40,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 50,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "HEAD": "1",
+            "WOW FLUTTER": 30,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "HALL S",
+            "TIME": 15,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "SPACE ECHO",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 78,
+      "name": "IM THE ONE",
+      "song": "I'm the One (Van Halen, 1978): rhythm and both solos",
+      "guitar": "Position 2 (humbucker inner coil + middle) for the thinner 1978 crunch, volume 10; position 1 if too thin. Tuned a half step down (Eb)",
+      "live": "Rhythm as loaded. CTL1 turns on the Phase 90 for the solos (about 1:19-1:37 and from 3:29); press again for the rhythm.",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#im-the-one-van-halen-1978---slots-u20-2-im-the-one",
+      "notes": "Same rig as Eruption, played live with the band, one guitar, no overdubs (confirmed). Cleaner and thinner than the later brown sound: BRIT STACK a little lower gain, the mid push lighter, SAG +3 for the Variac. Phase 90 on the solos only (fan timestamps, likely): CTL1 SCRIPT PHASER, which also lifts the solos slightly, so no extra level. Knob settings online are auto-generated (unknown). Position 2 follows the tone file proposal; Eddie used one humbucker, so position 1 is the safer fallback.",
+      "effects": [
+        {
+          "type": "BOOSTER",
+          "on": true,
+          "params": {
+            "TYPE": "MID BOOST",
+            "BOOST": 15,
+            "TONE": 0,
+            "EFFECT LEVEL": 52,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "SCRIPT PHASER",
+          "on": false,
+          "params": {
+            "RATE": 35,
+            "DEPTH": 100,
+            "EFFECT LEVEL": 100,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 70,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 65,
+            "TREBLE": 65,
+            "PRESENCE": 60,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 3,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 22,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "HALL S",
+            "TIME": 12,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 14,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "SCRIPT PHASER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 79,
+      "name": "HOT TEACHER",
+      "song": "Hot for Teacher (Van Halen, 1984): rhythm and solo (shared preset)",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
+      "live": "Shuffle riff as loaded. CTL1 for the solo (small push), press again for the verses. The drum intro has no guitar.",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#hot-for-teacher-1984-rhythm-and-solo---slots-u20-3-hot-teacher",
+      "notes": "1984: the same Marshall Super Lead with a Variac (setting likely 85 V) and an Eventide Harmonizer on the guitars 'all the time' to split the signal to both sides (Eddie, confirmed); Landee added no flange or phase. PITCH SHIFTER two voices at +/-9 cents with short pre-delays stands for the Harmonizer (mono rig, so it thickens rather than widens; approximation). Guitar disputed ('58 Flying V or Kramer): the bridge humbucker suits both (the tone file suggests position 2 for brightness; try it). BRIT STACK, more open and less compressed than 1978. CTL1 X DISTORTION is a live solo push. Tuning disputed (Eb or slightly sharp of E). The MXR flanger and Variac 90 V found online are unsourced.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 8,
+            "TONE": 5,
+            "EFFECT LEVEL": 62,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 78,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 65,
+            "TREBLE": 62,
+            "PRESENCE": 58,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 28,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.60 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "PITCH SHIFTER",
+          "on": true,
+          "params": {
+            "VOICE": "2 MONO",
+            "DIRECT LEVEL": 100,
+            "1:PITCH": 0,
+            "1:MODE": "MEDIUM",
+            "1:FINE": 9,
+            "1:PRE-DELAY": 10,
+            "1:LEVEL": 40,
+            "1:FEEDBACK": 0,
+            "2:PITCH": 0,
+            "2:MODE": "MEDIUM",
+            "2:FINE": -9,
+            "2:PRE-DELAY": 18,
+            "2:LEVEL": 40
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 12,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 80,
+      "name": "BEAT IT",
+      "song": "Beat It (Michael Jackson, 1982): Eddie Van Halen solo",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 10; Lukather riff: volume 6",
+      "live": "Solo as loaded (+3 dB, echo on). CTL1 removes the echo for the riff or dry tapping; for the Lukather rhythm riff roll the guitar volume to about 6.",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#beat-it-michael-jackson-1982---slots-u20-4-beat-it",
+      "notes": "Eddie's solo: Frankenstrat (likely) and his Echoplex (likely); the amp is disputed (a rented Marshall or a borrowed Hartley Thompson solid-state combo). MAXIMUM (higher-gain vintage Marshall) with a MID BOOST in front for the very high gain singing tone; SAG -1 for the tighter feel either amp story allows. ANALOG DELAY as the Echoplex (time and mix guessed), plate for Swedien's mix. Lukather's rhythm (Les Paul into a Rivera Deluxe Reverb, double-tracked) is a different rig: the guitar volume only approximates it. Tuning unknown, standard assumed.",
+      "effects": [
+        {
+          "type": "BOOSTER",
+          "on": true,
+          "params": {
+            "TYPE": "MID BOOST",
+            "BOOST": 30,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "MAXIMUM",
+            "GAIN": 78,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 70,
+            "TREBLE": 60,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": -1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 30,
+            "RELEASE": 50,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.25 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 330,
+            "FEEDBACK": 20,
+            "EFFECT LEVEL": 22,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 15,
+            "MOD DEPTH": 10,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 18,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 16,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 81,
+      "name": "DOVER LEAD",
+      "song": "Cliffs of Dover (Eric Johnson, 1990): the main solo, ES-335 voice",
+      "guitar": "Position 1 (bridge humbucker, for the ES-335 bridge pickup), volume 10, tone 8",
+      "live": "Loaded for the main solo (+3 dB). Intro and heads: memory 2 (DOVER ALT, Strat voice), same level. CTL1 removes the echo if the room is boomy; on the record it stays on.",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#cliffs-of-dover-eric-johnson-ah-via-musicom-1990---slots-u21-1-dover-lead-u21-2-dover-alt",
+      "notes": "Eric's chain (confirmed): Echoplex into a Tube Driver into a 100 W Marshall Super Lead, both channels jumpered. GW settings (likely): Marshall presence 0, bass 4, middle 2.5, treble 0; Tube Driver drive 4, hi and lo 0. Order kept: ANALOG DELAY (Echoplex, about 380 ms, low level and feedback; time guessed) before the drive. No Tube Driver model: OVERDRIVE WARM OD at low drive, tone down. BRIT STACK with treble 15 and presence 5 rather than 0, because the model at 0 may sound muffled: lower them if still bright. Main solo on the ES-335 bridge pickup per both Eric and GW (which guitar when is disputed). Solo level +3 dB. Reverb is a mix guess (studio processing unknown).",
+      "effects": [
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 380,
+            "FEEDBACK": 22,
+            "EFFECT LEVEL": 25,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 15,
+            "MOD DEPTH": 8,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "OVERDRIVE",
+          "on": true,
+          "params": {
+            "TYPE": "WARM OD",
+            "DRIVE": 30,
+            "TONE": -15,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 60,
+            "LEVEL": 65,
+            "BASS": 40,
+            "MIDDLE": 30,
+            "TREBLE": 15,
+            "PRESENCE": 5,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "800 Hz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "HALL S",
+            "TIME": 18,
+            "PRE-DELAY": 20,
+            "EFFECT LEVEL": 16,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 82,
+      "name": "DOVER ALT",
+      "song": "Cliffs of Dover: the Strat voice (intro, heads and ending)",
+      "guitar": "Position 2 (humbucker inner coil + middle), volume 10, tone 7; position 3 (middle) if too quacky",
+      "live": "Intro run, melody heads and ending as loaded, at the same level as DOVER LEAD. CTL1 turns the Tube Driver off for the cleaner chordal passages; press again for lead.",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#cliffs-of-dover-eric-johnson-ah-via-musicom-1990---slots-u21-1-dover-lead-u21-2-dover-alt",
+      "notes": "Undefined slot, designed from the tone file: DOVER ALT is not a recorded variant; the best-supported contrast is the 1954 Strat (intro, heads and end; Eric says the whole track was the Strat with the ES-335 punched in for the main solo; GW says Strat for the intro and about 10 s of the solo) against the ES-335 of DOVER LEAD. Eric's separate clean rig (two Twin Reverbs, chorus, delay) is live only, so it was not used. Same Echoplex, Tube Driver and Marshall chain (DiMarzio HS-2 bridge, tone 7, per GW), with less treble and a 6.3 kHz cut because the Strat sounds brighter and thinner, and +2 dB at 315 Hz for body. Position 2 is the closest our HSS gets to a Strat bridge single coil. Same +3 dB as DOVER LEAD so the two can alternate.",
+      "effects": [
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 380,
+            "FEEDBACK": 22,
+            "EFFECT LEVEL": 25,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 15,
+            "MOD DEPTH": 8,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "OVERDRIVE",
+          "on": true,
+          "params": {
+            "TYPE": "WARM OD",
+            "DRIVE": 25,
+            "TONE": -20,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 58,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 35,
+            "TREBLE": 10,
+            "PRESENCE": 0,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 22,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "315 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "6.30 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "HALL S",
+            "TIME": 18,
+            "PRE-DELAY": 20,
+            "EFFECT LEVEL": 16,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "OVERDRIVE",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 83,
+      "name": "CRAZY TRAIN",
+      "song": "Crazy Train (Ozzy Osbourne, Blizzard of Ozz 1980): riff and rhythm",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
+      "live": "Riff and verses as loaded. CTL1 adds the 408 ms echo for the fills and the bridge; press again for the riff. Solo: memory 4 (CRAZY SOLO).",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#crazy-train-ozzy-osbourne-blizzard-of-ozz-1980---slots-u21-3-crazy-train-u21-4-crazy-solo",
+      "notes": "Randy: Les Paul Custom, MXR Distortion+ always on (output 10, distortion 4, confirmed by Randy), MXR 10-band EQ (GW values, likely) into a rented Marshall 100 W (presence 5, bass 2, mid 6, treble 7, volume I 6; Variac 90-92 V per Norman). DISTORTION DIST+ and GRAPHIC EQ with the GW curve trimmed in the lows for the 1x12 (125 Hz +1, 250 Hz +4, 500 Hz +8 instead of +3/+7/+10, which boom and blur into a driven amp on a single 12; LEVEL -3; restore the printed values by ear if thin), BRIT STACK at moderate gain, bass low, treble high (Norman: brighter than Eddie), SAG +2 for the Variac. Studio double: subtle AMS chorus (confirmed, Norman): CHORUS low rate, low depth, low level. Gated heavily on the record: NS 32. Delay 408 ms on CTL1 (likely detail). Standard tuning.",
+      "effects": [
+        {
+          "type": "DISTORTION",
+          "params": {
+            "TYPE": "DIST+",
+            "DIST": 48,
+            "TONE": 0,
+            "EFFECT LEVEL": 70,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "GRAPHIC EQ",
+          "params": {
+            "31.5Hz": -2,
+            "63Hz": 0,
+            "125Hz": 1,
+            "250Hz": 4,
+            "500Hz": 8,
+            "1kHz": 6,
+            "2kHz": 3,
+            "4kHz": -2,
+            "8kHz": 0,
+            "16kHz": 3,
+            "LEVEL": -3
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 55,
+            "LEVEL": 65,
+            "BASS": 25,
+            "MIDDLE": 60,
+            "TREBLE": 70,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 32,
+            "RELEASE": 35,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "1.60 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 0,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "CHORUS",
+          "params": {
+            "TYPE": "MONO",
+            "DIRECT LEVEL": 100,
+            "RATE": 15,
+            "DEPTH": 15,
+            "EFFECT LEVEL": 35,
+            "LOW CUT": "FLAT",
+            "HIGH CUT": "FLAT",
+            "PRE-DELAY": 10,
+            "WAVEFORM": "TRI"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": false,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 408,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 20,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 10,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 10,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 84,
+      "name": "CRAZY SOLO",
+      "song": "Crazy Train solo",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
+      "live": "Loaded for the solo (+3 dB, triple-track double and echo on). CTL1 removes the double if the fast legato runs smear. Back to memory 3 for the riff.",
+      "memory_level": 100,
+      "source": "knowledge/tones/shred.md#crazy-train-ozzy-osbourne-blizzard-of-ozz-1980---slots-u21-3-crazy-train-u21-4-crazy-solo",
+      "notes": "Same chain as CRAZY TRAIN (confirmed for the album). The solo was played in many passes and triple-tracked (centre plus doubles left and right a few dB back, Norman): PITCH SHIFTER two voices at +/-6 cents with 15/25 ms pre-delay approximates the triple in mono. Same trimmed GRAPHIC EQ curve as U21-3 with slightly more 1 kHz (tone file: slightly higher mid boost), 408 ms delay on (likely), NS lower for sustain. Solo level +3 dB. Which guitar played the solo is unconfirmed.",
+      "effects": [
+        {
+          "type": "DISTORTION",
+          "params": {
+            "TYPE": "DIST+",
+            "DIST": 50,
+            "TONE": 0,
+            "EFFECT LEVEL": 70,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "GRAPHIC EQ",
+          "params": {
+            "31.5Hz": -2,
+            "63Hz": 0,
+            "125Hz": 1,
+            "250Hz": 4,
+            "500Hz": 8,
+            "1kHz": 8,
+            "2kHz": 3,
+            "4kHz": -2,
+            "8kHz": 0,
+            "16kHz": 3,
+            "LEVEL": -3
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 58,
+            "LEVEL": 65,
+            "BASS": 25,
+            "MIDDLE": 62,
+            "TREBLE": 68,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 28,
+            "RELEASE": 50,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "1.60 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 0,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "PITCH SHIFTER",
+          "on": true,
+          "params": {
+            "VOICE": "2 MONO",
+            "DIRECT LEVEL": 100,
+            "1:PITCH": 0,
+            "1:MODE": "MEDIUM",
+            "1:FINE": 6,
+            "1:PRE-DELAY": 15,
+            "1:LEVEL": 35,
+            "1:FEEDBACK": 0,
+            "2:PITCH": 0,
+            "2:MODE": "MEDIUM",
+            "2:FINE": -6,
+            "2:PRE-DELAY": 25,
+            "2:LEVEL": 35
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": true,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 408,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 18,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 10,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "PITCH SHIFTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    }
+  ]
+}

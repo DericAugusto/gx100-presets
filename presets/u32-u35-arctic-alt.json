@@ -1,0 +1,2065 @@
+{
+  "title": "Banks U32-U35: Arctic Monkeys, Tame Impala, 90s alternative and pop",
+  "setup": [
+    "Vox wah: parked (heel) and off; no preset in these banks uses it.",
+    "EXP1 (GX-100 #17) is a volume pedal in every preset: keep it toe down.",
+    "Levels: rhythm presets at the U01 reference (AIRD LEVEL about 65); AM EXTRA and CREEP CHORUS add +3 dB (PARAMETRIC EQ LEVEL). Clean presets: match by ear and log it in knowledge/rig-calibration.md.",
+    "U32-4 R U MINE is a new factory-style slot; the user's memory U50-4 'RUmine?' is never touched."
+  ],
+  "template_memory": 200,
+  "protected_slots": [
+    200
+  ],
+  "clear_assigns": true,
+  "allow_unverified": [
+    "FOOT VOLUME",
+    "TREMOLO",
+    "REVERB PLUS",
+    "OVERDRIVE",
+    "FUZZ",
+    "BOOSTER",
+    "CHORUS",
+    "OCTAVE",
+    "PHASER",
+    "DISTORTION",
+    "PITCH SHIFTER",
+    "AC GUITAR SIM"
+  ],
+  "presets": [
+    {
+      "slot": 125,
+      "name": "WANNA BE YOURS",
+      "song": "I Wanna Be Yours (AM, 2013)",
+      "guitar": "Position 4 (neck + middle), volume 10, tone 6; pick softly",
+      "live": "As loaded for the whole song (about 67 BPM). CTL1 adds a long, quiet echo for the last verses and the outro if the room is dry. EXP1 for swells.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#i-wanna-be-yours-am-2013---slot-u32-1-wanna-be-yours",
+      "notes": "Mood match only: no source documents this song's guitar, amp or effects (the tremolo and reverb character comes from tone sites, disputed). AM default rig is Selmer + Magnatone (no model of either); TWIN COMBO clean stands in. The famous Fairchild spring reverb was on the drum machine, not the guitar, so the spring here is a choice, not a fact. TREMOLO slow and medium deep (rate by ear to the 67 BPM feel); factory REVERB PLUS SPRING for the amp-reverb soak. REVERB PLUS SPRING (type 6) is used by factory presets although Tone Studio caps its TYPE display at ROOM L. CTL1 long ANALOG DELAY is unsourced (tone file: 'only if you like it'). Clean amp: match the level to the bank by ear.",
+      "effects": [
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 25,
+            "LEVEL": 62,
+            "BASS": 45,
+            "MIDDLE": 50,
+            "TREBLE": 55,
+            "PRESENCE": 45,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 12,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": -1,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "TREMOLO",
+          "params": {
+            "RATE": 32,
+            "DEPTH": 45,
+            "WAVEFORM": 50,
+            "EFFECT LEVEL": 100,
+            "TRIGGER": "OFF",
+            "RISE TIME": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 520,
+            "FEEDBACK": 25,
+            "EFFECT LEVEL": 18,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "2.50 kHz",
+            "MOD RATE": 20,
+            "MOD DEPTH": 10,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          },
+          "on": false
+        },
+        {
+          "type": "REVERB PLUS",
+          "params": {
+            "TYPE": "SPRING",
+            "TIME": 28,
+            "TONE": 0,
+            "EFFECT LEVEL": 26,
+            "DENSITY": 6,
+            "PRE-DELAY": 0,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "6.30 kHz",
+            "LOW DAMP": 0,
+            "HIGH DAMP": 0,
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 126,
+      "name": "505",
+      "song": "505 (Favourite Worst Nightmare, 2007)",
+      "guitar": "Position 4 (middle + neck), volume 10, tone 7; vibrato arm for the chord dips",
+      "live": "Verses as loaded (clean with edge). Press CTL1 for the build and the outro (low-gain TS808-style push); press again to go back.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#505-favourite-worst-nightmare-2007---slot-u32-2-505",
+      "notes": "Selmer Zodiac Twin 30 is the era amp (likely; no Selmer model): TWIN COMBO clean with a touch of edge. CTL1 = factory OVERDRIVE T-SCREAM at low drive for the outro build (TS808 + DSD-3 are a blog inference, disputed). Short ANALOG DELAY at low level for the DSD-3 echo and a SPRING for the amp reverb (both inferred). No tremolo: 'amp vibrato' is only in the same blog, add it by ear if wanted. The organ intro (Hammond, Turner; or a Morricone sample, disputed) has no guitar equivalent: the guitar enters after it. Standard tuning per tab sites (likely).",
+      "effects": [
+        {
+          "type": "OVERDRIVE",
+          "params": {
+            "TYPE": "T-SCREAM",
+            "DRIVE": 20,
+            "TONE": 0,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 35,
+            "LEVEL": 64,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 60,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 300,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 18,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB PLUS",
+          "params": {
+            "TYPE": "SPRING",
+            "TIME": 20,
+            "TONE": 0,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "PRE-DELAY": 0,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "6.30 kHz",
+            "LOW DAMP": 0,
+            "HIGH DAMP": 0,
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "OVERDRIVE",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 127,
+      "name": "DO I WANNA KNOW",
+      "song": "Do I Wanna Know? (AM, 2013)",
+      "guitar": "Position 5 (neck), volume 10, tone 5; let the riff ring",
+      "live": "Riff and verses as loaded. CTL1 adds a mid boost for the choruses and the last riffs (small level jump).",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#do-i-wanna-know-am-2013---slot-u32-3-do-i-wanna-know",
+      "notes": "Original: Vox Starstream XII 12-string with built-in fuzz/tremolo (confirmed), Valve Slapper fuzz into DM-1 then Selmer + Magnatone together (chain from one blog, disputed). GX-100: factory FUZZ '60S FUZZ at moderate fuzz (the boutique fuzz has no model, tune by ear) into DIAMOND AMP low gain (British valve stand-in for the Selmer), dark EQ with low-mid weight, subtle TREMOLO (both tracked guitars had subtle tremolo, likely). Approximations: a Strat cannot be a doubled 12-string; a light CHORUS plus a short ANALOG DELAY slapback (DM-1, documented on AM) thicken it. CTL1 = factory BOOSTER MID BOOST (live addition, not sourced). Tuning unknown (standard assumed).",
+      "effects": [
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "'60S FUZZ",
+            "FUZZ": 50,
+            "TONE": -10,
+            "EFFECT LEVEL": 50,
+            "BOTTOM": 5,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "BOOSTER",
+          "params": {
+            "TYPE": "MID BOOST",
+            "BOOST": 20,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DIAMOND AMP",
+            "GAIN": 35,
+            "LEVEL": 64,
+            "BASS": 55,
+            "MIDDLE": 60,
+            "TREBLE": 45,
+            "PRESENCE": 40,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 1,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "315 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 3,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -2,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "6.30 kHz"
+          }
+        },
+        {
+          "type": "TREMOLO",
+          "params": {
+            "RATE": 45,
+            "DEPTH": 25,
+            "WAVEFORM": 50,
+            "EFFECT LEVEL": 100,
+            "TRIGGER": "OFF",
+            "RISE TIME": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "CHORUS",
+          "params": {
+            "TYPE": "MONO",
+            "DIRECT LEVEL": 100,
+            "RATE": 15,
+            "DEPTH": 25,
+            "EFFECT LEVEL": 35,
+            "LOW CUT": "200 Hz",
+            "HIGH CUT": "8.00 kHz",
+            "PRE-DELAY": 14,
+            "WAVEFORM": "SINE",
+            "OUTPUT MODE": "MONO"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 90,
+            "FEEDBACK": 0,
+            "EFFECT LEVEL": 25,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "2.50 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 12,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 14,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "BOOSTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 128,
+      "name": "R U MINE",
+      "song": "R U Mine? (single 2012, AM)",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; position 5 for the lead fills",
+      "live": "Riff as loaded, hit hard and tight. CTL1 adds the DM-1-style echo for the lead fills (switch to the neck pickup). For a full solo use U33-4 AM EXTRA.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#r-u-mine-single-2012-am---slot-u32-4-r-u-mine",
+      "notes": "Not the user's protected memory U50-4 'RUmine?' (untouched). Cornell The First Fuzz (database, likely) into a Selmer Zodiac (guess, disputed): factory FUZZ '60S FUZZ at moderate fuzz into DIAMOND AMP crunch-clean, as the tone file warns not to use too much gain (riff is two guitars plus bass in unison). EQ adds low-mid weight for the Strat humbucker. CTL1 ANALOG DELAY: Boss DM-1 is in the AM rig list, not tied to this song. Tuning unknown (standard assumed).",
+      "effects": [
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "'60S FUZZ",
+            "FUZZ": 55,
+            "TONE": 0,
+            "EFFECT LEVEL": 52,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DIAMOND AMP",
+            "GAIN": 40,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 60,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 22,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.60 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 330,
+            "FEEDBACK": 25,
+            "EFFECT LEVEL": 25,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          },
+          "on": false
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 10,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 129,
+      "name": "SNAP OUT OF IT",
+      "song": "Snap Out of It (AM, 2013)",
+      "guitar": "Position 2 (bridge inner coil + middle), volume 10, tone 8",
+      "live": "Verses as loaded (light compression, clean with bite). CTL1 adds the fuzz for the 'buzz-saw' riffs and choruses.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#snap-out-of-it-am-2013---slot-u33-1-snap-out-of-it",
+      "notes": "Generic AM rhythm tone: guitar, amp and effects are unknown for this song. DELUXE COMBO clean with edge plus a light COMPRESSOR, as the tone file proposes. CTL1 = factory FUZZ '60S FUZZ at low fuzz for the 'buzz-saw guitar riffs' a review describes (the fuzz family is from the AM rig list, not this song). Standard tuning, barre chords, no capo (one tutorial, likely).",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 30,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "'60S FUZZ",
+            "FUZZ": 40,
+            "TONE": 5,
+            "EFFECT LEVEL": 48,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DELUXE COMBO",
+            "GAIN": 40,
+            "LEVEL": 64,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 60,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 18,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 10,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 14,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "FUZZ",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 130,
+      "name": "FLUORESCENT",
+      "song": "Fluorescent Adolescent (Favourite Worst Nightmare, 2007)",
+      "guitar": "Position 2 or 4, volume 10, tone 8; bright and jangly",
+      "live": "As loaded for verses and choruses (clean, bright, slight breakup when picked hard). CTL1 adds a low-drive push for the louder last chorus and lead lines.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#fluorescent-adolescent-favourite-worst-nightmare-2007---slot-u33-2-fluorescent",
+      "notes": "No hard source: Selmer clean with chime and breakup (Equipboard, disputed); guitars disputed (Gretsch live). DIAMOND AMP at low gain gives the chime and light breakup, COMPRESSOR light keeps the jangle even, a short spring for the amp reverb. Effects on the record are unknown (tone sites contradict each other), so CTL1 X DISTORTION at low drive is a live addition. Clean amp: match the level to the bank by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 35,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "X DISTORTION",
+          "params": {
+            "DRIVE": 12,
+            "TONE": 5,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DIAMOND AMP",
+            "GAIN": 38,
+            "LEVEL": 63,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 62,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": -1,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB PLUS",
+          "params": {
+            "TYPE": "SPRING",
+            "TIME": 15,
+            "TONE": 0,
+            "EFFECT LEVEL": 15,
+            "DENSITY": 6,
+            "PRE-DELAY": 0,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "6.30 kHz",
+            "LOW DAMP": 0,
+            "HIGH DAMP": 0,
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 131,
+      "name": "ARABELLA",
+      "song": "Arabella (AM, 2013)",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 8 for the riff; position 5 for the solo",
+      "live": "Riff and verses as loaded. Solo: switch to the neck pickup and press CTL1 (fuzz lead plus echo); press again after the solo.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#arabella-am-2013---slots-u33-3-arabella-u33-4-am-extra",
+      "notes": "Sabbath-style riff ('a 70s rock thing', Turner, snippet). Guitar disputed (Duo Jet or SG), amp in the Selmer + Magnatone family (likely). BRIT STACK at crunch with low-mid weight for the riff. Solo: Ford's 'Les Paul neck-pickup' fuzz sound (Valve Slapper, 'not a Big Muff', from the 2011 sessions, likely carried over): factory FUZZ MUFF FUZZ as the tone file proposes (the Valve Slapper has no model) plus ANALOG DELAY, both on CTL1. Set the FUZZ EFFECT LEVEL so the solo sits about +3 dB above the riff (match by ear). The MXR Micro Amp boost (database) is not added. Tuning unknown.",
+      "effects": [
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "MUFF FUZZ",
+            "FUZZ": 55,
+            "TONE": -10,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 50,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 65,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 22,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 1,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 3,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 380,
+            "FEEDBACK": 25,
+            "EFFECT LEVEL": 22,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          },
+          "on": false
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 12,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "FUZZ",
+            "mode": "TOGGLE"
+          },
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 132,
+      "name": "AM EXTRA",
+      "song": "AM fuzz lead (R U Mine and Arabella solos, AM-era leads)",
+      "guitar": "Position 5 (neck), volume 10, tone 5",
+      "live": "A solo preset: louder than the riff presets. CTL1 removes the echo for tight fills; EXP1 for swells.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#arabella-am-2013---slots-u33-3-arabella-u33-4-am-extra",
+      "notes": "AM EXTRA is undefined in the bank map; it follows the tone file proposal 'AM FUZZ LEAD': the shared AM solo tone, neck pickup and fuzz into a Selmer-style clean amp, reusable for the R U Mine and Arabella solos (alternative 'Why'd You Only Call Me When You're High?' is not researched). Ford (SOS, Suck It And See 2011, not AM itself): Valve Slapper leads with a 'Les Paul neck-pickup sound'. factory FUZZ '60S FUZZ with tone rolled back into DIAMOND AMP at clean gain (no Selmer model), ANALOG DELAY for the DM-1 (AM rig list), spring reverb. Solo level: PARAMETRIC EQ LEVEL +3 dB.",
+      "effects": [
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "'60S FUZZ",
+            "FUZZ": 70,
+            "TONE": -10,
+            "EFFECT LEVEL": 52,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DIAMOND AMP",
+            "GAIN": 30,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 65,
+            "TREBLE": 50,
+            "PRESENCE": 45,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.25 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "6.30 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 360,
+            "FEEDBACK": 25,
+            "EFFECT LEVEL": 25,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB PLUS",
+          "params": {
+            "TYPE": "SPRING",
+            "TIME": 18,
+            "TONE": 0,
+            "EFFECT LEVEL": 16,
+            "DENSITY": 6,
+            "PRE-DELAY": 0,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "6.30 kHz",
+            "LOW DAMP": 0,
+            "HIGH DAMP": 0,
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 133,
+      "name": "LESS I KNOW",
+      "song": "The Less I Know the Better (Currents, 2015)",
+      "guitar": "Position 4 (neck + middle), volume 10, tone 6; muted, plucked funk",
+      "live": "Chords and rhythm bed as loaded. CTL1 adds the octave down for the bass-line riff played on the low strings. The real guitar parts after the first two minutes (chorus, outro) are closest with CTL1 off.",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#the-less-i-know-the-better-currents-2015---slot-u34-1-less-i-know",
+      "notes": "Not reproducible: the first two minutes are all Roland GR-55 guitar synth (organ, strings, guitar, bass from a synth pickup, confirmed by Parker); the GX-100 has no guitar synth, so this is a guitar stand-in. Parker's order (modulation first, overdrive at the end, live): heavy COMPRESSOR D-COMP (Dyna Comp in his gear list), factory OCTAVE -1 (CTL1) for the GR-55 bass line, factory CHORUS, then NATURAL amp with a little grit as the end-of-chain overdrive. Key C# minor, 118 BPM; Parker tunes DGCFAD live (studio unknown). Clean amp: match by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "D-COMP",
+            "SUSTAIN": 65,
+            "ATTACK": 40,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "OCTAVE",
+          "params": {
+            "-2 OCT": 0,
+            "-1 OCT": 70,
+            "DIRECT LEVEL": 60
+          },
+          "on": false
+        },
+        {
+          "type": "CHORUS",
+          "params": {
+            "TYPE": "MONO",
+            "DIRECT LEVEL": 100,
+            "RATE": 25,
+            "DEPTH": 40,
+            "EFFECT LEVEL": 50,
+            "LOW CUT": "200 Hz",
+            "HIGH CUT": "8.00 kHz",
+            "PRE-DELAY": 14,
+            "WAVEFORM": "SINE",
+            "OUTPUT MODE": "MONO"
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "NATURAL",
+            "GAIN": 45,
+            "LEVEL": 62,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "1.60 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 8,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 10,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "OCTAVE",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 134,
+      "name": "LET IT HAPPEN",
+      "song": "Let It Happen (Currents, 2015)",
+      "guitar": "Position 2 (bridge inner coil + middle), volume 10, tone 7",
+      "live": "Phased, compressed, fuzzy accent guitar as loaded; roll the guitar volume to about 6 for a cleaner phased part. Hold CTL1 for the skipping-CD stutter (SLICER while held; set RATE by ear).",
+      "memory_level": 100,
+      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#let-it-happen-currents-2015---slot-u34-2-let-it-happen",
+      "notes": "Mostly a synth track: the guitar is an accent (phased, compressed, fuzzy; MusicRadar inference, likely). Parker's owned gear (Small Stone, Dyna Comp, Fuzz Face, AC30) is not confirmed for this song. COMPRESSOR D-COMP, low-gain FUZZ '60S FUZZ always on (the tone file's 'fuzzy' accent; Guitar Chalk's clean-phased claim is disputed, so the guitar volume cleans it), DIAMOND AMP clean, PHASER 4 STAGE (Small Stone-like, my choice), ANALOG DELAY low (Carbon Copy-like). CTL1 MOMENT = SLICER P1 (tone file proposal for the skipping-CD glitch; the studio method is unknown and a slicer gates rather than repeats, so this is an approximation). Synth pads not reproducible. Clean amp: match by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "D-COMP",
+            "SUSTAIN": 50,
+            "ATTACK": 45,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "'60S FUZZ",
+            "FUZZ": 30,
+            "TONE": 0,
+            "EFFECT LEVEL": 48,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DIAMOND AMP",
+            "GAIN": 30,
+            "LEVEL": 62,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 0,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "PHASER",
+          "params": {
+            "STAGE": "4 STAGE",
+            "RATE": 30,
+            "DEPTH": 60,
+            "RESONANCE": 30,
+            "MANUAL": 50,
+            "STEP RATE": 0,
+            "EFFECT LEVEL": 100,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "SLICER",
+          "params": {
+            "PATTERN": "P1",
+            "RATE": 80,
+            "TRIGGER": "ON",
+            "EFFECT LEVEL": 100,
+            "ATTACK": 10,
+            "DUTY": 50,
+            "DIRECT MIX": 0
+          },
+          "on": false
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 420,
+            "FEEDBACK": 25,
+            "EFFECT LEVEL": 20,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 15,
+            "MOD DEPTH": 10,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 18,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 16,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "SLICER",
+            "mode": "MOMENT"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 135,
+      "name": "CREEP VERSE",
+      "song": "Creep (Pablo Honey, 1993) verses",
+      "guitar": "Position 4 (neck + middle), volume 8, tone 8; pick softly",
+      "live": "Verse arpeggios as loaded. Before the first two choruses either press CTL1 (the distortion on this pickup; press again for the next verse) or switch to U34-4 for the full chorus sound. Last chorus (arpeggiated): stay here.",
+      "memory_level": 100,
+      "source": "knowledge/tones/alt-pop.md#creep-pablo-honey-1993---slots-u34-3-creep-verse-u34-4-creep-chorus",
+      "notes": "Fender Eighty-Five small solid-state combo was 'responsible for the Creep sound' (Melody Maker quote, likely): TWIN COMBO clean stands in (Fender voicing, no solid-state model). Who plays the clean arpeggio and its chain are unknown (fan tremolo/chorus chains not used). Almost dry: the band wanted no reverb (Mixdown), ROOM very low. CTL1 = the same factory DISTORTION GUV DS as U34-4 (ShredMaster stand-in) as a quick alternative to changing memory. Clean amp: match the level to U34-4 by ear.",
+      "effects": [
+        {
+          "type": "DISTORTION",
+          "params": {
+            "TYPE": "GUV DS",
+            "DIST": 75,
+            "TONE": 5,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 28,
+            "LEVEL": 62,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 58,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 0,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 6,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 8,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 136,
+      "name": "CREEP CHORUS",
+      "song": "Creep (Pablo Honey, 1993) pre-chorus noise and choruses",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
+      "live": "The 'dead note' stabs: release the fret hand and rake hard; the noise suppressor cuts each stab. Choruses as loaded. CTL1 adds a mid boost for the bursts in the middle eight; press again after.",
+      "memory_level": 100,
+      "source": "knowledge/tones/alt-pop.md#creep-pablo-honey-1993---slots-u34-3-creep-verse-u34-4-creep-chorus",
+      "notes": "Telecaster Plus (Lace Sensor) through a Marshall ShredMaster into the Fender Eighty-Five (secondary sources, likely). No ShredMaster model: factory DISTORTION GUV DS (Marshall Guv'nor, its sibling) carries the gain into a clean TWIN COMBO (Fender), rather than the BRIT STACK/MAXIMUM the tone file also lists, because the original amp was a clean Fender. NOISE SUPPRESSOR 30 so the stabs stop dead (tone file). Louder than the verse by PARAMETRIC EQ LEVEL +3 dB (the guitar 'punched you in the face'). Almost dry (no reverb wanted). CTL1 factory BOOSTER MID BOOST is a live addition. The hard right hand makes the noise: high gain with soft picking sounds smooth (pitfall). Standard tuning (not stated).",
+      "effects": [
+        {
+          "type": "DISTORTION",
+          "params": {
+            "TYPE": "GUV DS",
+            "DIST": 75,
+            "TONE": 5,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "BOOSTER",
+          "params": {
+            "TYPE": "MID BOOST",
+            "BOOST": 20,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 28,
+            "LEVEL": 64,
+            "BASS": 45,
+            "MIDDLE": 60,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 30,
+            "RELEASE": 25,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 1,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 5,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 6,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "BOOSTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 137,
+      "name": "NO SURPRISES",
+      "song": "No Surprises (OK Computer, 1997)",
+      "guitar": "Position 5 (neck), volume 10, tone 7; play the riff high on the neck (capo 15 is impractical)",
+      "live": "As loaded: guitar plus an octave-up 'glockenspiel' blend. CTL1 removes the octave for the parts without the glockenspiel.",
+      "memory_level": 100,
+      "source": "knowledge/tones/alt-pop.md#no-surprises-ok-computer-1997---slot-u35-1-no-surprises",
+      "notes": "O'Brien's Rickenbacker 360 with a capo (confirmed; 15th fret likely), doubled by Greenwood on glockenspiel (likely). Amp and effects unknown: TWIN COMBO clean, light D-COMP, PLATE and a very low slow echo are the tone file's proposal, not the original. Factory PITCH SHIFTER +12 at a low blend stands in for the glockenspiel doubling (the tone file names OCTAVE/POLY OCTAVE, but OCTAVE only goes down). A single guitar stays thinner than guitar plus glockenspiel. Clean amp: match by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "D-COMP",
+            "SUSTAIN": 35,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "PITCH SHIFTER",
+          "params": {
+            "VOICE": "1 VOICE",
+            "DIRECT LEVEL": 100,
+            "1:PITCH": 12,
+            "1:MODE": "MEDIUM",
+            "1:FINE": 0,
+            "1:PRE-DELAY": 0,
+            "1:LEVEL": 30,
+            "1:FEEDBACK": 0,
+            "2:PITCH": 0,
+            "2:MODE": "MEDIUM",
+            "2:FINE": 0,
+            "2:PRE-DELAY": 0,
+            "2:LEVEL": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 25,
+            "LEVEL": 62,
+            "BASS": 40,
+            "MIDDLE": 50,
+            "TREBLE": 62,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 12,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": -1,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 450,
+            "FEEDBACK": 15,
+            "EFFECT LEVEL": 12,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "2.50 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 15,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 15,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "PITCH SHIFTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 138,
+      "name": "LOSING RELIGION",
+      "song": "Losing My Religion (Out of Time, 1991)",
+      "guitar": "Position 5 (neck), volume 10, tone 7; pick near the bridge, riff on the high strings (A minor)",
+      "live": "Mandolin riff as loaded. CTL1 adds an octave-up blend to put lower-string parts in the mandolin register.",
+      "memory_level": 100,
+      "source": "knowledge/tones/alt-pop.md#losing-my-religion-out-of-time-1991---slot-u35-2-losing-religion",
+      "notes": "Approximation: the riff is a mandolin (confirmed), doubled (Litt, likely), with acoustic guitar and strings; an electric Strat cannot match it. Factory AC GUITAR SIM after the COMPRESSOR into a flat TRANSPARENT amp, LOW CUT 200 Hz and a high-mid lift for a thin bright attack, and a very short ANALOG DELAY slapback to imitate the doubled mandolin (my proposal). CTL1 factory PITCH SHIFTER +12 is the tone file's 'octave up' idea. Clean: match by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 40,
+            "ATTACK": 60,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "PITCH SHIFTER",
+          "params": {
+            "VOICE": "1 VOICE",
+            "DIRECT LEVEL": 100,
+            "1:PITCH": 12,
+            "1:MODE": "MEDIUM",
+            "1:FINE": 0,
+            "1:PRE-DELAY": 0,
+            "1:LEVEL": 40,
+            "1:FEEDBACK": 0,
+            "2:PITCH": 0,
+            "2:MODE": "MEDIUM",
+            "2:FINE": 0,
+            "2:PRE-DELAY": 0,
+            "2:LEVEL": 0
+          },
+          "on": false
+        },
+        {
+          "type": "AC GUITAR SIM",
+          "params": {
+            "BODY": 40,
+            "LOW": 40,
+            "HIGH": 62,
+            "LEVEL": 62
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TRANSPARENT",
+            "GAIN": 20,
+            "LEVEL": 62,
+            "BASS": 40,
+            "MIDDLE": 50,
+            "TREBLE": 60,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 12,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": -2,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 3,
+            "LOW CUT": "200 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 35,
+            "FEEDBACK": 0,
+            "EFFECT LEVEL": 45,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "6.30 kHz",
+            "MOD RATE": 0,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 8,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "PITCH SHIFTER",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 139,
+      "name": "FEELING GOOD",
+      "song": "Feeling Good (Muse version, Origin of Symmetry 2001)",
+      "guitar": "Verses: position 5 (neck), volume 8, tone 5. Heavy section: position 1 (bridge humbucker), volume 10",
+      "live": "Verses: the Wurlitzer figure, clean and warm. CTL1 for the heavy section: fuzz plus octave down imitates Wolstenholme's distorted bass line; press again for quiet parts.",
+      "memory_level": 100,
+      "source": "knowledge/tones/alt-pop.md#feeling-good---slot-u35-3-feeling-good",
+      "notes": "Version is an open choice (docs/project.md): this follows the tone file proposal, the Muse version, because no version has a real guitar part (Muse: Bellamy on Wurlitzer, Wolstenholme distorted bass, no guitar credited; Buble's Dean Parks part is unknown). The user should confirm. Verses: BRIT STACK at low gain, neck pickup, for the 'Dirty Wurly'. CTL1: factory FUZZ MUFF FUZZ and factory OCTAVE -1 in blend for the fuzz-bass line (tone file proposal). Match the CTL1 jump by ear (FUZZ EFFECT LEVEL).",
+      "effects": [
+        {
+          "type": "FUZZ",
+          "params": {
+            "TYPE": "MUFF FUZZ",
+            "FUZZ": 60,
+            "TONE": -5,
+            "EFFECT LEVEL": 50,
+            "BOTTOM": 10,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          },
+          "on": false
+        },
+        {
+          "type": "OCTAVE",
+          "params": {
+            "-2 OCT": 0,
+            "-1 OCT": 60,
+            "DIRECT LEVEL": 70
+          },
+          "on": false
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 30,
+            "LEVEL": 64,
+            "BASS": 55,
+            "MIDDLE": 55,
+            "TREBLE": 50,
+            "PRESENCE": 45,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "315 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 18,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 14,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "FUZZ",
+            "mode": "TOGGLE"
+          },
+          {
+            "source": "CTL1",
+            "toggle": "OCTAVE",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 140,
+      "name": "HAPPY TOGETHER",
+      "song": "Happy Together (The Turtles, 1967)",
+      "guitar": "Position 4 (neck + middle), volume 10, tone 8",
+      "live": "Verse jangle as loaded (intro single notes, sparse chords). CTL1 adds a light chorus to thicken the choruses like a 12-string; press again for the verses.",
+      "memory_level": 100,
+      "source": "knowledge/tones/alt-pop.md#happy-together-turtles-1967---slot-u35-4-happy-together",
+      "notes": "Guitar is secondary to horns and vocals. Al Nichol lead, Jim Tucker rhythm (likely); Rickenbacker 360/12 only on gear sites (disputed); amp and effects unknown. DIAMOND AMP clean with BOSS COMP and a low PLATE (tone file proposal). CTL1 factory CHORUS light as the 12-string thickener the tone file suggests if the intro is a 12-string. Clean amp: match by ear.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 35,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DIAMOND AMP",
+            "GAIN": 28,
+            "LEVEL": 62,
+            "BASS": 45,
+            "MIDDLE": 55,
+            "TREBLE": 60,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 12,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": -1,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 0,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "CHORUS",
+          "params": {
+            "TYPE": "MONO",
+            "DIRECT LEVEL": 100,
+            "RATE": 15,
+            "DEPTH": 25,
+            "EFFECT LEVEL": 40,
+            "LOW CUT": "200 Hz",
+            "HIGH CUT": "8.00 kHz",
+            "PRE-DELAY": 14,
+            "WAVEFORM": "SINE",
+            "OUTPUT MODE": "MONO"
+          },
+          "on": false
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 15,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 14,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "CHORUS",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1363 @@
+{
+  "title": "Banks U02-U04: Led Zeppelin (2) and Cream / Clapton",
+  "setup": [
+    "Vox wah: parked fully back (heel) or off except in U03-4 WHITE ROOM WAH, where it is rocked for the solo.",
+    "EXP1 (GX-100 #17) is a volume pedal in every preset: keep it toe down (full volume).",
+    "U02-3 KASHMIR needs the guitar retuned to DADGAD; retune to standard before U02-4.",
+    "Woman tone (U03-1, U03-2, U04-2, partly U03-3 and U04-1): guitar volume 10, tone knob rolled down as the 'guitar' line says; the amps are voiced bright to rebuild the treble.",
+    "Bank loudness: the solo presets U02-2, U03-2, U03-4 and U04-2 are +3 dB (PARAMETRIC EQ LEVEL); the clean-ish presets (U02-1, U04-3) need a match by ear at the first listening test."
+  ],
+  "template_memory": 200,
+  "protected_slots": [
+    200
+  ],
+  "clear_assigns": true,
+  "allow_unverified": [
+    "FOOT VOLUME",
+    "SPACE ECHO",
+    "WAH",
+    "ROTARY"
+  ],
+  "presets": [
+    {
+      "slot": 5,
+      "name": "SIBLY CLEAN",
+      "song": "Since I've Been Loving You: intro, verses and rhythm",
+      "guitar": "Position 4 (neck + middle), volume 5-6, tone 8; volume 10 for the louder verse stabs",
+      "live": "Intro and quiet verses at guitar volume 5-6; turn up to 10 for the loud chord stabs. CTL1 adds a light push for the climactic verses. Solo: press memory 6 (SIBLY SOLO).",
+      "memory_level": 100,
+      "source": "knowledge/tones/led-zeppelin.md#since-ive-been-loving-you-led-zeppelin-iii-1970",
+      "notes": "Amp disputed: a 100 W Marshall (Guitar Player) or a forgotten, knobless amp in the room (Manning, secondhand); guitar disputed (Les Paul most cited). Dynamics came from pick attack and the guitar volume pot, so this is one BRIT STACK set at the edge of breakup (GAIN 45, GAIN SW LOW): clean at guitar volume 5-6, light grit at 10. Position 4 follows the tone file proposal (3-4); the bridge with volume low is a forum claim, try position 1 at volume 4 as the alternative. EQ adds Les Paul low-mid body. No effects documented; a medium room reverb stands in for the live take's room (approximation). CTL1 X DISTORTION is a live addition. Clean-ish amp: match its level to U01-1 by ear.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 5,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 45,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 65,
+            "TREBLE": 55,
+            "PRESENCE": 50,
+            "GAIN SW": "LOW",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 15,
+            "RELEASE": 50,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 1,
+            "HIGH GAIN": -1,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 15,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 6,
+      "name": "SIBLY SOLO",
+      "song": "Since I've Been Loving You: guitar solo",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 8 (position 2 for a thinner, more nasal voice)",
+      "live": "Loaded louder than U02-1 (+3 dB). CTL1 adds sustain for the climax of the solo (high bends). After the solo, press memory 5 to return to the verse sound.",
+      "memory_level": 100,
+      "source": "knowledge/tones/led-zeppelin.md#since-ive-been-loving-you-led-zeppelin-iii-1970",
+      "notes": "Warm, saturated, sustained lead with expressive bends; bridge/middle pickup per the tone file. Same disputed amp as U02-1: BRIT STACK with more gain (GAIN SW MID), mids up, light compression for sustain (no heavy compression documented). Page said he could not get the sound he wanted from the amp, so the original is rawer than most covers: keep pick attack. The proposal's BLUES OD was not used: no pedal is documented and the X DISTORTION push (CTL1) covers the climax. Echoplex is a single weak source: no echo, room reverb only. Louder than U02-1 by PARAMETRIC EQ LEVEL +3 dB.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 25,
+            "ATTACK": 60,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 5,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 5,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 72,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 75,
+            "TREBLE": 55,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 15,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 7,
+      "name": "KASHMIR",
+      "song": "Kashmir main riff and overdubs (DADGAD)",
+      "guitar": "Retune to DADGAD (low to high D A D G A D). Position 1, volume 10, tone 7; position 2 for a thinner, Danelectro-like voice",
+      "live": "Riff as loaded. CTL1 adds a tape-style echo for the slide trails and the bridge sections; press again for the riff.",
+      "memory_level": 100,
+      "source": "knowledge/tones/led-zeppelin.md#kashmir-physical-graffiti-1975",
+      "notes": "DADGAD is confirmed: the preset assumes the Strat is retuned (standard tuning loses the drone). Guitar disputed (Danelectro 3021 per Page 2020, or the '59 Les Paul per Nevison); amp not named, gain level unknown, so BRIT STACK at moderate gain (GAIN 55) per the tone file, chosen by the described droning tone. Confirmed studio chain (Nevison): Helios or 1176 limiters (COMPRESSOR, moderate), Revox tape delay with varispeed (CTL1 ANALOG DELAY with slight modulation, 375 ms = an eighth at about 80 bpm; timing on the record unknown) and an AKG BX20 spring (REVERB PLATE as the smoother studio stand-in; an amp-style SPRING would twang). The phaser on the record is on the drums, not the guitar. The electric 12-string slide trails cannot be reproduced (no 12-string on a GX-100).",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 40,
+            "ATTACK": 45,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 55,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 65,
+            "TREBLE": 55,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 1,
+            "HIGH GAIN": -1,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "ANALOG DELAY",
+          "on": false,
+          "params": {
+            "TYPE": "MONO",
+            "TIME": 375,
+            "FEEDBACK": 25,
+            "EFFECT LEVEL": 25,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "3.15 kHz",
+            "MOD RATE": 15,
+            "MOD DEPTH": 10,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "CARRYOVER": "OFF"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "PLATE",
+            "TIME": 18,
+            "PRE-DELAY": 20,
+            "EFFECT LEVEL": 18,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ANALOG DELAY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 8,
+      "name": "ZEP EXTRA",
+      "song": "Stairway to Heaven: electric rhythm and the guitar solo (tone file proposal for ZEP EXTRA)",
+      "guitar": "Rhythm (fanfare chords, final riff): position 1, volume 10, tone 8. Solo: position 2 (Telecaster bridge stand-in), volume 10, tone 10",
+      "live": "Fanfare and rhythm as loaded. Solo: switch to position 2 and press CTL1 (push plus tape echo); press CTL1 again and go back to position 1 for 'And as we wind on down the road'.",
+      "memory_level": 100,
+      "source": "knowledge/tones/led-zeppelin.md#for-our-rig-proposal-not-verified",
+      "notes": "ZEP EXTRA was undefined; the tone file proposes Stairway to Heaven (Telecaster solo, Les Paul/Marshall, Echoplex), so it is built here and the name stays ZEP EXTRA. The tone file has no Stairway section: only the IV rig row backs it (Telecaster for the Stairway solo, confirmed; amps mostly a Hiwatt, 'possibly one Marshall'). The Supro amp often quoted for this solo is not in the tone file sources: unverified. The acoustic intro and the 12-string parts are not covered (no acoustic or 12-string here). BRIT STACK at moderate gain per the proposal, mids forward. The Strat has no bridge single coil: position 2 plus the EQ upper-mid bite approximates the Tele bridge. CTL1 adds a small X DISTORTION push (slight level lift) and a factory SPACE ECHO (tape echo, closer to an Echoplex than ANALOG DELAY) as a short, quiet slap; the Echoplex on this solo is the proposal's claim, unsourced, so keep it subtle.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 10,
+            "EFFECT LEVEL": 62,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 62,
+            "LEVEL": 65,
+            "BASS": 45,
+            "MIDDLE": 70,
+            "TREBLE": 60,
+            "PRESENCE": 55,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 50,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "SPACE ECHO",
+          "on": false,
+          "params": {
+            "TIME": 160,
+            "FEEDBACK": 10,
+            "EFFECT LEVEL": 18,
+            "DIRECT LEVEL": 100,
+            "HIGH CUT": "4.00 kHz",
+            "MOD RATE": 50,
+            "MOD DEPTH": 0,
+            "DUCK SENS": 0,
+            "DUCK PRE": 0,
+            "DUCK POST": 0,
+            "HEAD": "1",
+            "WOW FLUTTER": 30,
+            "CARRYOVER": "ON"
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 12,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 15,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          },
+          {
+            "source": "CTL1",
+            "toggle": "SPACE ECHO",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 9,
+      "name": "SUNSHINE RIFF",
+      "song": "Sunshine of Your Love: riff, verses and chorus",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 1-2 (woman tone); volume 7-8 for the lighter riff",
+      "live": "Riff as loaded; the guitar volume cleans it up. CTL1 adds a small push for the chorus ('I've been waiting so long'). Solo: press memory 10 (SUNSHINE SOLO).",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#sunshine-of-your-love-disraeli-gears-1967",
+      "notes": "Woman tone (Clapton's 1968 demo, confirmed): humbucker, volume 10, tone at 0-1 into a cranked Marshall, which rebuilds treble and sustain. Fool SG bridge pickup, volume 10, tone 1 (one article; others say either pickup): the Strat bridge humbucker with its own tone knob (Player HSS) is the closest. Marshall JTM45/100 stacks (confirmed: stacks; model disputed), normal channel with all EQ at 10 (one article): BRIT STACK with high BASS, MIDDLE, TREBLE and PRESENCE so the rolled-off tone gets its treble back. Gain moderate (thick but singing, volume-pot cleanup). EQ adds SG low-mid weight. Dowd: the room is 30-40 percent of the record (Atlantic, close ribbon plus a mic 2.5 ft back), hence a fuller ROOM reverb than U01. No effects documented; CTL1 is a live addition.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 5,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 62,
+            "LEVEL": 65,
+            "BASS": 75,
+            "MIDDLE": 80,
+            "TREBLE": 75,
+            "PRESENCE": 70,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 12,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 22,
+            "DENSITY": 7,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 10,
+      "name": "SUNSHINE SOLO",
+      "song": "Sunshine of Your Love: guitar solo",
+      "guitar": "Position 5 (neck), volume 10, tone 2-3 (woman tone); alternative position 1 with tone 0",
+      "live": "Loaded louder than U03-1 (+3 dB). CTL1 adds sustain for the long held notes. After the solo press memory 9.",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#sunshine-of-your-love-disraeli-gears-1967",
+      "notes": "Woman tone (Clapton's 1968 demo, confirmed): humbucker, volume 10, tone at 0-1 into a cranked Marshall, which rebuilds treble and sustain. Neck pickup for the solo (one article): the Strat neck is a single coil, thinner than the SG humbucker, so the tone file pitfall applies: amp BASS and MIDDLE plus EQ low-mid +3 dB at 315 Hz compensate, not more gain. If it stays thin, try position 1 with tone 0. Same Marshall as U03-1 with a bit more gain; light COMPRESSOR stands in for the sustain of a 125-130 dB room. Thick, vocal, singing tone; the solo quotes 'Blue Moon'. Louder than U03-1 by PARAMETRIC EQ LEVEL +3 dB. Same room as U03-1.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 25,
+            "ATTACK": 60,
+            "LEVEL": 50,
+            "TONE": -5,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 0,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 5,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 70,
+            "LEVEL": 65,
+            "BASS": 70,
+            "MIDDLE": 80,
+            "TREBLE": 70,
+            "PRESENCE": 65,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 1,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "315 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 3,
+            "HIGH-MID FREQ": "1.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 12,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 22,
+            "DENSITY": 7,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 11,
+      "name": "WHITE ROOM",
+      "song": "White Room: intro chords, verses and chorus (parked wah fills on CTL1)",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 3-5 (woman-tone leaning)",
+      "live": "Intro chords and chorus as loaded; leave the Vox wah off. CTL1 engages the internal wah parked half-way for the nasal verse fills; press again for the chorus. Solo: press memory 12 (WHITE ROOM WAH).",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#white-room-wheels-of-fire-1968",
+      "notes": "Wah confirmed as a Vox (Clapton, 1970; model disputed); guitar and amp not tied to this track (Fool SG and a Marshall by era, unknown). The tone file describes a fixed-filter wah in the verses and full sweeps in the solo, so this preset carries the parked sound: factory WAH VO WAH (V846 model) at PEDAL POSITION 55, before the amp, on CTL1; the rocked wah of the solo is the real Vox pedal in U03-4. The parked position is a guess: move PEDAL POSITION 40-70 by ear. BRIT STACK at moderate gain with the woman-tone EQ of U03-1. Overdubbed, doubled guitars on the record cannot be reproduced by one guitar.",
+      "effects": [
+        {
+          "type": "WAH",
+          "on": false,
+          "params": {
+            "WAH TYPE": "VO WAH",
+            "PEDAL POSITION": 55,
+            "PEDAL MIN": 0,
+            "PEDAL MAX": 100,
+            "EFFECT LEVEL": 100,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 62,
+            "LEVEL": 65,
+            "BASS": 70,
+            "MIDDLE": 75,
+            "TREBLE": 70,
+            "PRESENCE": 65,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 14,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 20,
+            "DENSITY": 7,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "WAH",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 12,
+      "name": "WHITE ROOM WAH",
+      "song": "White Room: wah solo and outro",
+      "guitar": "Position 1, volume 10, tone 6 (position 4 for a softer outro)",
+      "live": "Rock the real Vox V847-A wah (it sits before the GX-100, as on the original, wah before drive). Loaded louder than U03-3 (+3 dB). CTL1 adds sustain for the outro. After the solo press memory 11.",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#white-room-wheels-of-fire-1968",
+      "notes": "Full wah sweeps in the solo on a Vox (confirmed; model disputed: V846 or Clyde McCoy type). The user's V847-A is a close relative, so no internal WAH block. Fat Marshall gain behind it: BRIT STACK a bit hotter than U03-3; mids slightly lower than the rhythm so the wah peak cuts; tone knob higher than in U03-3 because the wah already darkens the heel position. Guitar and amp by era only (unknown for this track). Louder than U03-3 by PARAMETRIC EQ LEVEL +3 dB.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 20,
+            "ATTACK": 60,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 0,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 70,
+            "LEVEL": 65,
+            "BASS": 65,
+            "MIDDLE": 70,
+            "TREBLE": 65,
+            "PRESENCE": 60,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 1,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": -1,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "1.25 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "100 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 14,
+            "PRE-DELAY": 15,
+            "EFFECT LEVEL": 20,
+            "DENSITY": 7,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 13,
+      "name": "STRANGE BREW",
+      "song": "Strange Brew: riff and rhythm",
+      "guitar": "Position 1 (bridge humbucker), volume 10, tone 5 (or position 2)",
+      "live": "Rhythm as loaded. CTL1 adds a push for the woman-tone fills between vocal lines (roll the tone down for them). Solo: press memory 14 (BREW SOLO).",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#strange-brew-disraeli-gears-1967",
+      "notes": "Guitars disputed (Les Paul Custom through a Fender Twin for the rhythm, hedged; SG for the lead overdubs); amp unknown (Marshall stacks for the album generally). Dry, close sound per the tone file. BRIT STACK at a lower gain than Sunshine (GAIN 52) per the proposal; if the record's rhythm sounds cleaner to you, the Twin claim points to TWIN COMBO (a live trial, not the proposal). Tone 5 per the proposal. Dry: small ROOM, lower level than the Sunshine presets. CTL1 X DISTORTION is a live addition.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 5,
+            "TONE": 0,
+            "EFFECT LEVEL": 55,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 52,
+            "LEVEL": 65,
+            "BASS": 60,
+            "MIDDLE": 70,
+            "TREBLE": 65,
+            "PRESENCE": 60,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 18,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": 0,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "400 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "3.15 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": -1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 8,
+            "PRE-DELAY": 5,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 14,
+      "name": "BREW SOLO",
+      "song": "Strange Brew: guitar solo",
+      "guitar": "Position 5 (neck), volume 10, tone 2 (woman tone); alternative position 1 with tone 0",
+      "live": "Loaded louder than U04-1 (+3 dB). CTL1 adds sustain for the long bends. After the solo press memory 13.",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#strange-brew-disraeli-gears-1967",
+      "notes": "Woman tone (Clapton's 1968 demo, confirmed): humbucker, volume 10, tone at 0-1 into a cranked Marshall, which rebuilds treble and sustain. Lead overdubs 'thought to' be the SG (hedged); amp unknown, Marshall by album. Rounded, vocal, sustained, with Albert King bends (the solo is adapted from 'Oh Pretty Woman'): copy the sustain and vowel, not the phrasing. BRIT STACK hot with high BASS and MIDDLE, EQ low-mid +3 dB for the single-coil neck (see U03-2), HIGH CUT 8 kHz as the proposal's extra roll-off if the guitar tone knob stays too bright. Dry, close room. Louder than U04-1 by PARAMETRIC EQ LEVEL +3 dB.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 25,
+            "ATTACK": 60,
+            "LEVEL": 50,
+            "TONE": -5,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 0,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 5,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "BRIT STACK",
+            "GAIN": 70,
+            "LEVEL": 65,
+            "BASS": 70,
+            "MIDDLE": 80,
+            "TREBLE": 70,
+            "PRESENCE": 65,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 60,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 1,
+            "HIGH GAIN": 0,
+            "LEVEL": 3,
+            "LOW-MID FREQ": "315 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 3,
+            "HIGH-MID FREQ": "1.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 2,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "8.00 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 8,
+            "PRE-DELAY": 5,
+            "EFFECT LEVEL": 12,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 15,
+      "name": "COCAINE",
+      "song": "Cocaine: riff and solo",
+      "guitar": "Position 3 (middle), volume 10, tone 8; position 4 for a rounder riff",
+      "live": "Riff as loaded; it is edge of breakup, so guitar volume 8 cleans it. CTL1 adds a push for the solo with a small level lift.",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#cocaine-slowhand-1977",
+      "notes": "Blackie Strat (likely), middle pickup (third-party site): the user's Strat single coils match the original closely here. Amp for this track unknown; Clapton's 1976 favourite was a Music Man HD-130 (no GX-100 model), Twin Reverb tied to Blackie in general: TWIN COMBO per the proposal, pushed to the edge of breakup with mids up (dry, mid-heavy, less gain than most covers). Mild COMPRESSOR and a touch of ROOM per the proposal. George Terry's rhythm guitar is a second part not covered. Clean-ish amp: match the level to U01-1 by ear. CTL1 X DISTORTION is a live addition for the solo.",
+      "effects": [
+        {
+          "type": "COMPRESSOR",
+          "on": true,
+          "params": {
+            "TYPE": "BOSS COMP",
+            "SUSTAIN": 30,
+            "ATTACK": 50,
+            "LEVEL": 50,
+            "TONE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "X DISTORTION",
+          "on": false,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 0,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "TWIN COMBO",
+            "GAIN": 75,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 70,
+            "TREBLE": 55,
+            "PRESENCE": 45,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 0,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 18,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": -1,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "2.50 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 0,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 8,
+            "PRE-DELAY": 5,
+            "EFFECT LEVEL": 10,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "X DISTORTION",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    },
+    {
+      "slot": 16,
+      "name": "LAYLA",
+      "song": "Layla: main riff and leads (fast section)",
+      "guitar": "Position 2 (Strat bridge stand-in), volume 10, tone 10; slide lines on position 1",
+      "live": "Riff and leads as loaded. CTL1 adds the rotary speaker for the riff just before the band enters; press again when the band comes in.",
+      "memory_level": 100,
+      "source": "knowledge/tones/cream-clapton.md#layla-layla-and-other-assorted-love-songs-1970",
+      "notes": "Clapton's Strat 'Brownie' and Allman's gold-top Les Paul (Ron Albert, confirmed) through small Fender amps (Champs, Princeton or Vibro-Champ: disputed). DELUXE COMBO, the smallest Fender model, cranked for the compressed small-amp drive, with a low X DISTORTION push always on for the sustain. Position 2 stands in for the Strat bridge pickup (none on an HSS). CTL1: factory ROTARY for the Fender Vibratone on the riff intro (likely, one source); the Vibratone is a single rotating drum, so ROTOR/HORN favours the rotor (raw 20); speed unknown, FAST chosen by ear. Two harmonised guitars and Allman's slide cannot be reproduced by one guitar; the record is pitched slightly sharp. The piano coda is not a guitar preset.",
+      "effects": [
+        {
+          "type": "X DISTORTION",
+          "on": true,
+          "params": {
+            "DRIVE": 10,
+            "TONE": 0,
+            "EFFECT LEVEL": 60,
+            "BOTTOM": 0,
+            "DIRECT MIX": 0,
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50
+          }
+        },
+        {
+          "type": "AIRD PREAMP",
+          "params": {
+            "TYPE": "DELUXE COMBO",
+            "GAIN": 75,
+            "LEVEL": 65,
+            "BASS": 50,
+            "MIDDLE": 65,
+            "TREBLE": 60,
+            "PRESENCE": 50,
+            "GAIN SW": "MID",
+            "SOLO SW": "OFF",
+            "SOLO LEVEL": 50,
+            "BRIGHT SW": "OFF",
+            "SAG": 2,
+            "RESONANCE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "NOISE SUPPRESSOR",
+          "params": {
+            "THRESHOLD": 20,
+            "RELEASE": 40,
+            "DETECT": "INPUT"
+          }
+        },
+        {
+          "type": "PARAMETRIC EQ",
+          "params": {
+            "LOW GAIN": 0,
+            "HIGH GAIN": -1,
+            "LEVEL": 0,
+            "LOW-MID FREQ": "500 Hz",
+            "LOW-MID Q": "1",
+            "LOW-MID GAIN": 2,
+            "HIGH-MID FREQ": "2.00 kHz",
+            "HIGH-MID Q": "1",
+            "HIGH-MID GAIN": 1,
+            "LOW CUT": "80.0 Hz",
+            "HIGH CUT": "10.0 kHz"
+          }
+        },
+        {
+          "type": "ROTARY",
+          "on": false,
+          "params": {
+            "SPEED SELECT": "FAST",
+            "SLOW RATE": 30,
+            "FAST RATE": 60,
+            "EFFECT LEVEL": 100,
+            "RISE TIME": 50,
+            "FALL TIME": 50,
+            "MIC DISTANCE": 60,
+            "ROTOR/HORN": 20,
+            "DRIVE": 0,
+            "DIRECT MIX": 0
+          }
+        },
+        {
+          "type": "FOOT VOLUME",
+          "params": {
+            "VOLUME MIN": 0,
+            "VOLUME MAX": 100,
+            "CURVE": "NORMAL",
+            "PEDAL POSITION": 100
+          }
+        },
+        {
+          "type": "REVERB",
+          "params": {
+            "TYPE": "ROOM",
+            "TIME": 10,
+            "PRE-DELAY": 10,
+            "EFFECT LEVEL": 14,
+            "DENSITY": 6,
+            "LOW CUT": "160 Hz",
+            "HIGH CUT": "5.00 kHz",
+            "DIRECT LEVEL": 100,
+            "CARRYOVER": "OFF"
+          }
+        }
+      ],
+      "controls": {
+        "exp1": "FOOT VOL",
+        "exp1_sw": "OFF",
+        "switches": [
+          {
+            "source": "CTL1",
+            "toggle": "ROTARY",
+            "mode": "TOGGLE"
+          }
+        ]
+      }
+    }
+  ]
+}
