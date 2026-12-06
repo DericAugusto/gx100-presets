@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+<defs>
+  <radialGradient id="burst" cx="0.5" cy="0.6" r="0.6">
+    <stop offset="0" stop-color="#f3c556"/><stop offset="0.36" stop-color="#e3922c"/>
+    <stop offset="0.56" stop-color="#a6401a"/><stop offset="0.72" stop-color="#4a190a"/>
+    <stop offset="0.86" stop-color="#1f0b05"/><stop offset="1" stop-color="#140603"/>
+  </radialGradient>
+  <linearGradient id="maple" x1="0" x2="1"><stop offset="0" stop-color="#e2b877"/>
+    <stop offset="0.5" stop-color="#f0cf95"/><stop offset="1" stop-color="#d9ab68"/></linearGradient>
+  <linearGradient id="gxbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/>
+    <stop offset="1" stop-color="#1f2227"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1730"/>
+    <stop offset="1" stop-color="#152a52"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6c983"/>
+    <stop offset="1" stop-color="#b8924a"/></linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6f8"/>
+    <stop offset="0.5" stop-color="#a9b0b8"/><stop offset="1" stop-color="#e2e6ea"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/>
+    <stop offset="1" stop-color="#1e293b"/></linearGradient>
+  <pattern id="grille" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="8" height="8" fill="#2b2b2b"/><rect width="4" height="8" fill="#232323"/></pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/></filter>
+</defs><rect width="520" height="300" rx="24" fill="url(#bg)"/><g transform="translate(210,25) scale(1.0)">
+<g filter="url(#shadow)">
+  <rect x="-6" y="14" width="112" height="242" rx="16" fill="#202326"/>
+  <rect x="0" y="0" width="100" height="250" rx="14" fill="url(#chrome)" stroke="#6b7178" stroke-width="1.2"/>
+  <rect x="9" y="10" width="82" height="228" rx="9" fill="#151515"/>
+  <line x1="22" x2="22" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="28" x2="28" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="34" x2="34" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="40" x2="40" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="46" x2="46" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="52" x2="52" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="58" x2="58" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="64" x2="64" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="70" x2="70" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/><line x1="76" x2="76" y1="22" y2="226" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="28" y="78" width="44" height="92" rx="4" fill="#1b1b1b" stroke="#3a3a3a"/>
+  <text transform="rotate(-90 -14 120)" x="-14" y="120" fill="#9aa1ab" font-size="7" font-weight="600" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">AMPLIFIER</text>
+  <text transform="rotate(90 114 120)" x="114" y="120" fill="#9aa1ab" font-size="7" font-weight="600" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">INSTRUMENT</text>
+  <rect x="-12" y="150" width="7" height="12" rx="2" fill="url(#chrome)" stroke="#555"/>
+  <rect x="105" y="150" width="7" height="12" rx="2" fill="url(#chrome)" stroke="#555"/>
+</g></g></svg>
