@@ -2,6 +2,10 @@
 backups/
 /*.tsl
 
+# Roland manuals and BOSS TONE STUDIO files (used locally, never redistributed)
+knowledge/manuals/*.pdf
+local/
+
 # Build output
 out/
 
