@@ -2,19 +2,43 @@
 
 Run from the repository root: ``python -m unittest discover tests``
 """
+import copy
 import pathlib
 import re
 import sys
 import unittest
+from unittest import mock
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 import gx100  # noqa: E402
+import gx100_cli  # noqa: E402
+import knowledge  # noqa: E402
+import preset_sheet  # noqa: E402
+import make_spec  # noqa: E402
 import validate_tsl  # noqa: E402
 
 HARDWARE = ROOT / "tests" / "hardware"
 CLAUDE_TEST = HARDWARE / "claude_test.tsl"
+BACKUP = ROOT / "backups" / "GX-100_backup.tsl"
+FACTORY_MEMORIES = 100
+UNRESEARCHED_SLOTS = {"U02-4", "U50-1", "U50-2", "U50-3", "U50-4"}  # undefined, tests, the user's own
+SAMPLE_EFFECTS = [
+  {"type": "COMPRESSOR", "params": {"SUSTAIN": 40}},
+  {"type": "AIRD PREAMP", "params": {"TYPE": "DIAMOND AMP", "GAIN": 40}},
+  {"type": "REVERB", "params": {"TYPE": "HALL M", "TIME": 25}},
+]
+
+
+def load_test_memories():
+  """Return the raw memories of ``tests/hardware/claude_test.tsl``."""
+  return gx100.load_tsl(CLAUDE_TEST)["data"][0]
+
+
+def slot_value(item, effect, slot_name):
+  """Return the stored value of a named parameter of a decoded fxItem."""
+  return item["slots"][gx100.EFFECTS[effect]["slots"].index(slot_name)]
 
 
 class EncodingTest(unittest.TestCase):
@@ -27,55 +51,264 @@ class EncodingTest(unittest.TestCase):
 
   def test_param_out_of_range(self):
     """Values outside the 16-bit stored range are rejected."""
-    with self.assertRaises(ValueError):
-      gx100.encode_param(32768)
+    for value in (-32769, 32768):
+      with self.assertRaises(ValueError):
+        gx100.encode_param(value)
 
   def test_nibbles_msb_first(self):
     """Nibbles are stored most significant first."""
     self.assertEqual(gx100.encode_nibbles(0x1234), [1, 2, 3, 4])
+    self.assertEqual(gx100.decode_nibbles([1, 2, 3, 4]), 0x1234)
+
+  def test_labels(self):
+    """Enum labels convert to stored indexes and back; numbers pass through."""
+    raw = gx100.raw_for("AIRD PREAMP", "TYPE", "DIAMOND AMP")
+    self.assertEqual(gx100.label_for("AIRD PREAMP", "TYPE", raw), "DIAMOND AMP")
+    self.assertEqual(gx100.raw_for("AIRD PREAMP", "GAIN", 40), 40)
+    with self.assertRaises(ValueError):
+      gx100.raw_for("AIRD PREAMP", "TYPE", "NO SUCH AMP")
 
 
 class SpecTest(unittest.TestCase):
-  """Consistency of the files in ``spec/``."""
+  """Consistency of ``spec/`` with its generator and the docs."""
 
-  def test_effect_ids_match_fx_types(self):
-    """Every effect id in effects.json matches fx_types.json."""
+  def test_spec_is_up_to_date(self):
+    """spec/effects.json matches the tables of tools/make_spec.py."""
+    for name, entry in gx100.EFFECTS.items():
+      expected, _ = make_spec.effect_entry(name, entry["type_id"])
+      self.assertEqual(entry, expected, name)
+    self.assertEqual(gx100.FX_TYPES, make_spec.FX_TYPES)
+
+  def test_every_effect_type_has_an_entry(self):
+    """All effect types have an entry with a matching id, a known status and at most 44 slots."""
+    self.assertEqual(set(gx100.EFFECTS), set(gx100.FX_TYPES.values()))
     for name, entry in gx100.EFFECTS.items():
       self.assertEqual(gx100.FX_TYPES[entry["type_id"]], name)
-
-  def test_slot_count(self):
-    """No effect declares more than 44 slots."""
-    for name, entry in gx100.EFFECTS.items():
+      self.assertIn((entry["status"], entry["source"]), (
+        ("verified", "hardware"), ("verified", "tone-studio"), ("documented", "roland")), name)
       self.assertLessEqual(len(entry["slots"]), gx100.FX_SLOT_COUNT, name)
+
+  def test_tone_studio_facts(self):
+    """Spot checks of facts taken from BOSS TONE STUDIO 2.0.3 and the pedal."""
+    hardware = {name for name, entry in gx100.EFFECTS.items() if entry["source"] == "hardware"}
+    self.assertEqual(hardware, {"COMPRESSOR", "X DISTORTION", "AIRD PREAMP", "NOISE SUPPRESSOR",
+                                "PARAMETRIC EQ", "ANALOG DELAY", "REVERB"})
+    ranges = {name: entry["ranges"] for name, entry in gx100.EFFECTS.items()}
+    self.assertEqual(ranges["CHORUS"]["PRE-DELAY"], [0, 80])
+    self.assertEqual(ranges["DELAY"]["TIME"], [1, 2018])
+    self.assertEqual(ranges["FLANGER"]["STEP RATE"], [0, 119])
+    self.assertEqual(ranges["ANALOG DELAY"]["DIRECT LEVEL"], [0, 100])
+    self.assertEqual(gx100.ENUMS["OVERDRIVE.TYPE"][-1], "SD-1")
+    self.assertEqual(gx100.ENUMS["AIRD PREAMP.MIC TYPE"][4], "FLAT")
+
+  @unittest.skipUnless(BACKUP.exists(), "user backup not available")
+  def test_factory_presets_fit_spec(self):
+    """Every slot value of the factory presets is inside its spec range."""
+    memories = gx100.load_tsl(BACKUP)["data"][0][:FACTORY_MEMORIES]
+    for number, raw in enumerate(memories, 1):
+      errors, _ = validate_tsl.validate_memory(raw, f"memory {number}")
+      self.assertEqual(errors, [])
 
   def test_bank_map(self):
     """The bank map in docs/presets.md has 50 ordered banks of 4 valid, unique names."""
-    banks = []
-    for line in (ROOT / "docs" / "presets.md").read_text(encoding="utf-8").splitlines():
-      match = re.match(r"\| U(\d\d) \|(.*)\|\s*$", line)
-      if match:
-        banks.append((int(match.group(1)), match.group(2).split("|")))
-    self.assertEqual([number for number, _ in banks], list(range(1, 51)))
-    names = []
-    for number, cells in banks:
-      self.assertEqual(len(cells), 4, f"U{number:02d}")
-      names += [cell[1:-1] for cell in cells]  # drop the table padding spaces
-    self.assertEqual(len(set(names)), 200)
-    for name in names:
+    names = knowledge.load_bank_map()
+    self.assertEqual(sorted(names), list(range(1, gx100.MAX_MEMORIES + 1)))
+    self.assertEqual(len(set(names.values())), gx100.MAX_MEMORIES)
+    for name in names.values():
       self.assertTrue(name.strip(), "empty name")
       self.assertLessEqual(len(name), gx100.NAME_LENGTH, name)
       self.assertTrue(name.isascii(), name)
-    self.assertEqual(names[199], " RUmine?")
+    self.assertEqual(names[gx100_cli.PROTECTED_SLOT], " RUmine?")
 
 
-@unittest.skipUnless(CLAUDE_TEST.exists(), "hardware test file missing")
+class KnowledgeTest(unittest.TestCase):
+  """Slot labels, tone research coverage, rig rules and the context text."""
+
+  def test_slot_labels(self):
+    """Labels and memory numbers convert both ways."""
+    self.assertEqual(knowledge.slot_label(31), "U08-3")
+    self.assertEqual(knowledge.parse_slot("U08-3"), 31)
+    self.assertEqual(knowledge.parse_slot("u50-4"), 200)
+    self.assertEqual(knowledge.parse_slot("86"), 86)
+    for text in ("0", "201", "U51-1"):
+      with self.subTest(text=text), self.assertRaises(ValueError):
+        knowledge.parse_slot(text)
+
+  def test_every_slot_has_tone_research(self):
+    """Every named slot is cited by a section of knowledge/tones/."""
+    missing = set(knowledge.load_bank_map()) - set(knowledge.tone_sections())
+    self.assertEqual({knowledge.slot_label(slot) for slot in missing}, UNRESEARCHED_SLOTS)
+
+  def test_rig_rules_fit_spec(self):
+    """Every rig rule names a real effect parameter and option."""
+    for effect, params in knowledge.load_rig_rules().items():
+      for name, value in params.items():
+        with self.subTest(effect=effect, param=name):
+          self.assertIn(name, gx100.EFFECTS[effect]["slots"])
+          gx100.raw_for(effect, name, value)
+
+  def test_effects_named_prefers_longer_names(self):
+    """``X DISTORTION`` is not also reported as ``DISTORTION``."""
+    self.assertCountEqual(knowledge.effects_named("X DISTORTION then REVERB"),
+                          ["X DISTORTION", "REVERB"])
+
+  def test_context(self):
+    """The context of a slot has its name, tone section, rig rules and effects."""
+    text = knowledge.context(86)
+    for part in ("U22-2", "PUPPETS RHYTHM", "metal.md", "SP TYPE OFF", "AIRD PREAMP [verified]"):
+      self.assertIn(part, text)
+
+  def test_context_has_file_level_rig_sections(self):
+    """A slot's context holds its file's rig by era and rig hints, once, with their effects."""
+    text = knowledge.context(knowledge.parse_slot("U01-2"))
+    self.assertEqual(text.count("## For our rig (proposal, not verified)"), 1)
+    self.assertEqual(text.count("## Rig by era"), 1)
+    self.assertIn("BRIT STACK gain HIGH", text)
+    self.assertIn("ANALOG DELAY [verified]", text)
+
+
+class MemoryTest(unittest.TestCase):
+  """Editing one memory."""
+
+  def setUp(self):
+    self.memory = gx100.Memory(copy.deepcopy(load_test_memories()[0]))
+
+  def test_name(self):
+    """Names are padded in the file, read back trimmed, and limited to 16 ASCII characters."""
+    self.memory.name = "CNUMB VERSE"
+    self.assertEqual(self.memory.name, "CNUMB VERSE")
+    self.assertEqual(len(self.memory.block("common")), 129)
+    for bad in ("COMFORTABLY NUMB!", "CAFÉ"):
+      with self.assertRaises(ValueError):
+        self.memory.name = bad
+
+  def test_level_and_bpm(self):
+    """Memory level and tempo round trip through the efct block."""
+    self.memory.memory_level = 120
+    self.memory.bpm = 97.5
+    self.assertEqual((self.memory.memory_level, self.memory.bpm), (120, 97.5))
+
+  def test_serial_chain(self):
+    """A serial chain runs through the first items; unused items point to themselves."""
+    self.memory.set_serial_chain(3)
+    self.assertEqual(self.memory.chain(), [0, 1, 2])
+    efct = self.memory.block("efct")
+    self.assertEqual(efct[gx100.CHAIN_NEXT + 2], 0)
+    self.assertEqual(efct[gx100.CHAIN_NEXT + 10], 11)
+    for count in (0, gx100.MAX_CHAIN + 1):
+      with self.assertRaises(ValueError):
+        self.memory.set_serial_chain(count)
+
+  def test_set_block_checks(self):
+    """Blocks keep their length and hold 7-bit bytes only."""
+    led = self.memory.block("led")
+    with self.assertRaises(ValueError):
+      self.memory.set_block("led", led + [0])
+    with self.assertRaises(ValueError):
+      self.memory.set_block("led", [0x80] + led[1:])
+
+  def test_controls_and_toggle_assign(self):
+    """Controller functions and an ON/OFF assign are written and read back."""
+    self.memory.set_controls({"EXP1": "FOOT VOL", "CTL2": "BPM TAP"})
+    self.memory.set_toggle_assign(1, 4, "CTL2", "MOMENT")
+    controls = self.memory.controls()
+    self.assertEqual((controls["EXP1"], controls["CTL2"]), ("FOOT VOL", "OFF"))
+    self.assertEqual(self.memory.block("common")[32], 1)
+    self.assertEqual(self.memory.assigns()[0], {"assign": 1, "item": 4, "target": 1, "min": 0,
+                                                "max": 1, "source": 12, "mode": 1})
+    with self.assertRaises(ValueError):
+      self.memory.set_toggle_assign(2, 0, "PEDAL")
+    with self.assertRaises(ValueError):
+      self.memory.set_controls({"EXP1": "WAH"})
+
+  def test_assign_tail_matches_factory(self):
+    """Bytes 16-44 of a built assign equal those of the factory assigns."""
+    for i in range(1, gx100.ASSIGN_COUNT + 1):
+      self.assertEqual(self.memory.block(f"assign({i})")[16:], gx100.ASSIGN_TAIL)
+
+  def test_disable_assigns(self):
+    """Every ASSIGN SW byte is switched off."""
+    self.memory.disable_assigns()
+    for i in range(1, gx100.ASSIGN_COUNT + 1):
+      self.assertEqual(self.memory.block(f"assign({i})")[0], 0)
+
+
 class BuildTest(unittest.TestCase):
   """Building a memory from a real liveset."""
 
   def setUp(self):
-    self.liveset = gx100.load_tsl(CLAUDE_TEST)
-    self.memories = self.liveset["data"][0]
+    self.memories = load_test_memories()
     self.library = gx100.TypeLibrary(self.memories)
+
+  def build(self, effects, name="X"):
+    """Build a memory on the first test memory."""
+    return gx100.build_memory(self.memories[0], self.library, name, effects)
+
+  def test_build_and_describe(self):
+    """A built memory validates and describes back to the requested values."""
+    template = copy.deepcopy(self.memories[0])
+    memory = self.build(SAMPLE_EFFECTS, "CNUMB VERSE")
+    self.assertEqual(self.memories[0], template, "template modified")
+    memory.disable_assigns()  # the template's assigns target items of its own chain
+    errors, _ = validate_tsl.validate_memory(memory.raw, "built")
+    self.assertEqual(errors, [])
+    described = memory.describe()
+    self.assertEqual(described["name"], "CNUMB VERSE")
+    self.assertEqual([e["type"] for e in described["effects"]],
+                     ["COMPRESSOR", "AIRD PREAMP", "REVERB"])
+    preamp = described["effects"][1]["params"]
+    self.assertEqual((preamp["TYPE"], preamp["GAIN"]), ("DIAMOND AMP", 40))
+
+  def test_defaults_and_blank_items(self):
+    """Unset parameters come from the library; slots and items past the chain are zeroed."""
+    memory = self.build([{"type": "REVERB"}])
+    reverb = memory.fx_item(0)
+    used = len(gx100.EFFECTS["REVERB"]["slots"])
+    self.assertEqual(reverb["slots"][:used], self.library.slots_for("REVERB")[:used])
+    self.assertEqual(set(reverb["slots"][used:]), {0})
+    blank = {"type_id": 0, "type": "AC GUITAR SIM", "on": 0, "dup": 0,
+             "slots": [0] * gx100.FX_SLOT_COUNT}
+    for index in range(1, gx100.FX_ITEM_COUNT):
+      self.assertEqual(memory.fx_item(index), blank)
+
+  def test_off_effect(self):
+    """``"on": false`` writes a bypassed item."""
+    memory = self.build([{"type": "REVERB", "on": False}])
+    self.assertEqual(memory.fx_item(0)["on"], 0)
+
+  def test_invalid_presets(self):
+    """Bad names, chain lengths, effect types, parameters and labels are rejected."""
+    cases = {
+      "long name": ([{"type": "REVERB"}], "COMFORTABLY NUMB!"),
+      "empty chain": ([], "X"),
+      "long chain": ([{"type": "REVERB"}] * (gx100.MAX_CHAIN + 1), "X"),
+      "unknown type": ([{"type": "NOPE"}], "X"),
+      "unknown param": ([{"type": "REVERB", "params": {"NOPE": 1}}], "X"),
+      "unknown label": ([{"type": "REVERB", "params": {"TYPE": "NOPE"}}], "X"),
+    }
+    for case, (effects, name) in cases.items():
+      with self.subTest(case), self.assertRaises(ValueError):
+        self.build(effects, name)
+
+
+class DuplicateTest(unittest.TestCase):
+  """Several blocks of one type are numbered like the factory presets."""
+
+  def test_copies_numbered(self):
+    """A single block stores 0; two blocks of one type store 1 and 2 in chain order."""
+    memories = load_test_memories()
+    effects = [{"type": "PARAMETRIC EQ", "params": {}}, *SAMPLE_EFFECTS,
+               {"type": "PARAMETRIC EQ", "params": {}}]
+    memory = gx100.build_memory(memories[0], gx100.TypeLibrary(memories), "X", effects)
+    self.assertEqual([memory.fx_item(i)["dup"] for i in range(len(effects))], [1, 0, 0, 0, 2])
+
+
+class ValidateTest(unittest.TestCase):
+  """Detection of invalid livesets."""
+
+  def setUp(self):
+    self.liveset = gx100.load_tsl(CLAUDE_TEST)
+    self.memory = gx100.Memory(self.liveset["data"][0][0])
 
   def test_hardware_files_validate(self):
     """The hardware test files are valid livesets."""
@@ -83,36 +316,176 @@ class BuildTest(unittest.TestCase):
       errors, _ = validate_tsl.validate_liveset(gx100.load_tsl(path))
       self.assertEqual(errors, [], path.name)
 
-  def test_build_and_describe(self):
-    """A built memory validates and describes back to the requested values."""
-    effects = [
-      {"type": "COMPRESSOR", "params": {"SUSTAIN": 40}},
-      {"type": "AIRD PREAMP", "params": {"TYPE": "DIAMOND AMP", "GAIN": 40}},
-      {"type": "REVERB", "params": {"TYPE": "HALL M", "TIME": 25}},
-    ]
-    memory = gx100.build_memory(self.memories[0], self.library, "CNUMB VERSE", effects)
+  def test_missing_block(self):
+    """A memory without one of its 43 blocks is an error."""
+    del self.memory.raw["paramSet"][gx100.BLOCK_PREFIX + "led"]
+    errors, _ = validate_tsl.validate_liveset(self.liveset)
+    self.assertEqual(len(errors), 1)
+
+  def test_value_out_of_range(self):
+    """A slot value outside its spec range is an error."""
+    index = self.memory.chain()[0]
+    item = self.memory.fx_item(index)
+    item["slots"][0] = 9999
+    self.memory.set_fx_item(index, item["type_id"], item["on"], item["slots"], item["dup"])
+    errors, _ = validate_tsl.validate_liveset(self.liveset)
+    self.assertEqual(len(errors), 1)
+    self.assertIn("=9999 outside", errors[0])
+
+  def test_too_many_preamps(self):
+    """More than two AIRD PREAMP in a chain is an error."""
+    library = gx100.TypeLibrary(self.liveset["data"][0])
+    memory = gx100.build_memory(self.memory.raw, library, "X", [{"type": "AIRD PREAMP"}] * 3)
+    memory.disable_assigns()
     errors, _ = validate_tsl.validate_memory(memory.raw, "built")
-    self.assertEqual(errors, [])
+    self.assertEqual(errors, ["built: more than 2 AIRD PREAMP"])
+
+  def test_invalid_controls(self):
+    """An assign outside the chain, a bad ON/OFF range and an unknown function are errors."""
+    self.memory.set_toggle_assign(1, gx100.FX_ITEM_COUNT - 1, "CTL1")
+    assign = self.memory.block("assign(2)")
+    assign[10:14] = gx100.encode_param(5)  # MAX 5
+    self.memory.set_block("assign(2)", assign)
+    common = self.memory.block("common")
+    common[32] = 9
+    self.memory.set_block("common", common)
+    errors, _ = validate_tsl.validate_liveset(self.liveset)
+    self.assertEqual(errors, ["memory 1: EXP1 function 9 outside 0..5",
+                              "memory 1: assign 1 targets item 20, not in the chain",
+                              "memory 1: assign 2: ON/OFF MIN 0 MAX 5 outside 0..1"])
+
+  def test_wrong_device(self):
+    """A liveset of another device is an error."""
+    self.liveset["device"] = "GT-1000"
+    errors, _ = validate_tsl.validate_liveset(self.liveset)
+    self.assertEqual(errors, ["device is 'GT-1000', expected 'GX-100'"])
+
+
+class BuildPresetsTest(unittest.TestCase):
+  """The ``build`` command's handling of a PRESETS.json request."""
+
+  BANK_MAP = {31: "CNUMB VERSE", 32: "CNUMB SOLO", 200: " RUmine?"}
+  RIG_RULES = {"AIRD PREAMP": {"SP TYPE": "OFF"}}
+
+  def setUp(self):
+    self.memories = load_test_memories()
+
+  def build(self, slot, name="CNUMB VERSE", effects=SAMPLE_EFFECTS, controls=None, **request):
+    """Run the build of one preset."""
+    preset = {"slot": slot, "name": name, "effects": effects,
+              "source": "knowledge/tones/pink-floyd.md"}
+    if controls is not None:
+      preset["controls"] = controls
+    request = {"template_memory": 1, "presets": [preset], **request}
+    return gx100_cli.build_presets(request, self.memories, self.BANK_MAP, self.RIG_RULES)
+
+  def test_builds_slot_and_clears_assigns(self):
+    """The preset lands in its slot with all assigns off."""
+    memory = gx100.Memory(self.build(31)[31])
     self.assertEqual(memory.name, "CNUMB VERSE")
-    chain = [memory.fx_item(i) for i in memory.chain()]
-    self.assertEqual([item["type"] for item in chain],
-                     ["COMPRESSOR", "AIRD PREAMP", "REVERB"])
-    preamp_slots = gx100.EFFECTS["AIRD PREAMP"]["slots"]
-    self.assertEqual(chain[1]["slots"][preamp_slots.index("GAIN")], 40)
-    self.assertEqual(gx100.label_for("AIRD PREAMP", "TYPE",
-                                     chain[1]["slots"][preamp_slots.index("TYPE")]),
-                     "DIAMOND AMP")
+    assign_switches = {memory.block(f"assign({i})")[0] for i in range(1, gx100.ASSIGN_COUNT + 1)}
+    self.assertEqual(assign_switches, {0})
 
-  def test_name_too_long(self):
-    """Names longer than 16 characters are rejected."""
-    with self.assertRaises(ValueError):
-      gx100.build_memory(self.memories[0], self.library, "COMFORTABLY NUMB!", [])
+  def test_slot_200_is_always_protected(self):
+    """Slot 200 is refused even when ``protected_slots`` omits it."""
+    with self.assertRaises(SystemExit):
+      self.build(gx100_cli.PROTECTED_SLOT, " RUmine?", protected_slots=[])
 
-  def test_unknown_param(self):
-    """Unknown parameter names are rejected."""
-    with self.assertRaises(ValueError):
-      gx100.build_memory(self.memories[0], self.library, "X",
-                         [{"type": "REVERB", "params": {"NOPE": 1}}])
+  def test_protected_and_invalid_slots(self):
+    """Listed protected slots and slots outside 1-200 are refused."""
+    for slot, request in ((31, {"protected_slots": [31]}), (0, {}), (201, {})):
+      with self.subTest(slot=slot), self.assertRaises(SystemExit):
+        self.build(slot, **request)
+
+  def test_name_must_match_bank_map(self):
+    """A name other than the bank map's is refused."""
+    with self.assertRaisesRegex(SystemExit, "slot 31: name .* bank map .*U08-3"):
+      self.build(31, name="CNUMB SOLO")
+
+  def test_missing_source_file(self):
+    """A source that does not exist is refused."""
+    request = {"template_memory": 1, "presets": [
+      {"slot": 31, "name": "CNUMB VERSE", "effects": SAMPLE_EFFECTS, "source": "knowledge/tones/x.md#y"}]}
+    with self.assertRaisesRegex(SystemExit, "source"):
+      gx100_cli.build_presets(request, self.memories, self.BANK_MAP, self.RIG_RULES)
+
+  def test_unverified_effect_needs_allowance(self):
+    """An effect without verified status needs ``allow_unverified``."""
+    effects = [{"type": "CHORUS", "params": {}}, *SAMPLE_EFFECTS]
+    documented = {**gx100.EFFECTS["CHORUS"], "status": "documented"}
+    with mock.patch.dict(gx100.EFFECTS, {"CHORUS": documented}):
+      with self.assertRaisesRegex(SystemExit, "CHORUS .*not verified"):
+        self.build(31, effects=effects)
+      self.assertIn(31, self.build(31, effects=effects, allow_unverified=["CHORUS"]))
+
+  def test_rig_rules(self):
+    """Rig rules fill omitted parameters and refuse contradicting ones."""
+    preamp = gx100.Memory(self.build(31)[31]).describe()["effects"][1]
+    self.assertEqual(preamp["params"]["SP TYPE"], "OFF")
+    effects = [{"type": "AIRD PREAMP", "params": {"SP TYPE": "ON"}}]
+    with self.assertRaisesRegex(SystemExit, "SP TYPE must be OFF"):
+      self.build(31, effects=effects)
+
+  def test_controls(self):
+    """Switches toggle the first effect of their type; sources and pedals get their functions."""
+    effects = [*SAMPLE_EFFECTS, {"type": "FOOT VOLUME"}]
+    controls = {"exp1": "FOOT VOL", "exp1_sw": "OFF", "switches": [
+      {"source": "CTL1", "toggle": "REVERB"},
+      {"source": "CTL1", "toggle": "COMPRESSOR", "mode": "MOMENT"},
+      {"source": "MAN2", "toggle": "AIRD PREAMP"}]}
+    raw = self.build(31, effects=effects, allow_unverified=["FOOT VOLUME"], controls=controls)[31]
+    described = gx100.Memory(raw).describe()
+    assigns = [(a["assign"], a["item"], a["source"], a["mode"]) for a in described["assigns"]]
+    self.assertEqual(assigns, [(1, 3, "CTL1", "TOGGLE"), (2, 1, "CTL1", "MOMENT"),
+                               (3, 2, "MAN2", "TOGGLE")])
+    controls = described["controls"]
+    self.assertEqual((controls["EXP1"], controls["CTL1"]), ("FOOT VOL", "OFF"))
+    self.assertEqual(gx100.Memory(raw).block("common")[24], 0)  # MANUAL 2 function
+    errors, _ = validate_tsl.validate_memory(raw, "built")
+    self.assertEqual(errors, [])
+
+  def test_invalid_controls(self):
+    """Unknown keys, labels, sources and effects, controller conflicts and a lone FOOT VOL are refused."""
+    cases = {
+      "unknown key": ({"ctl9": "OFF"}, "unknown controller"),
+      "unknown label": ({"exp1": "WAH"}, "unknown EXP1 function"),
+      "unknown source": ({"switches": [{"source": "EXP3", "toggle": "REVERB"}]}, "switch source"),
+      "absent effect": ({"switches": [{"source": "CTL1", "toggle": "ANALOG DELAY"}]}, "no ANALOG DELAY"),
+      "conflict": ({"ctl1": "BPM TAP", "switches": [{"source": "CTL1", "toggle": "REVERB"}]},
+                   "CTL1 is a switch source"),
+      "no foot volume": ({"exp1": "FV/PEDAL FX"}, "needs a FOOT VOLUME"),
+    }
+    for case, (controls, message) in cases.items():
+      with self.subTest(case), self.assertRaisesRegex(SystemExit, f"slot 31: .*{message}"):
+        self.build(31, controls=controls)
+
+  def test_invalid_preset_names_the_slot(self):
+    """Library errors are reported with the slot number."""
+    effects = [{"type": "REVERB", "params": {"TYPE": "CATHEDRAL"}}]
+    with self.assertRaisesRegex(SystemExit, "slot 31: "):
+      self.build(31, effects=effects)
+
+
+class PresetSheetTest(unittest.TestCase):
+  """The preset sheet generated from a PRESETS.json."""
+
+  def test_sheet_has_matrix_and_presets(self):
+    """The sheet lists every preset in the matrix and in its own section with its settings."""
+    request = {"title": "Bank X", "presets": [{
+      "slot": 31, "name": "CNUMB VERSE", "song": "Comfortably Numb verse",
+      "source": "knowledge/tones/pink-floyd.md", "effects": [
+        {"type": "X DISTORTION", "on": False, "params": {"TONE": -5}}, *SAMPLE_EFFECTS],
+      "controls": {"exp1": "FOOT VOL", "switches": [{"source": "CTL1", "toggle": "X DISTORTION"}]}}]}
+    text = preset_sheet.render(request, ROOT / "out" / "x")
+    for part in ("# Bank X", "| U08-3 | CNUMB VERSE | Comfortably Numb verse",
+                 "(X DISTORTION) > COMPRESSOR", "## U08-3 CNUMB VERSE", "TONE -5",
+                 "](../../knowledge/tones/pink-floyd.md)", "CTL1 toggles X DISTORTION"):
+      self.assertIn(part, text)
+
+  def test_unheard_effects_listed_with_slots(self):
+    """Effects never heard on the pedal are listed with their slots; hardware-tested ones are not."""
+    presets = [{"slot": 1, "effects": [{"type": "FEEDBACKER"}, {"type": "COMPRESSOR"}]}]
+    self.assertEqual(preset_sheet._unheard(presets), ["FEEDBACKER (U01-1)"])
 
 
 if __name__ == "__main__":
