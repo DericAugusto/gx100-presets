@@ -6,7 +6,7 @@ the files are written to ``docs/images/``. The guitar uses the approved outline 
 """
 from pathlib import Path
 
-from strat_outline import (BODY, GUARD, GUARD_SCREWS, HEADSTOCK, HEEL_Y, JACK, KNOBS, NUT_STRING_X, NUT_Y,
+from blueprints.strat_outline import (BODY, GUARD, GUARD_SCREWS, HEADSTOCK, HEEL_Y, JACK, KNOBS, NUT_STRING_X, NUT_Y,
                            SADDLE_STRING_X, SADDLE_Y, TUNER_POSTS, fret_y, headstock_edge, neck_half, spline)
 
 OUT = Path(__file__).resolve().parent.parent / "docs" / "images"
@@ -420,7 +420,7 @@ def main():
   _write_picture("gx-100", gx100(), 520, 300, 1.0, 30, 60)
   _write_picture("marshall-mg100dfx", marshall(), 520, 300, 0.95, 120, 30)
   _write_picture("stratocaster-hss", f'<g transform="rotate(90 0 0)">{guitar()}</g>', 520, 300, 0.85, 491, 73)
-  _write_picture("vox-wah", wah(), 520, 300, 1.0, 210, 25)
+  _write_picture("vox-v847a-wah", wah(), 520, 300, 1.0, 210, 25)
 
 
 if __name__ == "__main__":

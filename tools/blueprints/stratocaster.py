@@ -10,7 +10,7 @@ unofficial spec sites for body thickness and overall length.
 """
 from blueprints import kit
 from blueprints.kit import GREY, HIDDEN, INK, W_DET, W_OUT, W_THIN, circle, ellipse, line, path, rect
-from strat_outline import (BODY, GUARD, GUARD_SCREWS, HEADSTOCK, HEEL_Y, JACK, KNOBS, NUT_STRING_X, NUT_Y,
+from blueprints.strat_outline import (BODY, GUARD, GUARD_SCREWS, HEADSTOCK, HEEL_Y, JACK, KNOBS, NUT_STRING_X, NUT_Y,
                            SADDLE_STRING_X, SADDLE_Y, SCALE, TUNER_POSTS, UNIT_MM, fret_y, headstock_edge,
                            neck_half, spline)
 
@@ -98,7 +98,7 @@ SPECS = [
 RIG = [
   "Output jack -> Vox V847-A wah INSTRUMENT,",
   "wah AMPLIFIER -> BOSS GX-100 INPUT",
-  "Model still to confirm (knowledge/gear.md): Player HSS has",
+  "Model still to confirm (rig gear.md): Player HSS has",
   "22 frets and a 2-point bridge; Standard HSS: 21 frets,",
   "6-screw bridge. Position 1: on a Player, T2 acts.",
 ]

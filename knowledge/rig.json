@@ -1,6 +1,0 @@
-{
-  "description": "Parameter values every preset must use with the current equipment (knowledge/gear.md). The build sets them when a preset omits them and refuses a preset that sets another value. Change them when the rig changes (knowledge/method.md).",
-  "required_params": {
-    "AIRD PREAMP": {"SP TYPE": "OFF"}
-  }
-}

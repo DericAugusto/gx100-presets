@@ -1,0 +1,14 @@
+{
+  "description": "This rig's machine-readable settings (README.md). required_params: values every preset must use with this equipment; the build sets them when a preset omits them and refuses another value. sheet_setup and sheet_controls: lines the preset sheet prints under Rig settings and Footswitches and pedals. Change them when the rig changes (docs/adapting.md).",
+  "required_params": {
+    "AIRD PREAMP": {"SP TYPE": "OFF"}
+  },
+  "sheet_setup": [
+    "Strat -> Vox wah INSTRUMENT (`Vox #7`); wah AMPLIFIER (`Vox #6`) -> GX-100 INPUT (`GX-100 #28`); GX-100 OUTPUT L/MONO (`GX-100 #30`) -> Marshall FX RETURN (`MG100DFX #27`).",
+    "GX-100: OUTPUT SELECT TUBE COMBO 112 RETURN, OUTPUT SETTING -10 dBu, INPUT SETTINGS GUITAR (SENS so the yellow peak just flashes).",
+    "Marshall: FX LEVEL switch -10dBV (`MG100DFX #29`), EFFECTS LOOP MIX fully clockwise (`#19`), FX LEVEL knob and REVERB at 0 (`#17`, `#18`), FDD off (`#21`); loudness with MASTER (`#20`)."
+  ],
+  "sheet_controls": [
+    "Vox V847-A wah (real pedal, before the GX-100): rock it where a preset says so; park it fully back (or step it off) everywhere else. Memories with a fixed wah tone use the GX-100's own WAH block, so the Vox stays off for those."
+  ]
+}

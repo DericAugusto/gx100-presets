@@ -74,7 +74,7 @@ RIG_NOTES = [
   "Power: 9 V adaptor, centre negative, into DC 9V (8), or a 9 V battery (15).",
   "Unplug INSTRUMENT when not playing: the plug switches the battery on.",
   "Avoid the GX-100 internal wah at the same time: no WAH block in memories",
-  "meant for this pedal; EXP1 to FOOT VOL or OFF (see knowledge/gear.md).",
+  "meant for this pedal; EXP1 to FOOT VOL or OFF (see the rig gear.md).",
 ]
 
 DESCRIPTION = (

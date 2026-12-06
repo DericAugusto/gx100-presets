@@ -48,11 +48,11 @@ tone control on the bridge humbucker, 21 frets.
 
 ## GX-100 extras
 - BOSS BT-DUAL Bluetooth adaptor installed in the rear Bluetooth ADAPTOR port (user, 2026-12-06): phone
-  app "BTS for GX-100" and music streaming work. Steps: `operation.md`, Computers and phones.
+  app "BTS for GX-100" and music streaming work. Steps: `knowledge/gx100/operation.md`, Computers and phones.
 
 ## Amplifier: Marshall MG100DFX
 Solid-state 1x12 combo, MG "DFX" series (about 2002-2009, unofficial), discontinued. Source: Marshall
-MG100DFX/MG100HDFX owner's manual (manualsdir.com copy, pages 3-6) and Marshall's MG-100DFX schematic
+MG100DFX/MG100HDFX owner's manual (pages 3-6) and Marshall's MG-100DFX schematic
 (dated 2002-05-31, not published by Marshall; facts only), unless marked. Part numbers `MG100DFX #n` refer to
 [`blueprints/marshall-mg100dfx.svg`](blueprints/marshall-mg100dfx.svg): 1-24 front and 25-30 rear (the
 manual's numbering, rear offset by 24), 31-41 cabinet.
@@ -138,7 +138,7 @@ Vox site (vendor), reviews (unofficial), PRM p.46, p.70-71, REF p.92. Part numbe
 | Wiring | Guitar -> wah INSTRUMENT `Vox #7`; wah AMPLIFIER `#6` -> GX-100 INPUT `GX-100 #28` | GX-100 SEND `#32` -> wah INSTRUMENT; wah AMPLIFIER -> GX-100 RETURN `#34` |
 | Position | Before every block (classic: before drive) | Where the SEND/RETURN block sits (before or after drive, per memory) |
 | Sound | Inductor wah sees the pickups, as designed (general knowledge) | Fed by the 1 kOhm SEND buffer: usually thinner, narrower sweep (general knowledge) |
-| Setup | None | SEND/RETURN block ON, MODE NORMAL, levels at unity (`operation.md`) |
+| Setup | None | SEND/RETURN block ON, MODE NORMAL, levels at unity (`knowledge/gx100/operation.md`) |
 
 Avoid two wahs: memories meant for the external wah have no WAH block, and in CONTROL FUNCTION set EXP1
 to FOOT VOL (with a FOOT VOLUME block) or OFF, and the toe switch to another function. Factory presets
@@ -172,7 +172,7 @@ Connection A: GX-100 into the Marshall FX RETURN, OUTPUT SELECT TUBE COMBO 112 R
 preamp is bypassed so each preset's AIRD PREAMP model defines the tone; the Marshall adds only its
 power amp and speaker. Every preset sets AIRD PREAMP SP TYPE to OFF.
 
-### Setup steps (menus in `operation.md`; part numbers from `blueprints/`)
+### Setup steps (menus in `knowledge/gx100/operation.md`; part numbers from `blueprints/`)
 1. Both units off, Marshall MASTER VOLUME `MG100DFX #20` at 0.
 2. Cables: guitar `Strat #19` -> wah INSTRUMENT `Vox #7`; wah AMPLIFIER `Vox #6` -> GX-100 INPUT
    `GX-100 #28`; GX-100 OUTPUT L/MONO `GX-100 #30` -> Marshall FX RETURN `MG100DFX #27`. Leave GX-100
