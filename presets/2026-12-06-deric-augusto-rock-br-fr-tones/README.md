@@ -37,4 +37,4 @@ One line per release loaded on the pedal.
 
 | Date | Commit | Presets | Changes |
 |---|---|---|---|
-| 2026-12-06 | pending commit (after b3915fc) | 196 | First release: all banks U01-U49 after the design review; FEEDBACKER TRIGGER ON (U01-4, U08-2, U12-4) |
+| 2026-12-06 | ab61952 | 196 | First release: all banks U01-U49 after the design review; FEEDBACKER TRIGGER ON (U01-4, U08-2, U12-4) |
