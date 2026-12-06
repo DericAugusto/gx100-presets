@@ -1,6 +1,6 @@
 # Verification
 
-Status of every effect is in `spec/effects.json` (`status`) and `knowledge/effect-parameters.md`.
+Status of every effect is in `spec/effects.json` (`status`) and `knowledge/gx100/effect-parameters.md`.
 
 ## Current status (2026-12-06)
 Every effect type (83) has `"status": "verified"`; `source` says how:
@@ -18,7 +18,7 @@ Every effect was checked against BOSS TONE STUDIO for GX-100 2.0.3 (firmware 2.0
 Only facts are kept, in `tools/make_spec.py`; no Tone Studio file is part of this repository.
 
 - Mapping: the fxItem block holds type (byte 0), switch (1), duplication (2), then 44 parameters at
-  byte 3+4n, 4 nibbles each, offset 32768 (`knowledge/tsl-format.md`). This reproduces the slot
+  byte 3+4n, 4 nibbles each, offset 32768 (`knowledge/gx100/tsl-format.md`). This reproduces the slot
   tables of the 7 hardware-verified effects exactly.
 - Compared for each effect: slot order (name per slot), raw min/max and option lists. Where Tone
   Studio displays options in another order it gives a display-to-stored index table; the stored
@@ -56,7 +56,8 @@ Useful to promote an effect to `hardware`, or when a sound does not match its se
 ## Hardware tests waiting for results
 | File | Question |
 |---|---|
-| `tests/hardware/claude_test.tsl` | Does Tone Studio import an edited `.tsl` and does the pedal play it as intended? |
+| `tests/hardware/import_test.tsl` | Does Tone Studio import an edited `.tsl` and does the pedal play it as intended? |
 | `tests/hardware/name_test.tsl` | Does the pedal display show all 16 name characters? |
+| Any built preset | Does EXP1 work as a volume pedal per memory (FOOT VOLUME block, common byte 32 set) with the PREF of EXP1 set to MEMORY? |
 
 Record results here when the user reports them.

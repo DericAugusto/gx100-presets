@@ -72,7 +72,7 @@ ROTARY (Leslie), PAN, SLICER, RING MODULATOR, OVERTONE.
 ## Pitch
 OCTAVE, POLY OCTAVE (chords), PITCH SHIFTER, HARMONIST (diatonic harmony in the memory KEY),
 PEDAL BEND (whammy on the pedal), S-BEND, FEEDBACKER (sustained feedback; only with TRIGGER ON,
-see `preset-design.md`).
+see `docs/designing-presets.md`).
 
 ## Delay and reverb
 - DELAY (up to 2000 ms), DELAY PLUS (stereo, pan, reverse, dual, ducking), ANALOG DELAY (
