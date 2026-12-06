@@ -81,7 +81,7 @@ Pink Floyd: Time, Money, Have a Cigar, Shine On You Crazy Diamond, Interstellar 
 Beatles and Clapton: While My Guitar Gently Weeps, Across the Universe.
 Hendrix and blues: All Along the Watchtower, Bold as Love, Little Wing, Texas Flood, Pride and Joy, Mary Had a Little Lamb.
 AC/DC: Back in Black, Thunderstruck, Rock n Roll Singer, Live Wire.
-Others: Bohemian Rhapsody, Killer Queen, Somebody to Love, Under Pressure, Space Oddity, Starman, Rocket Man, Blitzkrieg Bop, Feeling Good, Losing My Religion, Creep, No Surprises, Happy Together (artist to confirm), The Chain, Dreams.
+Others: Bohemian Rhapsody, Killer Queen, Somebody to Love, Under Pressure, Space Oddity, Starman, Rocket Man, Blitzkrieg Bop, Feeling Good, Losing My Religion, Creep, No Surprises, Happy Together (The Turtles), The Chain, Dreams.
 Arctic Monkeys and indie: I Wanna Be Yours, 505, Do I Wanna Know, R U Mine, Snap Out of It, Fluorescent Adolescent, Arabella, The Less I Know the Better, Let It Happen.
-Brazilian: Lanterna dos Afogados, Ainda e Cedo, Cuide Bem do Seu Amor (artist to confirm), Bete Balanco, Pro Dia Nascer Feliz, Por Voce, Posando de Star (artist to confirm), Nos Vamos Invadir Sua Praia, A Sua Maneira, Musica Urbana, Marvin; bands in general: Kid Abelha, Blitz, Biquini Cavadao, Skank, O Rappa, Titas.
+Brazilian: Lanterna dos Afogados, Ainda e Cedo, Cuide Bem do Seu Amor (Paralamas do Sucesso), Bete Balanco, Pro Dia Nascer Feliz, Por Voce, Posando de Star (Barao Vermelho), Nos Vamos Invadir Sua Praia, A Sua Maneira, Musica Urbana, Marvin; bands in general: Kid Abelha, Blitz, Biquini Cavadao, Skank, O Rappa, Titas.
 French: Je t'emmene au vent, Fais pas ci fais pas ca, Resiste.
