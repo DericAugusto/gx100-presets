@@ -1,7 +1,7 @@
 # Jimi Hendrix: guitar tones
 Updated 2026-12-06. Guitarist: Jimi Hendrix (all guitars; also bass on Watchtower). Slots: U11-1 LITTLE WING,
 U11-2 BOLD LOVE RHY, U11-3 BOLD LOVE SOLO, U11-4 LITTLE WING SOLO, U12-1 WATCHTWR RHYTHM, U12-2 WATCHTWR SOLO,
-U12-3 PURPLE HAZE, U12-4 FOXY LADY (names from docs/presets.md). Engineers: Eddie Kramer (Olympic, Record Plant),
+U12-3 PURPLE HAZE, U12-4 FOXY LADY (slot names of this library's [`bank-map.md`](../bank-map.md)). Engineers: Eddie Kramer (Olympic, Record Plant),
 Mike Ross (CBS, Foxy Lady basic track). Producer: Chas Chandler. Effects: Roger Mayer. Per-song knob settings of
 amp and pedals are NOT documented anywhere reliable; web "settings" pages are reconstructions.
 

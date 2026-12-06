@@ -21,7 +21,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 8, tone 2 at 8. Tune down a half step (Eb).",
       "live": "Intro as loaded: pick the first note a few times to lock in with the 318 ms repeats, as Slash did. Press CTL1 to drop the delay when the riff starts, or step to U26-2.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#welcome-to-the-jungle-appetite-for-destruction-1987---slots-u26-1-jungle-intro-u26-2-jungle-riff",
+      "source": "tones/80s-hard-rock.md#welcome-to-the-jungle-appetite-for-destruction-1987---slots-u26-1-jungle-intro-u26-2-jungle-riff",
       "notes": "Derrig Les Paul replica into a Levi-modded Marshall Super Lead (stock #36 or #39 disputed; Slash calls it a JCM800): MAXIMUM (the higher-gain vintage Marshall, closest to a modded Super Lead with an extra gain stage), gain a little under U26-2 as the tone file proposes. Delay: Slash's Boss pedalboard delay is confirmed; the SRV-2000 numbers (318 ms, feedback 30, output 50) come from one secondary source (likely). Factory DELAY (digital) is used instead of the verified ANALOG DELAY because the original was digital. GW amp settings (presence 8, bass 5, middle 8.5, treble 7) are unsourced numbers and only guide the EQ. EQ: Les Paul low-mid weight +3 at 400 Hz, high cut 8 kHz for the missing Les Paul mass. Studio dbx 160 compression not reproduced (amp compression is enough). Eb tuning likely (Guitar World).",
       "effects": [
         {
@@ -122,7 +122,7 @@
       "guitar": "Position 1, volume 10, tone 2 at 8; volume 6-7 for the clean middle section. Eb tuning.",
       "live": "Riff as loaded (bone dry, as the record). CTL1 adds the 425 ms delay for the slide stabs; press again to leave. Solos: rock the Vox wah only if you want it (none documented on this song). Clean middle part: roll the guitar volume down, as Slash did.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#welcome-to-the-jungle-appetite-for-destruction-1987---slots-u26-1-jungle-intro-u26-2-jungle-riff",
+      "source": "tones/80s-hard-rock.md#welcome-to-the-jungle-appetite-for-destruction-1987---slots-u26-1-jungle-intro-u26-2-jungle-riff",
       "notes": "Same amp as U26-1 with more gain: mid-forward, not scooped, medium-high gain from the amp only (likely). The record is 'bone dry' apart from the stabs/slide part (425 ms plus a second SRV on plate, single secondary source), which CTL1 adds with factory DELAY; the small ROOM stands in for the SRV-2000 space. Izzy's left-side rhythm (hollowbody into Mesa/Carvin) and the six-string bass are not covered. Gate 30 for medium-high gain on a humbucker; lower it if note tails are cut.",
       "effects": [
         {
@@ -223,7 +223,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 1 at 7; try position 4 if too thin. Eb tuning.",
       "live": "Intro riff as loaded. Clean verse chords: roll the guitar volume to about 4 and press CTL1 for a light chorus (JC-120 style); press again and turn the volume up for the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#sweet-child-o-mine-appetite-for-destruction-1987---slots-u26-3-sweet-child-int-u26-4-sweet-child-solo",
+      "source": "tones/80s-hard-rock.md#sweet-child-o-mine-appetite-for-destruction-1987---slots-u26-3-sweet-child-int-u26-4-sweet-child-solo",
       "notes": "Intro pickup not documented (neck is an uncited claim): neck chosen for the thick, sustained tone the file describes, with EQ low-mid +4 and a light COMPRESSOR (Clink's dbx 160 is confirmed) for the Les Paul sustain a single coil lacks. Same Levi Marshall model (MAXIMUM) at moderate gain. The clean verse went through a Roland JC-120 (Slash, confirmed); its chorus is plausible but unconfirmed. CTL1 is an approximation: the Marshall model with the guitar volume rolled back plus a mild CHORUS, as a second amp block was avoided. For a true JC-120 clean a separate memory would be needed.",
       "effects": [
         {
@@ -340,7 +340,7 @@
       "guitar": "Part 1: position 5 (neck), volume 9. Part 2: flick to position 1 (bridge humbucker), volume 10. Eb tuning.",
       "live": "Part 1 on the neck as loaded. For part 2 switch to position 1 (more gain, as Slash did) and rock the Vox wah (Cry Baby on the record, an overdub; Slash plays it without wah live). CTL1 adds a soft 380 ms echo on the long neck notes if the room is dry.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#sweet-child-o-mine-appetite-for-destruction-1987---slots-u26-3-sweet-child-int-u26-4-sweet-child-solo",
+      "source": "tones/80s-hard-rock.md#sweet-child-o-mine-appetite-for-destruction-1987---slots-u26-3-sweet-child-int-u26-4-sweet-child-solo",
       "notes": "Slash: neck pickup for the melodic first half, bridge for the 'crazier' second half with the wah (confirmed). The pickup change gives the gain step, so the preset sits between: MAXIMUM gain 68, a little less bass for the bridge humbucker. Louder than U26-3 by PEQ LEVEL +3 dB. Only SRV reverb is documented; the CTL1 delay is a live addition. No WAH block: the user's Vox pedal is the rocked wah.",
       "effects": [
         {
@@ -459,7 +459,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tones 8. Eb tuning (likely).",
       "live": "Verses as loaded. CTL1 adds Slash's rougher fills of verse 3 (crunch push); press again to return. EXP1 for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#november-rain-use-your-illusion-i-1991---slots-u27-1-nov-rain-clean-u27-2-nov-rain-solo",
+      "source": "tones/80s-hard-rock.md#november-rain-use-your-illusion-i-1991---slots-u27-1-nov-rain-clean-u27-2-nov-rain-solo",
       "notes": "The studio cleans are not documented: this follows Izzy's 'open chords then clean arpeggios' with TWIN COMBO (the tone file proposes JC-120 or Twin) and a light COMPRESSOR. HALL reverb for the ballad (the synth strings carry the space; SRV-2000 use is likely, not per song). CTL1: X DISTORTION at low drive into the clean amp for the rougher verse 3 tone (secondary source), an approximation of a second guitarist's rig. Match the clean level to U27-2 by ear.",
       "effects": [
         {
@@ -573,7 +573,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 2 at 8. Eb tuning (likely).",
       "live": "Solos as loaded (EQ push on). CTL1 drops the EQ push for lower-gain fills between solos; press again before the next solo. Final solo ends in feedback: face the amp.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#november-rain-use-your-illusion-i-1991---slots-u27-1-nov-rain-clean-u27-2-nov-rain-solo",
+      "source": "tones/80s-hard-rock.md#november-rain-use-your-illusion-i-1991---slots-u27-1-nov-rain-clean-u27-2-nov-rain-solo",
       "notes": "Slash: 'a Les Paul Standard and a Marshall ... as simple as that'; the UYI studio amp is likely the Levi-modded JCM800 2203 (S.I.R. #34): MAXIMUM. For solos Slash used 'a little Boss EQ pedal 'cause I need that gain' (GP 1991): a GRAPHIC EQ before the amp plays that role (factory effect, second EQ type chosen so the chain holds no duplicate type). Pickup not stated (neck is a fan claim): bridge chosen for the thick, singing tone. Short ANALOG DELAY and HALL reverb as the tone file proposes. Louder by PEQ LEVEL +3 dB. No wah (not documented on this song).",
       "effects": [
         {
@@ -697,7 +697,7 @@
       "guitar": "Position 4, volume 7 for the verses (10 for the choruses), tones 8. Eb tuning (likely).",
       "live": "Verses clean-crunch with the guitar at 7. CTL1 adds a push for the heavier choruses; press again for the next verse.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#dont-cry-use-your-illusion-i-and-ii-1991---slots-u27-3-dont-cry-u27-4-dont-cry-solo",
+      "source": "tones/80s-hard-rock.md#dont-cry-use-your-illusion-i-and-ii-1991---slots-u27-3-dont-cry-u27-4-dont-cry-solo",
       "notes": "Studio gear for this song is unknown: designed by ear from the tone file ('clean-crunch rhythm'). BRIT STACK at low gain that cleans with the guitar volume; Izzy's one-guitar rhythm on the left. CTL1 X DISTORTION at low drive as a level-matched push. Eb tuning from lessons, no interview.",
       "effects": [
         {
@@ -799,7 +799,7 @@
       "guitar": "Position 1, volume 10, tone 2 at 8 (live 1992 neck variant: position 5, tone 6). Eb tuning.",
       "live": "Solo as loaded. CTL1 engages the EQ-pedal push for the climbing final phrases; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#dont-cry-use-your-illusion-i-and-ii-1991---slots-u27-3-dont-cry-u27-4-dont-cry-solo",
+      "source": "tones/80s-hard-rock.md#dont-cry-use-your-illusion-i-and-ii-1991---slots-u27-3-dont-cry-u27-4-dont-cry-solo",
       "notes": "Studio gear unknown ('by ear'): same family as November Rain with a bit more amp drive, as the tone file proposes (MAXIMUM 76). The CTL1 GRAPHIC EQ push follows Slash's general UYI method (Boss EQ pedal for solos, GP 1991), not a song-specific fact. Bluesy bends and vibrato, no audible effects per lesson comments; short ANALOG DELAY and PLATE kept low. Louder by PEQ LEVEL +3 dB.",
       "effects": [
         {
@@ -923,7 +923,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 2 at 9.",
       "live": "Talk box riff: rock the Vox wah in time with the 'wah-wah' vowels, or press CTL1 for the HUMANIZER 'wow' vowels (one per picked note). Rhythm and solo with CTL1 off.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#livin-on-a-prayer-slippery-when-wet-1986---slot-u28-1-livin-prayer",
+      "source": "tones/80s-hard-rock.md#livin-on-a-prayer-slippery-when-wet-1986---slot-u28-1-livin-prayer",
       "notes": "A talk box cannot be reproduced on the GX-100 (the sound is shaped by the mouth); CTL1 HUMANIZER (PICKING, vowel u to a on each picked note: 'wow') is the hands-free approximation, placed after the amp because a talk box filters the amplified, distorted signal; LEVEL 60 and SENS are starting points (match by ear). The real Vox wah rocked by foot is the other option. Record gear is unknown (Marshall 2203 plus SD-1 is a forum guess, Mesa and AC30 claims are unsourced): MAXIMUM medium-high gain with a COMPRESSOR for the 'compressed, bright, upper-mid' tone. One guitar track live off the floor (Bob Rock), so a single focused amp. Light ANALOG DELAY for the solo. Tuning unknown (standard assumed).",
       "effects": [
         {
@@ -1056,7 +1056,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle), guitar volume 5 for the intro, 10 for the power chords (or flick to position 1). Eb tuning per tabs (unsourced).",
       "live": "Intro: clean arpeggios with the guitar volume at 5 (chorus on). At the heavy part press CTL1 (chorus off, crunch push on) and turn the volume up; press again for the quiet verse.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#still-loving-you-love-at-first-sting-1984---slots-u28-2-still-loving-u-u28-3-still-lov-solo",
+      "source": "tones/80s-hard-rock.md#still-loving-you-love-at-first-sting-1984---slots-u28-2-still-loving-u-u28-3-still-lov-solo",
       "notes": "Schenker's 1958 Flying V into 'a Marshall amp' (likely, not tied to the song). BRIT STACK set to clean up with the guitar volume, as the tone file proposes the build from clean to crunch by volume. Chorus on the intro is suggested, unconfirmed: kept mild. CTL1 swaps the chorus for an X DISTORTION low-drive push. Dierks' digital 32-track is 'a little clinical': no high cut beyond 10 kHz.",
       "effects": [
         {
@@ -1179,7 +1179,7 @@
       "guitar": "Position 1, volume 10, tone 2 at 9.",
       "live": "Solo as loaded; long bends and wide vibrato. CTL1 adds a mid boost for the climax phrases.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#still-loving-you-love-at-first-sting-1984---slots-u28-2-still-loving-u-u28-3-still-lov-solo",
+      "source": "tones/80s-hard-rock.md#still-loving-you-love-at-first-sting-1984---slots-u28-2-still-loving-u-u28-3-still-lov-solo",
       "notes": "Solo player disputed (mostly Schenker per his own words and the credits; Jabs per weak sources); Flying V and Marshall likely. 'Volume 9, EQ full' is an unverified gear-site claim. BRIT STACK at medium-high gain with sustain, ANALOG DELAY and HALL reverb as proposed. Wah as 'sole effect' is unconfirmed: none here. Louder by PEQ LEVEL +3 dB. CTL1 BOOSTER MID BOOST is a live addition.",
       "effects": [
         {
@@ -1300,7 +1300,7 @@
       "guitar": "Intro: position 4, guitar volume 6. Solo: position 1, volume 10.",
       "live": "Intro clean and quiet under the whistle (chorus on). For the solo press CTL1 (chorus off, mid boost on) and switch to position 1; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/80s-hard-rock.md#wind-of-change-crazy-world-1990---slot-u28-4-wind-of-change",
+      "source": "tones/80s-hard-rock.md#wind-of-change-crazy-world-1990---slot-u28-4-wind-of-change",
       "notes": "Song gear unknown; album liner notes: Schenker Marshall and Rivera, Jabs Marshall and Soldano. Clean intro by Jabs (one cited secondary source), solo by Schenker (his words). BRIT STACK at low gain cleans with the guitar volume (a second amp block was avoided); the tone file's 'rising to a crunch with the guitar volume' is how it works. Chorus and delay on the intro are not documented: kept mild. CTL1 swaps chorus for a BOOSTER MID BOOST into the Marshall for the sustained solo. Keep the intro quiet to leave room for the whistle.",
       "effects": [
         {
@@ -1442,7 +1442,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 1 open (10). Metal pick or a coin for the May bite.",
       "live": "Solo as loaded (AC30 voice). CTL1 swaps the booster for a thin fizzy drive, a Deacy-amp-like voice for the 'bell' harmony lines; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#killer-queen-sheer-heart-attack-1974---slot-u29-1-killer-queen",
+      "source": "tones/queen-bowie-elton.md#killer-queen-sheer-heart-attack-1974---slot-u29-1-killer-queen",
       "notes": "Red Special into a booster and AC30 (confirmed); neck pickup for the second half is likely (Guitar World). DIAMOND AMP mid-high gain with factory BOOSTER TREBLE BOOST (Rangemaster vs a silicon booster is disputed; same family). The three-part harmony is a multitrack and the Deacy amp has no model: CTL1 approximates the thinner, fizzier Deacy voice with X DISTORTION (high treble, no bottom) in place of the booster; match its level by ear. HARMONIST not used (key and voicing would be guesses). Light ANALOG DELAY and short PLATE as proposed. Our Strat neck is brighter and thinner than the Red Special: EQ low-mid +2.",
       "effects": [
         {
@@ -1581,7 +1581,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 1 open. Coin or metal pick.",
       "live": "Solo as loaded. CTL1 turns the booster off for lower-gain fills under the choir; press again for the solo.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#somebody-to-love-a-day-at-the-races-1976---slot-u29-2-somebody-love",
+      "source": "tones/queen-bowie-elton.md#somebody-to-love-a-day-at-the-races-1976---slot-u29-2-somebody-love",
       "notes": "APPROXIMATION: May's sound is neck + middle in series with the middle out of phase (confirmed); our HSS has no phase switch. Position 4 plus PARAMETRIC EQ: LOW CUT 250 Hz and a narrow cut at 500 Hz thin the fundamental, +4 dB at 2.5 kHz lifts the screaming harmonics. It will not cancel the way a true out-of-phase pair does. BOOSTER TREBLE BOOST into DIAMOND AMP (AC30 Normal with booster is May's standard; song-specific settings unknown). Short ANALOG DELAY, PLATE. Louder by PEQ LEVEL +3 dB.",
       "effects": [
         {
@@ -1702,7 +1702,7 @@
       "guitar": "Position 4 (neck + middle), volume 10 for the solo (May controls the gain with it), tone 1 open. Coin or metal pick.",
       "live": "Solo as loaded. Clean arpeggio under the piano before it: press CTL1 (booster off) and lower the guitar volume to about 6; press again for the solo.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#bohemian-rhapsody-solo-a-night-at-the-opera-1975---slot-u29-3-bohemian-solo",
+      "source": "tones/queen-bowie-elton.md#bohemian-rhapsody-solo-a-night-at-the-opera-1975---slot-u29-3-bohemian-solo",
       "notes": "APPROXIMATION: May: neck + middle in series, out of phase (confirmed); not reproducible on our Strat. Position 4 plus EQ (LOW CUT 200 Hz, narrow cut at 400 Hz, +4 dB at 2.5 kHz) for the nasal, throaty high-harmonic tone. BOOSTER TREBLE BOOST high (Rangemaster per May, booster model disputed) into DIAMOND AMP at high gain with BRIGHT on, as proposed. Light COMPRESSOR, short ANALOG DELAY (delay on the solo is likely), small PLATE. The multi-mic backless AC30 sound and solo layering are not reproduced. Louder by PEQ LEVEL +3 dB. CTL1 clean is for the intro guitar (neck + middle in phase on the record, likely: position 4 is a fair match there).",
       "effects": [
         {
@@ -1835,7 +1835,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 2 at 9.",
       "live": "Heavy section as loaded. Outro ('Nothing really matters'): press CTL1 (booster off, echo on) and roll the volume to 7-8.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#bohemian-rhapsody-heavy-section-a-night-at-the-opera-1975---slot-u29-4-bohemian-heavy",
+      "source": "tones/queen-bowie-elton.md#bohemian-rhapsody-heavy-section-a-night-at-the-opera-1975---slot-u29-4-bohemian-heavy",
       "notes": "AC30s with booster (likely); pickup for this part unknown (bridge + middle in phase is May's general 'thick' choice): our bridge humbucker is the closest thick sound, as the tone file proposes. DIAMOND AMP at higher gain with GAIN SW HIGH and BOOSTER TREBLE BOOST: an AC30 pushed, not a Plexi. NOISE SUPPRESSOR for the gain. No delay documented on the heavy part; CTL1 adds a soft echo and drops the booster for the outro guitar (a live choice).",
       "effects": [
         {
@@ -1961,7 +1961,7 @@
       "guitar": "Position 5 (neck), volume 9, tone 1 at 8.",
       "live": "Electric fills as loaded. CTL1 turns on the 12-string acoustic layer (acoustic sim plus chorus) for the strummed parts; press again for the fills.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#space-oddity-david-bowie-1969---slot-u30-1-space-oddity",
+      "source": "tones/queen-bowie-elton.md#space-oddity-david-bowie-1969---slot-u30-1-space-oddity",
       "notes": "Wayne's guitar, amp and effects are unknown: a period clean-to-light-edge preset (DELUXE COMBO) as the tone file proposes. Bowie's 12-string cannot be reproduced: CTL1 AC GUITAR SIM plus a light CHORUS is an approximation of the strum. Wayne's warped detuned note (a retuned string, anecdote) is not reproduced. PLATE reverb for the 1969 Trident sound (studio processing unknown). Match the clean level by ear.",
       "effects": [
         {
@@ -2093,7 +2093,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 2 at 8. Leave the Vox wah off (heel).",
       "live": "As loaded: the parked-wah honk is built in, so do not rock the Vox. CTL1 adds a push for the outro solo; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#starman-david-bowie-1972---slot-u30-2-starman",
+      "source": "tones/queen-bowie-elton.md#starman-david-bowie-1972---slot-u30-2-starman",
       "notes": "Ronson's Les Paul Custom, Cry Baby parked half-way as a tone control (confirmed), Marshall Major or 100 W Marshall near full tilt (confirmed Marshall, settings unknown). Internal WAH CRY WAH fixed at PEDAL POSITION 50 (the parked wah), then BRIT STACK moderately driven. The Tone Bender is a general rig fact, not documented here: CTL1 uses OVERDRIVE WARM OD at low drive as the push, as the tone file proposes (a FUZZ would be a guess for this song). EQ low-mid +3 because a Strat humbucker is thinner than a Les Paul Custom. ROOM reverb for the U67 a foot away and the outro room ambience. Bowie's 12-string strum is not covered (U30-1 CTL1 is an acoustic-like option).",
       "effects": [
         {
@@ -2207,7 +2207,7 @@
       "guitar": "Position 5 (neck), guitar volume 7. Slide on the third or fourth finger.",
       "live": "Slide lines as loaded: the auto swell removes the pick attack; EXP1 (foot volume) gives manual swells, as Johnstone did. CTL1 switches to the acoustic-like strum (swell off, acoustic sim on); press again for the slide.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#rocket-man-elton-john-1972---slot-u30-3-rocket-man",
+      "source": "tones/queen-bowie-elton.md#rocket-man-elton-john-1972---slot-u30-3-rocket-man",
       "notes": "Johnstone's slide guitar and amp are unknown; slide vs pedal swells disputed; he states he always used a volume pedal 'like on Rocket Man' (snippet only). SLOW GEAR (factory) plus the EXP1 foot volume, TWIN COMBO clean, ANALOG DELAY and a longer PLATE for the 'ethereal' quality, as proposed. The long pitch glides need real slide technique. The main acoustic is a Yamaha FG-140: CTL1 AC GUITAR SIM is an approximation. 1972 tuning unknown (open tuning today).",
       "effects": [
         {
@@ -2337,7 +2337,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tones 8 for the acoustic sound; position 1 for the live heavy riff.",
       "live": "As loaded: acoustic-like strum and 'tinkling' lines. CTL1 switches to May's live electric arpeggio (acoustic sim and chorus off, crunch on); press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/queen-bowie-elton.md#under-pressure-queen-and-david-bowie-1981---slot-u30-4-under-pressure",
+      "source": "tones/queen-bowie-elton.md#under-pressure-queen-and-david-bowie-1981---slot-u30-4-under-pressure",
       "notes": "The record has no distorted guitar: May's heavy electric riff 'never made it into the mix' (confirmed); the guitar heard is acoustic (and a 12-string overdub per May, likely). The main riff is Deacon's bass: not built around it. TRANSPARENT amp with AC GUITAR SIM, a light COMPRESSOR and a subtle CHORUS for the 12-string width (approximation), ROOM reverb, as proposed. CTL1 is the live variant ('a lot heavier', May): X DISTORTION into the flat amp, an approximation of the proposed DIAMOND AMP crunch without a second amp block. No amp or effect data exist for May's electric takes. Match the acoustic level by ear.",
       "effects": [
         {
@@ -2487,7 +2487,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle, closest to an SG P-90), volume 10, tones 8.",
       "live": "Riff and rhythm as loaded, pick hard for the edge. CTL1 adds a clean boost for the solo; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#roadhouse-blues-morrison-hotel-1970---slot-u31-1-roadhouse",
+      "source": "tones/roots-punk-hardrock.md#roadhouse-blues-morrison-hotel-1970---slot-u31-1-roadhouse",
       "notes": "Krieger: 'my SG and a Fender Twin Reverb', played loud (confirmed); pickups unknown. TWIN COMBO pushed to a light crunch; no fuzz (Botnick's note, scope unclear). The tone file says 'position 4 (middle + bridge humbucker side)'; on this guitar that pair is position 2, used here. EQ mid lift for the SG P-90 mids a Strat lacks. CTL1 BOOSTER CLEAN BOOST for the solo (a live push, nothing documented). REVERB PLUS SPRING for the Twin's reverb; the album used real chambers and EMT plates, so keep it small. Key of E, standard tuning (unverified).",
       "effects": [
         {
@@ -2598,7 +2598,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tones 8 (position 2 for the Les Paul-like second part).",
       "live": "Arpeggios as loaded, dry and close. CTL1 adds a short doubling echo to suggest the second guitar (the record has two, hard left and right); press again for a single guitar.",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#dream-on-aerosmith-1973---slots-u31-2-dream-on-clean-u31-3-dream-on-heavy",
+      "source": "tones/roots-punk-hardrock.md#dream-on-aerosmith-1973---slots-u31-2-dream-on-clean-u31-3-dream-on-heavy",
       "notes": "Guitars disputed (Perry black Strat and Whitford '68 goldtop per Whitford; Perry is unsure); amp unknown; no effects documented; Barber's mix is 'dry and in your face' (likely). TWIN COMBO clean, light COMPRESSOR, very short PLATE, as proposed. The two-guitar left/right split cannot be reproduced on one guitar into one speaker: CTL1 ANALOG DELAY at 35 ms is an approximation of the second part. Match the clean level by ear.",
       "effects": [
         {
@@ -2717,7 +2717,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 2 at 8.",
       "live": "Heavy riffs as loaded. CTL1 adds the mid boost for Perry's solo; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#dream-on-aerosmith-1973---slots-u31-2-dream-on-clean-u31-3-dream-on-heavy",
+      "source": "tones/roots-punk-hardrock.md#dream-on-aerosmith-1973---slots-u31-2-dream-on-clean-u31-3-dream-on-heavy",
       "notes": "Marshall-type crunch, fat humbucker lead (tone file 'likely'); the 100 W Marshall half stacks are not confirmed for the debut, and guitars are disputed. BRIT STACK medium gain, mid boost on CTL1 for the solo, light ANALOG DELAY and PLATE as proposed (the mix is dry). EQ low-mid +2 for the Les Paul weight.",
       "effects": [
         {
@@ -2838,7 +2838,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle; try 4), guitar volume 7. Tune down a half step (Eb).",
       "live": "Riff as loaded: short, percussive, ghost notes. CTL1 turns the envelope filter off for the palm-muted, filterless version; press again to return. The Vox wah can be rocked instead.",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#superstition-stevie-wonder-talking-book-1972---slot-u31-4-superstition",
+      "source": "tones/roots-punk-hardrock.md#superstition-stevie-wonder-talking-book-1972---slot-u31-4-superstition",
       "notes": "No guitar on the record: the riff is a Hohner Clavinet C (confirmed), with wah and 'distortion boxes' on the clav per Margouleff (likely); the Mu-Tron III is a forum claim. So there is no reference guitar tone: this is the guitarists' adaptation (Eb tuning, envelope filter, compressor, positions 2 and 4). D-COMP fast, TOUCH WAH BPF up with low resonance (tone file: low Q), TWIN COMBO clean, short ROOM. Match the level by ear: the filter changes loudness.",
       "effects": [
         {

@@ -3,7 +3,7 @@
   "setup": [
     "Vox wah: leave it parked fully back (heel) or rocked forward only for solos; its buffered bypass is transparent when off.",
     "EXP1 (GX-100 #17) is a volume pedal in every U01 preset: keep it toe down (full volume). With HARDWARE SETTINGS > EXP HOLD (EXP1) ON the pedal position carries over between these memories.",
-    "Bank loudness: U01-1, U01-2 and U01-4 are rhythm level; U01-3 adds +3 dB (PARAMETRIC EQ LEVEL). Match them by ear at the first listening test and log it in knowledge/rig-calibration.md."
+    "Bank loudness: U01-1, U01-2 and U01-4 are rhythm level; U01-3 adds +3 dB (PARAMETRIC EQ LEVEL). Match them by ear at the first listening test and log it in corrections.md."
   ],
   "template_memory": 200,
   "protected_slots": [
@@ -24,7 +24,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; Immigrant Song volume 7",
       "live": "Rock and Roll: as loaded. Black Dog: press CTL1 before the song (squashed, fizzy, compressed; press again to leave). Immigrant Song: as loaded, guitar volume 7 for the tighter, lower-gain riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#black-dog--rock-and-roll--immigrant-song",
+      "source": "tones/led-zeppelin.md#black-dog--rock-and-roll--immigrant-song",
       "notes": "Rock and Roll base (Les Paul into a cranked Hiwatt, likely): BRIT STACK at medium gain with flatter mids and tight SAG, as a Hiwatt is cleaner and less mid-humped than a Plexi (no Hiwatt model exists). CTL1 approximates Black Dog, which was a direct box into two 1176 compressors and a distorting desk (confirmed): no amp setting reproduces it exactly. Immigrant Song: gear unknown, same preset with less guitar volume. Not covered: the Leslie overdubs of Rock and Roll and the backward echo of the Immigrant Song outro (one-off details; a factory ROTARY or DELAY PLUS REVERSE was not judged clearly closer for the main riff).",
       "effects": [
         {
@@ -143,7 +143,7 @@
       "guitar": "Position 1, volume 10, tone 8",
       "live": "CTL1 adds a treble booster push for the fills between riffs. At the unaccompanied solo press memory 3 (HEARTBRK SOLO); after it, press 2 to return to the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#heartbreaker-led-zeppelin-ii-1969",
+      "source": "tones/led-zeppelin.md#heartbreaker-led-zeppelin-ii-1969",
       "notes": "Les Paul into a Marshall: Page says 'maybe' Marshall (a worn Rickenbacker amp is also claimed); settings unknown. BRIT STACK, more gain and mids than U01-1, GAIN SW MID to keep the riff clear (the research hint says HIGH: try it if too clean). EQ adds the Les Paul low-mid weight the Strat lacks. CTL1: factory BOOSTER TREBLE BOOST (Rangemaster-style treble booster into a Plexi, the period British push the tone file proposes) replaces the reviewed X DISTORTION push: closer in character, but no booster is documented on this track (Tone Bender is a forum claim). BOOST 35 is mild; match its level to the riff by ear (EFFECT LEVEL 50-60).",
       "effects": [
         {
@@ -246,7 +246,7 @@
       "guitar": "Position 1, volume 10, tone 10 (alternative: position 5, tone 4)",
       "live": "Loaded louder than U01-2. CTL1 adds a short slapback if the room is dry. EXP1 for swells on held notes.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#heartbreaker-led-zeppelin-ii-1969",
+      "source": "tones/led-zeppelin.md#heartbreaker-led-zeppelin-ii-1969",
       "notes": "Unaccompanied solo recorded in another studio: singing, bridge bite, fast pull-offs. Gain kept moderate (1969 Les Paul into a Plexi) so pull-offs stay articulate; light compressor and a small X DISTORTION push for sustain; gate low so tails survive. Louder than U01-2 by PARAMETRIC EQ LEVEL +3 dB. Small room only (no echo documented); CTL1 slapback is a live addition. Neck pickup with treble rolled off is a secondary-source claim, hence the alternative guitar setting. The reviewed X DISTORTION push is kept: no pedal is documented on this solo, so a factory drive would not be clearly closer. If it sounds too smooth, try the U01-2 TREBLE BOOST in its place.",
       "effects": [
         {
@@ -376,7 +376,7 @@
       "guitar": "Position 1, volume 10, tone 10 (volume 8 cleans the fuzz edge for the verses)",
       "live": "Riff as loaded. Solo: rock the Vox wah. Middle section: press CTL1 for the feedback, backwards and runaway echo (hold notes to let the feedback rise) and use EXP1 for swells and fades; press CTL1 again before the final riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#whole-lotta-love-led-zeppelin-ii-1969",
+      "source": "tones/led-zeppelin.md#whole-lotta-love-led-zeppelin-ii-1969",
       "notes": "Vox Super Beatle heads into Rickenbacker cabinets (Page, confirmed); guitar disputed (Telecaster or Les Paul); the Tone Bender is a general rig fact, not tied to this track. DIAMOND AMP (Vox AC30, the only Vox model) at lower gain. The edge now comes from a factory FUZZ '60S FUZZ (Fuzz Face, the nearest relative of the Tone Bender Mk II on the GX-100) at moderate FUZZ with TONE +10 and BOTTOM -10 for the Tone Bender's brighter, tighter voice; it replaces the reviewed X DISTORTION (DRIVE 40). Match its level to U01-1 by ear (EFFECT LEVEL 45-55). Middle section: Page confirms 'slide with backwards echo'; CTL1 now adds a DELAY PLUS REVERSE (reversed repeats, an approximation: a real backwards echo precedes the note, which needs tape) in front of the reviewed runaway ANALOG DELAY. If the two together get muddy, lower the DELAY PLUS EFFECT LEVEL. CTL1 also turns on a FEEDBACKER (NORMAL mode, DEPTH 70, first in the chain so the fuzz colours it) for Page's guitar noises: held notes bloom into feedback that a 1x12 at home volume will not give. The theremin and Kramer's oscillators are not reproduced (a RING MODULATOR was not judged clearly closer to a theremin). FEEDBACKER TRIGGER ON: the parameter guide says feedback is applied only when TRIGGER is ON; never heard on this rig, check it first (DEPTH sets how readily it starts).",
       "effects": [
         {

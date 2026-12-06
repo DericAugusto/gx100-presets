@@ -1,5 +1,5 @@
 # French songs: guitar tones
-Updated 2026-12-06. Guitarists: Gaetan Roussel (Louise Attaque), Jacques Dutronc plus unconfirmed session players (Dutronc), Claude Engel and Paul Breslin (France Gall). Slots: U41-1 TEMMENE AU VENT, U41-2 FAIS PAS CI, U41-3 RESISTE, U41-4 FR EXTRA (names from docs/presets.md).
+Updated 2026-12-06. Guitarists: Gaetan Roussel (Louise Attaque), Jacques Dutronc plus unconfirmed session players (Dutronc), Claude Engel and Paul Breslin (France Gall). Slots: U41-1 TEMMENE AU VENT, U41-2 FAIS PAS CI, U41-3 RESISTE, U41-4 FR EXTRA (slot names of this library's [`bank-map.md`](../bank-map.md)).
 
 Research limits: no interview found gives amp, pedal or settings for any of the three songs. Primary sources found: Roussel quotes (Guitarist Acoustic 81, AFP) and Dutronc quotes (biography extract). Credits for "Fais pas ci" (1968) and the exact guitar models of "Resiste" are not published in the sources opened. Pages refused or unreachable (skipped, not bypassed): Les Inrocks 1998 Gano article (blocked), Discogs (403), claude-engel.com/gear and laguitare.com Engel interview (TLS errors), MusicBrainz (bot check), fandom wiki (402).
 
@@ -25,7 +25,7 @@ Research limits: no interview found gives amp, pedal or settings for any of the 
 
 ### For our rig (proposal, not verified)
 - The record is acoustic: there is no electric guitar tone to copy. Approach on the Strat as a strummed "acoustic through the pedal": position 2 or 4 (neck side single coil) with a pick, strong rhythm hand, 138 bpm "BB HBH" strum.
-- GX-100: AC GUITAR SIM exists in `effect-parameters.md` but is not "verified" (compare with a real preset first); alternatively a clean AIRD PREAMP JC-120 (flat, bright, wide) with COMPRESSOR, light PARAMETRIC EQ (cut lows below about 100 Hz, lift 3-5 kHz for pick attack) and a very short REVERB. Keep gain at zero; use NOISE SUPPRESSOR gently.
+- GX-100: AC GUITAR SIM exists in `knowledge/gx100/effect-parameters.md` but is not "verified" (compare with a real preset first); alternatively a clean AIRD PREAMP JC-120 (flat, bright, wide) with COMPRESSOR, light PARAMETRIC EQ (cut lows below about 100 Hz, lift 3-5 kHz for pick attack) and a very short REVERB. Keep gain at zero; use NOISE SUPPRESSOR gently.
 - Pitfall: an electric guitar lacks the body and the violin that make the song; keep the preset dry and rhythmic, and level it so the strum sits like a rhythm acoustic.
 
 ## Fais pas ci, fais pas ca (Jacques Dutronc, 1968) - slot U41-2 FAIS PAS CI
@@ -61,7 +61,7 @@ Research limits: no interview found gives amp, pedal or settings for any of the 
 
 ### For our rig (proposal, not verified)
 - Strat HSS position 2 or 4 (clean, chimey single coil sounds), picked, tight 16th rhythm. A lead or riff can use position 1 with light crunch.
-- GX-100: AIRD PREAMP JC-120 (clean) or DELUXE COMBO with COMPRESSOR and light CHORUS (grep exact name in `effect-parameters.md`), short REVERB. The 80s Berger production is polished, so keep it clean and bright.
+- GX-100: AIRD PREAMP JC-120 (clean) or DELUXE COMBO with COMPRESSOR and light CHORUS (grep exact name in `knowledge/gx100/effect-parameters.md`), short REVERB. The 80s Berger production is polished, so keep it clean and bright.
 - Pitfall: guitar models are unknown; this is a period-typical approximation only. Artist/user to confirm if a listening test suggests a drive pedal on the riff.
 
 ## FR EXTRA - proposal for slot U41-4
@@ -73,7 +73,7 @@ Proposal: **Telephone-style French rock crunch**, a Vox-flavoured medium-gain rh
 | Tone | Hot AC30 crunch, mid-forward, cutting P90 (Guitaretoday) | likely | [33] |
 
 Why: the other three slots are acoustic folk-rock, 60s yeye and polished 80s pop; a classic French rock rhythm tone fills the gap and gives a base for songs by Telephone, Noir Desir or Indochine. Overlap warning: `U43-4 CRUNCH VOX` already exists, so a distinct FR EXTRA should differ by being the specific P90-style AC30 crunch with an OD-1 style boost on a footswitch, or alternatively become an 80s French pop "clean chorus" (which would also serve Resiste). The user chooses; both are unverified proposals.
-GX-100: AIRD PREAMP DIAMOND AMP (the Vox AC30 model, `sound-design.md`; else DELUXE COMBO or BRIT STACK), a drive set to OD-1 style (OVERDRIVE TYPE OD-1 exists in `effect-parameters.md`, but OVERDRIVE is not "verified" in CLAUDE.md: compare with a real preset first), WAH after it for the solo, short REVERB. Strat position 1 (bridge humbucker) with the tone rolled slightly.
+GX-100: AIRD PREAMP DIAMOND AMP (the Vox AC30 model, `knowledge/gx100/sound-design.md`; else DELUXE COMBO or BRIT STACK), a drive set to OD-1 style (OVERDRIVE TYPE OD-1 exists in `knowledge/gx100/effect-parameters.md`, but OVERDRIVE is not "verified" in CLAUDE.md: compare with a real preset first), WAH after it for the solo, short REVERB. Strat position 1 (bridge humbucker) with the tone rolled slightly.
 
 ## Sources
 1. [Louise Attaque (album) - English Wikipedia](https://en.wikipedia.org/wiki/Louise_Attaque_(album)) - reference; producers Gano and Bruleigh, Atmospheriques, 22 April 1997.

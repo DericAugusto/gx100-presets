@@ -3,7 +3,7 @@
   "setup": [
     "Vox wah: parked (heel) and off; no preset in these banks uses it.",
     "EXP1 (GX-100 #17) is a volume pedal in every preset: keep it toe down.",
-    "Levels: rhythm presets at the U01 reference (AIRD LEVEL about 65); AM EXTRA and CREEP CHORUS add +3 dB (PARAMETRIC EQ LEVEL). Clean presets: match by ear and log it in knowledge/rig-calibration.md.",
+    "Levels: rhythm presets at the U01 reference (AIRD LEVEL about 65); AM EXTRA and CREEP CHORUS add +3 dB (PARAMETRIC EQ LEVEL). Clean presets: match by ear and log it in corrections.md.",
     "U32-4 R U MINE is a new factory-style slot; the user's memory U50-4 'RUmine?' is never touched."
   ],
   "template_memory": 200,
@@ -33,7 +33,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 6; pick softly",
       "live": "As loaded for the whole song (about 67 BPM). CTL1 adds a long, quiet echo for the last verses and the outro if the room is dry. EXP1 for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#i-wanna-be-yours-am-2013---slot-u32-1-wanna-be-yours",
+      "source": "tones/arctic-monkeys-tame-impala.md#i-wanna-be-yours-am-2013---slot-u32-1-wanna-be-yours",
       "notes": "Mood match only: no source documents this song's guitar, amp or effects (the tremolo and reverb character comes from tone sites, disputed). AM default rig is Selmer + Magnatone (no model of either); TWIN COMBO clean stands in. The famous Fairchild spring reverb was on the drum machine, not the guitar, so the spring here is a choice, not a fact. TREMOLO slow and medium deep (rate by ear to the 67 BPM feel); factory REVERB PLUS SPRING for the amp-reverb soak. REVERB PLUS SPRING (type 6) is used by factory presets although Tone Studio caps its TYPE display at ROOM L. CTL1 long ANALOG DELAY is unsourced (tone file: 'only if you like it'). Clean amp: match the level to the bank by ear.",
       "effects": [
         {
@@ -160,7 +160,7 @@
       "guitar": "Position 4 (middle + neck), volume 10, tone 7; vibrato arm for the chord dips",
       "live": "Verses as loaded (clean with edge). Press CTL1 for the build and the outro (low-gain TS808-style push); press again to go back.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#505-favourite-worst-nightmare-2007---slot-u32-2-505",
+      "source": "tones/arctic-monkeys-tame-impala.md#505-favourite-worst-nightmare-2007---slot-u32-2-505",
       "notes": "Selmer Zodiac Twin 30 is the era amp (likely; no Selmer model): TWIN COMBO clean with a touch of edge. CTL1 = factory OVERDRIVE T-SCREAM at low drive for the outro build (TS808 + DSD-3 are a blog inference, disputed). Short ANALOG DELAY at low level for the DSD-3 echo and a SPRING for the amp reverb (both inferred). No tremolo: 'amp vibrato' is only in the same blog, add it by ear if wanted. The organ intro (Hammond, Turner; or a Morricone sample, disputed) has no guitar equivalent: the guitar enters after it. Standard tuning per tab sites (likely).",
       "effects": [
         {
@@ -288,7 +288,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 5; let the riff ring",
       "live": "Riff and verses as loaded. CTL1 adds a mid boost for the choruses and the last riffs (small level jump).",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#do-i-wanna-know-am-2013---slot-u32-3-do-i-wanna-know",
+      "source": "tones/arctic-monkeys-tame-impala.md#do-i-wanna-know-am-2013---slot-u32-3-do-i-wanna-know",
       "notes": "Original: Vox Starstream XII 12-string with built-in fuzz/tremolo (confirmed), Valve Slapper fuzz into DM-1 then Selmer + Magnatone together (chain from one blog, disputed). GX-100: factory FUZZ '60S FUZZ at moderate fuzz (the boutique fuzz has no model, tune by ear) into DIAMOND AMP low gain (British valve stand-in for the Selmer), dark EQ with low-mid weight, subtle TREMOLO (both tracked guitars had subtle tremolo, likely). Approximations: a Strat cannot be a doubled 12-string; a light CHORUS plus a short ANALOG DELAY slapback (DM-1, documented on AM) thicken it. CTL1 = factory BOOSTER MID BOOST (live addition, not sourced). Tuning unknown (standard assumed).",
       "effects": [
         {
@@ -448,7 +448,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; position 5 for the lead fills",
       "live": "Riff as loaded, hit hard and tight. CTL1 adds the DM-1-style echo for the lead fills (switch to the neck pickup). For a full solo use U33-4 AM EXTRA.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#r-u-mine-single-2012-am---slot-u32-4-r-u-mine",
+      "source": "tones/arctic-monkeys-tame-impala.md#r-u-mine-single-2012-am---slot-u32-4-r-u-mine",
       "notes": "Not the user's protected memory U50-4 'RUmine?' (untouched). Cornell The First Fuzz (database, likely) into a Selmer Zodiac (guess, disputed): factory FUZZ '60S FUZZ at moderate fuzz into DIAMOND AMP crunch-clean, as the tone file warns not to use too much gain (riff is two guitars plus bass in unison). EQ adds low-mid weight for the Strat humbucker. CTL1 ANALOG DELAY: Boss DM-1 is in the AM rig list, not tied to this song. Tuning unknown (standard assumed).",
       "effects": [
         {
@@ -568,7 +568,7 @@
       "guitar": "Position 2 (bridge inner coil + middle), volume 10, tone 8",
       "live": "Verses as loaded (light compression, clean with bite). CTL1 adds the fuzz for the 'buzz-saw' riffs and choruses.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#snap-out-of-it-am-2013---slot-u33-1-snap-out-of-it",
+      "source": "tones/arctic-monkeys-tame-impala.md#snap-out-of-it-am-2013---slot-u33-1-snap-out-of-it",
       "notes": "Generic AM rhythm tone: guitar, amp and effects are unknown for this song. DELUXE COMBO clean with edge plus a light COMPRESSOR, as the tone file proposes. CTL1 = factory FUZZ '60S FUZZ at low fuzz for the 'buzz-saw guitar riffs' a review describes (the fuzz family is from the AM rig list, not this song). Standard tuning, barre chords, no capo (one tutorial, likely).",
       "effects": [
         {
@@ -682,7 +682,7 @@
       "guitar": "Position 2 or 4, volume 10, tone 8; bright and jangly",
       "live": "As loaded for verses and choruses (clean, bright, slight breakup when picked hard). CTL1 adds a low-drive push for the louder last chorus and lead lines.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#fluorescent-adolescent-favourite-worst-nightmare-2007---slot-u33-2-fluorescent",
+      "source": "tones/arctic-monkeys-tame-impala.md#fluorescent-adolescent-favourite-worst-nightmare-2007---slot-u33-2-fluorescent",
       "notes": "No hard source: Selmer clean with chime and breakup (Equipboard, disputed); guitars disputed (Gretsch live). DIAMOND AMP at low gain gives the chime and light breakup, COMPRESSOR light keeps the jangle even, a short spring for the amp reverb. Effects on the record are unknown (tone sites contradict each other), so CTL1 X DISTORTION at low drive is a live addition. Clean amp: match the level to the bank by ear.",
       "effects": [
         {
@@ -803,7 +803,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8 for the riff; position 5 for the solo",
       "live": "Riff and verses as loaded. Solo: switch to the neck pickup and press CTL1 (fuzz lead plus echo); press again after the solo.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#arabella-am-2013---slots-u33-3-arabella-u33-4-am-extra",
+      "source": "tones/arctic-monkeys-tame-impala.md#arabella-am-2013---slots-u33-3-arabella-u33-4-am-extra",
       "notes": "Sabbath-style riff ('a 70s rock thing', Turner, snippet). Guitar disputed (Duo Jet or SG), amp in the Selmer + Magnatone family (likely). BRIT STACK at crunch with low-mid weight for the riff. Solo: Ford's 'Les Paul neck-pickup' fuzz sound (Valve Slapper, 'not a Big Muff', from the 2011 sessions, likely carried over): factory FUZZ MUFF FUZZ as the tone file proposes (the Valve Slapper has no model) plus ANALOG DELAY, both on CTL1. Set the FUZZ EFFECT LEVEL so the solo sits about +3 dB above the riff (match by ear). The MXR Micro Amp boost (database) is not added. Tuning unknown.",
       "effects": [
         {
@@ -929,7 +929,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 5",
       "live": "A solo preset: louder than the riff presets. CTL1 removes the echo for tight fills; EXP1 for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#arabella-am-2013---slots-u33-3-arabella-u33-4-am-extra",
+      "source": "tones/arctic-monkeys-tame-impala.md#arabella-am-2013---slots-u33-3-arabella-u33-4-am-extra",
       "notes": "AM EXTRA is undefined in the bank map; it follows the tone file proposal 'AM FUZZ LEAD': the shared AM solo tone, neck pickup and fuzz into a Selmer-style clean amp, reusable for the R U Mine and Arabella solos (alternative 'Why'd You Only Call Me When You're High?' is not researched). Ford (SOS, Suck It And See 2011, not AM itself): Valve Slapper leads with a 'Les Paul neck-pickup sound'. factory FUZZ '60S FUZZ with tone rolled back into DIAMOND AMP at clean gain (no Selmer model), ANALOG DELAY for the DM-1 (AM rig list), spring reverb. Solo level: PARAMETRIC EQ LEVEL +3 dB.",
       "effects": [
         {
@@ -1056,7 +1056,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 6; muted, plucked funk",
       "live": "Chords and rhythm bed as loaded. CTL1 adds the octave down for the bass-line riff played on the low strings. The real guitar parts after the first two minutes (chorus, outro) are closest with CTL1 off.",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#the-less-i-know-the-better-currents-2015---slot-u34-1-less-i-know",
+      "source": "tones/arctic-monkeys-tame-impala.md#the-less-i-know-the-better-currents-2015---slot-u34-1-less-i-know",
       "notes": "Not reproducible: the first two minutes are all Roland GR-55 guitar synth (organ, strings, guitar, bass from a synth pickup, confirmed by Parker); the GX-100 has no guitar synth, so this is a guitar stand-in. Parker's order (modulation first, overdrive at the end, live): heavy COMPRESSOR D-COMP (Dyna Comp in his gear list), factory OCTAVE -1 (CTL1) for the GR-55 bass line, factory CHORUS, then NATURAL amp with a little grit as the end-of-chain overdrive. Key C# minor, 118 BPM; Parker tunes DGCFAD live (studio unknown). Clean amp: match by ear.",
       "effects": [
         {
@@ -1180,7 +1180,7 @@
       "guitar": "Position 2 (bridge inner coil + middle), volume 10, tone 7",
       "live": "Phased, compressed, fuzzy accent guitar as loaded; roll the guitar volume to about 6 for a cleaner phased part. Hold CTL1 for the skipping-CD stutter (SLICER while held; set RATE by ear).",
       "memory_level": 100,
-      "source": "knowledge/tones/arctic-monkeys-tame-impala.md#let-it-happen-currents-2015---slot-u34-2-let-it-happen",
+      "source": "tones/arctic-monkeys-tame-impala.md#let-it-happen-currents-2015---slot-u34-2-let-it-happen",
       "notes": "Mostly a synth track: the guitar is an accent (phased, compressed, fuzzy; MusicRadar inference, likely). Parker's owned gear (Small Stone, Dyna Comp, Fuzz Face, AC30) is not confirmed for this song. COMPRESSOR D-COMP, low-gain FUZZ '60S FUZZ always on (the tone file's 'fuzzy' accent; Guitar Chalk's clean-phased claim is disputed, so the guitar volume cleans it), DIAMOND AMP clean, PHASER 4 STAGE (Small Stone-like, my choice), ANALOG DELAY low (Carbon Copy-like). CTL1 MOMENT = SLICER P1 (tone file proposal for the skipping-CD glitch; the studio method is unknown and a slicer gates rather than repeats, so this is an approximation). Synth pads not reproducible. Clean amp: match by ear.",
       "effects": [
         {
@@ -1336,7 +1336,7 @@
       "guitar": "Position 4 (neck + middle), volume 8, tone 8; pick softly",
       "live": "Verse arpeggios as loaded. Before the first two choruses either press CTL1 (the distortion on this pickup; press again for the next verse) or switch to U34-4 for the full chorus sound. Last chorus (arpeggiated): stay here.",
       "memory_level": 100,
-      "source": "knowledge/tones/alt-pop.md#creep-pablo-honey-1993---slots-u34-3-creep-verse-u34-4-creep-chorus",
+      "source": "tones/alt-pop.md#creep-pablo-honey-1993---slots-u34-3-creep-verse-u34-4-creep-chorus",
       "notes": "Fender Eighty-Five small solid-state combo was 'responsible for the Creep sound' (Melody Maker quote, likely): TWIN COMBO clean stands in (Fender voicing, no solid-state model). Who plays the clean arpeggio and its chain are unknown (fan tremolo/chorus chains not used). Almost dry: the band wanted no reverb (Mixdown), ROOM very low. CTL1 = the same factory DISTORTION GUV DS as U34-4 (ShredMaster stand-in) as a quick alternative to changing memory. Clean amp: match the level to U34-4 by ear.",
       "effects": [
         {
@@ -1439,7 +1439,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "The 'dead note' stabs: release the fret hand and rake hard; the noise suppressor cuts each stab. Choruses as loaded. CTL1 adds a mid boost for the bursts in the middle eight; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/alt-pop.md#creep-pablo-honey-1993---slots-u34-3-creep-verse-u34-4-creep-chorus",
+      "source": "tones/alt-pop.md#creep-pablo-honey-1993---slots-u34-3-creep-verse-u34-4-creep-chorus",
       "notes": "Telecaster Plus (Lace Sensor) through a Marshall ShredMaster into the Fender Eighty-Five (secondary sources, likely). No ShredMaster model: factory DISTORTION GUV DS (Marshall Guv'nor, its sibling) carries the gain into a clean TWIN COMBO (Fender), rather than the BRIT STACK/MAXIMUM the tone file also lists, because the original amp was a clean Fender. NOISE SUPPRESSOR 30 so the stabs stop dead (tone file). Louder than the verse by PARAMETRIC EQ LEVEL +3 dB (the guitar 'punched you in the face'). Almost dry (no reverb wanted). CTL1 factory BOOSTER MID BOOST is a live addition. The hard right hand makes the noise: high gain with soft picking sounds smooth (pitfall). Standard tuning (not stated).",
       "effects": [
         {
@@ -1555,7 +1555,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 7; play the riff high on the neck (capo 15 is impractical)",
       "live": "As loaded: guitar plus an octave-up 'glockenspiel' blend. CTL1 removes the octave for the parts without the glockenspiel.",
       "memory_level": 100,
-      "source": "knowledge/tones/alt-pop.md#no-surprises-ok-computer-1997---slot-u35-1-no-surprises",
+      "source": "tones/alt-pop.md#no-surprises-ok-computer-1997---slot-u35-1-no-surprises",
       "notes": "O'Brien's Rickenbacker 360 with a capo (confirmed; 15th fret likely), doubled by Greenwood on glockenspiel (likely). Amp and effects unknown: TWIN COMBO clean, light D-COMP, PLATE and a very low slow echo are the tone file's proposal, not the original. Factory PITCH SHIFTER +12 at a low blend stands in for the glockenspiel doubling (the tone file names OCTAVE/POLY OCTAVE, but OCTAVE only goes down). A single guitar stays thinner than guitar plus glockenspiel. Clean amp: match by ear.",
       "effects": [
         {
@@ -1690,7 +1690,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 7; pick near the bridge, riff on the high strings (A minor)",
       "live": "Mandolin riff as loaded. CTL1 adds an octave-up blend to put lower-string parts in the mandolin register.",
       "memory_level": 100,
-      "source": "knowledge/tones/alt-pop.md#losing-my-religion-out-of-time-1991---slot-u35-2-losing-religion",
+      "source": "tones/alt-pop.md#losing-my-religion-out-of-time-1991---slot-u35-2-losing-religion",
       "notes": "Approximation: the riff is a mandolin (confirmed), doubled (Litt, likely), with acoustic guitar and strings; an electric Strat cannot match it. Factory AC GUITAR SIM after the COMPRESSOR into a flat TRANSPARENT amp, LOW CUT 200 Hz and a high-mid lift for a thin bright attack, and a very short ANALOG DELAY slapback to imitate the doubled mandolin (my proposal). CTL1 factory PITCH SHIFTER +12 is the tone file's 'octave up' idea. Clean: match by ear.",
       "effects": [
         {
@@ -1835,8 +1835,8 @@
       "guitar": "Verses: position 5 (neck), volume 8, tone 5. Heavy section: position 1 (bridge humbucker), volume 10",
       "live": "Verses: the Wurlitzer figure, clean and warm. CTL1 for the heavy section: fuzz plus octave down imitates Wolstenholme's distorted bass line; press again for quiet parts.",
       "memory_level": 100,
-      "source": "knowledge/tones/alt-pop.md#feeling-good---slot-u35-3-feeling-good",
-      "notes": "Version is an open choice (docs/project.md): this follows the tone file proposal, the Muse version, because no version has a real guitar part (Muse: Bellamy on Wurlitzer, Wolstenholme distorted bass, no guitar credited; Buble's Dean Parks part is unknown). The user should confirm. Verses: BRIT STACK at low gain, neck pickup, for the 'Dirty Wurly'. CTL1: factory FUZZ MUFF FUZZ and factory OCTAVE -1 in blend for the fuzz-bass line (tone file proposal). Match the CTL1 jump by ear (FUZZ EFFECT LEVEL).",
+      "source": "tones/alt-pop.md#feeling-good---slot-u35-3-feeling-good",
+      "notes": "Version is an open choice (bank-map.md, Open choices): this follows the tone file proposal, the Muse version, because no version has a real guitar part (Muse: Bellamy on Wurlitzer, Wolstenholme distorted bass, no guitar credited; Buble's Dean Parks part is unknown). The user should confirm. Verses: BRIT STACK at low gain, neck pickup, for the 'Dirty Wurly'. CTL1: factory FUZZ MUFF FUZZ and factory OCTAVE -1 in blend for the fuzz-bass line (tone file proposal). Match the CTL1 jump by ear (FUZZ EFFECT LEVEL).",
       "effects": [
         {
           "type": "FUZZ",
@@ -1952,7 +1952,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 8",
       "live": "Verse jangle as loaded (intro single notes, sparse chords). CTL1 adds a light chorus to thicken the choruses like a 12-string; press again for the verses.",
       "memory_level": 100,
-      "source": "knowledge/tones/alt-pop.md#happy-together-turtles-1967---slot-u35-4-happy-together",
+      "source": "tones/alt-pop.md#happy-together-turtles-1967---slot-u35-4-happy-together",
       "notes": "Guitar is secondary to horns and vocals. Al Nichol lead, Jim Tucker rhythm (likely); Rickenbacker 360/12 only on gear sites (disputed); amp and effects unknown. DIAMOND AMP clean with BOSS COMP and a low PLATE (tone file proposal). CTL1 factory CHORUS light as the 12-string thickener the tone file suggests if the intro is a 12-string. Clean amp: match by ear.",
       "effects": [
         {

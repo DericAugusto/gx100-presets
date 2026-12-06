@@ -3,7 +3,7 @@ Updated 2026-12-06. Guitarists: Roger Moreira and Carlinhos (Ultraje a Rigor), Y
 Tony Bellotto and Marcelo Fromer (Titas), Roberto Frejat (Barao Vermelho), Samuel Rosa (Skank), Xandao (O Rappa),
 Bruno Fortunato (Kid Abelha), Carlos Coelho (Biquini Cavadao), Ricardo Barreto (Blitz).
 Slots: U39-1 INVADIR PRAIA, U39-2 A SUA MANEIRA, U39-3 MARVIN, U39-4 POSANDO STAR, U40-1 SKANK, U40-2 O RAPPA,
-U40-3 KID ABELHA, U40-4 BIQUINI TITAS (names from docs/presets.md). Blitz has no slot of its own (listed only
+U40-3 KID ABELHA, U40-4 BIQUINI TITAS (slot names of this library's [`bank-map.md`](../bank-map.md)). Blitz has no slot of its own (listed only
 under "bands in general").
 
 Honest summary: Brazilian press almost never documents guitar gear for these records. Production, studio,
@@ -18,7 +18,7 @@ Where gear is given it is a later or live rig and is labelled so. Do not treat t
 | "Marvin" | Three versions: studio on *Titas* (1984), live *Go Back* (Montreux, 1988, the single), acoustic *Acustico MTV* (1997, biggest hit). Slot assumed to follow the rock band sound (1984/1988); a 1997 acoustic hit would need an acoustic preset | confirmed (versions), assumption (slot) | [23][25][27][30] |
 | Marvin "Patches" origin | Adaptation of "Patches" (Chairmen of the Board, 1970, writers Dunbar and General Johnson). Not Dickey Lee, not Patrick and Rossi (those premises in the task brief are wrong) | confirmed | [27][23] |
 | Ultraje guitarists | Roger Moreira = rhythm; Carlinhos (Carlo Bartolini) = lead; Liminha also plays guitar; Herbert Vianna solo on "Marylou" only. "Leospa" is the drummer (Leospa), not a guitarist | confirmed | [1][3] |
-| Skank, O Rappa, Kid Abelha, Biquini | docs/presets.md names only the bands, so songs were chosen (see each section) | assumption | - |
+| Skank, O Rappa, Kid Abelha, Biquini | The bank map names only the bands, so songs were chosen (see each section) | assumption | - |
 
 ## Rig by era
 | Era / album | Guitars | Amps | Effects | Studio | Confidence |

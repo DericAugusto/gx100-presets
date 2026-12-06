@@ -20,7 +20,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 1 at 8. Tune down a half step (Eb) to play in the record's key.",
       "live": "Verses as loaded, played hard and soft for the amp's edge. CTL1 engages the Tube Screamer for the gritty solos; press again for the next verse. U13-2 is the dedicated solo voicing.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#texas-flood-texas-flood-1983---slots-u13-1-texas-flood-u13-2-flood-solo",
+      "source": "tones/srv-blues.md#texas-flood-texas-flood-1983---slots-u13-1-texas-flood-u13-2-flood-solo",
       "notes": "Vibroverbs plus a Dumble (confirmed), studio knobs unknown: TWIN COMBO (closest blackface model; no Vibroverb or Dumble model) near breakup, Diaz's bass 4 / treble 5.5 as a guide, mid fixed at 55 (Vibroverb has no mid knob), SAG +2 for touch response. Rhythm without TS, TS only on the solos (SRV quote, likely). EQ low-mid +2 to stand in for SRV's heavy strings. EMT PLATE as in the mix (confirmed). Pickup position is unknown (sources disagree).",
       "effects": [
         {
@@ -124,7 +124,7 @@
       "guitar": "Position 5 (neck) or 4, volume 10, tone 1 at 8. Tune down a half step (Eb) to play in the record's key.",
       "live": "Loaded with the Tube Screamer on and +3 dB over U13-1. CTL1 turns the TS off for quieter call-and-response bars; guitar volume 7-8 also cleans it up.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#texas-flood-texas-flood-1983---slots-u13-1-texas-flood-u13-2-flood-solo",
+      "source": "tones/srv-blues.md#texas-flood-texas-flood-1983---slots-u13-1-texas-flood-u13-2-flood-solo",
       "notes": "Same amp as U13-1, slightly hotter, plus T-SCREAM with low drive and high level (Guitar World estimate Drive 2-3, Tone 3-5, Level 9-10, not SRV's own numbers). TS model disputed (TS9 vs TS808); the GX-100 has only the TS-808 type. Louder by PARAMETRIC EQ LEVEL +3 dB, high-mid +2 at 1 kHz to sing. Gate low (15) so bends and vibrato tails ring.",
       "effects": [
         {
@@ -228,7 +228,7 @@
       "guitar": "Position 4, volume 10, tone 10 (position 2 for a brighter, snappier chop). Tune down a half step (Eb) to play in the record's key.",
       "live": "Dig in for the shuffle; the open high E should ring. CTL1 adds the Dimension D style chorus for the closing solo (SRV switched it in at the desk).",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#pride-and-joy-texas-flood-1983---slot-u13-3-pride--joy",
+      "source": "tones/srv-blues.md#pride-and-joy-texas-flood-1983---slot-u13-3-pride--joy",
       "notes": "No Tube Screamer (absence is an inference from the Texas Flood/Testify quote). TWIN COMBO at edge of breakup, a bit brighter than U13-1 for percussive chops. Dimension D (confirmed on the closing solo) approximated by a subtle mono CHORUS (factory effect); the original is stereo and the rig is mono. Two Vibroverbs and a Dumble in the room cannot be reproduced; plate reverb small. Match levels by ear with U13-1.",
       "effects": [
         {
@@ -334,7 +334,7 @@
       "guitar": "Position 4, volume 10, tone 10. Tune down a half step (Eb) to play in the record's key.",
       "live": "Riff as loaded. CTL1 adds the Dimension D style chorus for the solo; press again for the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#mary-had-a-little-lamb-texas-flood-1983---slot-u13-4-mary-had-lamb",
+      "source": "tones/srv-blues.md#mary-had-a-little-lamb-texas-flood-1983---slot-u13-4-mary-had-lamb",
       "notes": "Same sessions and rig as Pride and Joy; slightly more amp edge for the snappy riff. Dimension D on the solo (confirmed, 'growl-like phasing', Mullen) approximated by a mono CHORUS with a bit more depth than U13-3 (factory effect; stereo width lost). Pickup and settings unknown (position 4 is a proposal). Match levels by ear.",
       "effects": [
         {
@@ -440,7 +440,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 1 at 7",
       "live": "Clean with a light compressor. CTL1 adds a gentle push (X DISTORTION, low drive) for singing lead lines; press again for comping.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
+      "source": "tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
       "notes": "Archetype, not a song. B.B. King: ES-355 both pickups, clean Lab Series or Twin, mids around 7 (likely): TWIN COMBO clean, MIDDLE 65, light BOSS COMP. Freddie King's amps are disputed. EQ low-mid +2 for semi-hollow body warmth the Strat lacks. Clean amp: match the level by ear with the other U14 presets.",
       "effects": [
         {
@@ -555,7 +555,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle, a nasal stand-in for Green's out-of-phase sound); position 1 for Albert King's thicker Flying V tone. Volume 10, tone 8",
       "live": "Crunch from the amp, guitar volume cleans it. CTL1 adds the Tube Screamer push for solos.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
+      "source": "tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
       "notes": "Archetype. Green: Les Paul into a JTM45 (amps disputed), Albert King: Flying V, amp disputed. BRIT STACK at low gain (vintage tones need less gain), EQ low-mid +2 for Les Paul weight. T-SCREAM on CTL1 as the push the tone file proposes. Green's reversed-magnet out-of-phase tone cannot be copied, position 2 only approximates it. Plate reverb a little wetter for the late-60s Fleetwood Mac feel.",
       "effects": [
         {
@@ -659,7 +659,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 1 at 8; position 1 tone 2 at 7 for a Les Paul-like warmth",
       "live": "Loaded as a lead sound, +3 dB over U14-2. CTL1 turns the short delay off for a dry, close sound.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
+      "source": "tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
       "notes": "Archetype. Marshall-family lead (Allman 50 W Marshalls, Green JTM45): BRIT STACK at moderate gain with a T-SCREAM boost as the tone file proposes. Louder by PARAMETRIC EQ LEVEL +3 dB; mid push at 800 Hz. Short ANALOG DELAY on by default (tone file proposal, not on most originals). Gate 18, long release for sustained notes.",
       "effects": [
         {
@@ -781,7 +781,7 @@
       "guitar": "Position 4 or 5, volume 10, tone 1 at 7; glass slide. Standard tuning works; open E or open G (Allman, Trucks, Raitt) needs retuning and ideally heavier strings and higher action",
       "live": "Compressor on for sustain. CTL1 adds a low-drive push for the slide solo. Mute behind the slide with the picking hand.",
       "memory_level": 100,
-      "source": "knowledge/tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
+      "source": "tones/srv-blues.md#generic-blues-archetypes---slots-u14-1-blues-clean-u14-2-blues-crunch-u14-3-blues-lead-u14-4-blues-slide",
       "notes": "Archetype. Allman: 50 W Marshalls; Trucks: Super Reverb-like, no pedals; Raitt: CS-2 compressor (confirmed). BRIT STACK at moderate gain plus a BOSS COMP for Raitt-style sustain; HIGH CUT 8 kHz and high-mid +2 at 1.6 kHz for a vocal slide tone without string scrape fizz. Gate low (15) so slide tails ring. Minimal delay: none. The Strat with light strings will buzz in open tunings.",
       "effects": [
         {
@@ -896,7 +896,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 1 at 3-4; thumb or a soft pick near the neck",
       "live": "Comping as loaded. CTL1 lifts single-note melodies +3 dB (a second PARAMETRIC EQ, flat with LEVEL +3).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
+      "source": "tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
       "notes": "Archetype. Archtops with a neck humbucker and flatwounds into a Super Reverb or Polytone (amps disputed). TWIN COMBO clean with TREBLE below MIDDLE, light compressor, EQ high cut 5 kHz and treble -4 for archtop/flatwound darkness, low-mid +2 at 250 Hz for body. The Strat stays brighter and thinner than an archtop. No delay. CTL1 toggles the first PARAMETRIC EQ (melody lift). Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1015,7 +1015,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 1 at 5",
       "live": "Delay on as the Metheny wash. CTL1 turns the delay off for dry comping; the chorus stays on.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
+      "source": "tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
       "notes": "Metheny: ES-175 neck pickup, two Lexicon delays at 14 and 26 ms with slight pitch modulation (likely, one source). JC-120 clean model with a DUAL CHORUS (factory effect) whose two voices use 14 ms and 26 ms pre-delays and slow, shallow modulation, summed to mono for the single Marshall. A slow ANALOG DELAY and HALL reverb add his ambience. Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1164,7 +1164,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 1 at 6",
       "live": "Loaded +3 dB as a lead. CTL1 adds SLOW GEAR for automatic bowed swells (or swell with EXP1); press again for normal attack.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
+      "source": "tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
       "notes": "Metheny's signature lead is a Roland GR-300 guitar synth (confirmed): the GX-100 cannot reproduce it. This is the clean Ibanez PM100 side plus a soft attack: NATURAL amp, compressor for even sustain, mid push at 1 kHz, PARAMETRIC EQ LEVEL +3 dB, medium modulated ANALOG DELAY and HALL M reverb. SLOW GEAR is a factory effect.",
       "effects": [
         {
@@ -1293,7 +1293,7 @@
       "guitar": "Position 4 or 5, volume 10, tone 1 at 8; position 1 for a thicker legato tone",
       "live": "Loaded as a lead with the Tube Screamer on (+3 dB). CTL1 turns the TS off for a lighter crunch when comping.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
+      "source": "tones/styles.md#u15-jazz---jazz-warm-jazz-chorus-jazz-lead-jazz-fusion",
       "notes": "Henderson: Marshall Plexi with a modded Tube Screamer (likely, snippets); Holdsworth: Marshall 50 W leads, short delays, long reverb. BRIT STACK at medium-high gain with T-SCREAM, mid push at 800 Hz, PARAMETRIC EQ LEVEL +3 dB, ANALOG DELAY with about 2 repeats and a long HALL reverb. Henderson says his tone cannot be had from modelers; ear-tune the drive.",
       "effects": [
         {
@@ -1415,7 +1415,7 @@
       "guitar": "Position 4 (neck + middle) for chords, position 2 for twangier fills; volume 10, tone 10",
       "live": "Clean as loaded. CTL1 adds the slapback for fills and lead lines.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
+      "source": "tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
       "notes": "Archetype. Mason: Tele into a Bassman or Matchless, compressor, separate Faux Spring and echoes (confirmed rig, no settings). TWIN COMBO with BRIGHT SW on and low gain, BOSS COMP with fast attack before the amp, REVERB PLUS SPRING (factory effect) for the Fender spring. Slapback 100 ms single repeat is a gear-guide figure, not an artist's. The Strat HSS has no bridge single coil: Tele bite is approximate. Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1543,7 +1543,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle: quack and snap), volume 10, tone 10; hybrid picking",
       "live": "Slapback and compressor always on. CTL1 lifts the level +3 dB for solos (first PARAMETRIC EQ).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
+      "source": "tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
       "notes": "Archetype. Albert Lee plays the Tele bridge pickup (confirmed); the closest Strat HSS sound is position 2. DELUXE COMBO, BRIGHT SW on, low gain; D-COMP (Dyna Comp) with fast attack for the squashed pop; slapback 90 ms one repeat (gear-guide value, no artist figure). REVERB PLUS SPRING (factory). The B-Bender and pedal-steel bends are not possible. Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1688,7 +1688,7 @@
       "guitar": "Position 2, volume 10 (rolled to 7-8 cleans it), tone 10",
       "live": "Edge-of-breakup crunch with slapback. CTL1 adds the Tube Screamer push for solos.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
+      "source": "tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
       "notes": "Archetype. Mason's Matchless DC-30 (confirmed): MATCH COMBO near breakup; Paisley's Keeley-modded Tube Screamer (confirmed 2009) on CTL1 as T-SCREAM with low drive and tone up. Short slapback (gear-guide value) and spring reverb (REVERB PLUS, factory).",
       "effects": [
         {
@@ -1830,7 +1830,7 @@
       "guitar": "Position 2 (or 1 for a fatter tone), volume 10, tone 10",
       "live": "Loaded as a lead, +3 dB. CTL1 turns the delay off for dry, tight runs.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
+      "source": "tones/styles.md#u16-country---country-clean-chicken-pick-country-crunch-country-lead",
       "notes": "Archetype. Paisley: handwired AC30, CS-2 compressor, Tube Screamer, DD-2 (confirmed 2009): DIAMOND AMP medium gain, BOSS COMP, OVERDRIVE T-SCREAM at low drive, tone up (his Tube Screamer, same push as U16-3; the tone file proposed X DISTORTION before OVERDRIVE was verified), PARAMETRIC EQ LEVEL +3 dB, ANALOG DELAY around 200 ms with a couple of repeats (Paisley 150-250 ms is a forum guess), light reverb.",
       "effects": [
         {
@@ -1963,7 +1963,7 @@
       "guitar": "Position 1 (bridge humbucker), tone 10; volume 8 for the riff, 10 for the solo",
       "live": "Riff at guitar volume 8. Solo: volume 10 and press CTL1 (Schaffer-Vega style mid boost into the amp, about +4 dB); press again after the solo.",
       "memory_level": 100,
-      "source": "knowledge/tones/acdc.md#back-in-black-back-in-black-1980---slot-u17-1-back-in-black",
+      "source": "tones/acdc.md#back-in-black-back-in-black-1980---slot-u17-1-back-in-black",
       "notes": "Marshall heads 50 W and up, loud but 'clean dirty', no effects, no compression (Platt, confirmed). BRIT STACK at low-medium gain, mids up because the Strat has less mid than an SG. CTL1 toggles a PARAMETRIC EQ before the amp (+4 dB, 1 kHz +4) as the wireless 'mid bite' and level push (solos confirmed on the radios; rhythm disputed). Main EQ after the amp adds low-mid weight. Room reverb only as studio ambience. Exact amp and knobs of this song unknown.",
       "effects": [
         {
@@ -2070,7 +2070,7 @@
       "guitar": "Position 1, tone 10; volume 8-10 for the riff, 10 for the solo",
       "live": "Intro riff as loaded, pick dynamics matter. CTL1 adds a low-drive push for Angus's solo; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/acdc.md#thunderstruck-the-razors-edge-1990---slot-u17-2-thunderstruck",
+      "source": "tones/acdc.md#thunderstruck-the-razors-edge-1990---slot-u17-2-thunderstruck",
       "notes": "Plexi Super Lead for Angus's rhythm, a 45 W head for leads (Fraser, confirmed amps); no effects, no compression (likely). Cleaner and brighter than Back in Black: BRIT STACK at low gain, presence up, small lift at 2.5 kHz. No compressor (it would kill the wind-up riff dynamics). CTL1 X DISTORTION with low drive stands in for the lead head's extra edge. Malcolm's cleaner bass-head rhythm is not covered (one patch).",
       "effects": [
         {
@@ -2173,7 +2173,7 @@
       "guitar": "Position 1, tone 10; volume 8 for rhythm, 10 for solos; Live Wire intro at volume 5-6 for the clean part",
       "live": "Riffs as loaded; use the guitar volume for Live Wire's quiet intro. CTL1 adds a low-drive push for the solos.",
       "memory_level": 100,
-      "source": "knowledge/tones/acdc.md#rock-n-roll-singer-and-live-wire-tnt-1975---slot-u17-3-rocknroll-singr-live-wire-shares-it",
+      "source": "tones/acdc.md#rock-n-roll-singer-and-live-wire-tnt-1975---slot-u17-3-rocknroll-singr-live-wire-shares-it",
       "notes": "Angus's 100 W Super Lead, 'very bright' (likely); settings unknown. BRIT STACK low-medium gain, brighter than U17-1 (presence and treble up, bass down, EQ low end trimmed) for the raw 1975 sound; no booster on the record. CTL1 X DISTORTION low drive is a live solo aid, not on the original. Albert Studios room ambience as a small ROOM.",
       "effects": [
         {
@@ -2276,7 +2276,7 @@
       "guitar": "Position 1, tone 10; volume 8-9 for the riff, 10 for the solo",
       "live": "Riff as loaded. Solo: guitar volume 10 and CTL1 for the slightly dirtier live-style push; press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/acdc.md#highway-to-hell-highway-to-hell-1979---slot-u17-4-highway-hell",
+      "source": "tones/acdc.md#highway-to-hell-highway-to-hell-1979---slot-u17-4-highway-hell",
       "notes": "Angus's 50 W Marshall in the studio (confirmed), recorded very dry with ambience from PA speakers in another room (confirmed). Cleanest of the bank: BRIT STACK with less gain than U17-3 and a bit more bass, mid push at 800 Hz, reverb nearly off. CTL1 X DISTORTION low drive follows Angus's live variant ('a little bit more distorted', confirmed); it is not on the record.",
       "effects": [
         {

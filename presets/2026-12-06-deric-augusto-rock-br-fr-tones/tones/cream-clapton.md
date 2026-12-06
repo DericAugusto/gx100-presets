@@ -1,7 +1,7 @@
 # Cream and Eric Clapton: guitar tones
 Updated 2026-12-06. Guitarists: Eric Clapton (all songs), Duane Allman (Layla). Slots: U03-1 SUNSHINE RIFF,
 U03-2 SUNSHINE SOLO, U03-3 WHITE ROOM, U03-4 WHITE ROOM WAH, U04-1 STRANGE BREW, U04-2 BREW SOLO,
-U04-3 COCAINE, U04-4 LAYLA (names from docs/presets.md).
+U04-3 COCAINE, U04-4 LAYLA (slot names of this library's [`bank-map.md`](../bank-map.md)).
 
 ## Rig by era
 | Era / album | Guitars | Amps | Effects | Studio | Confidence |

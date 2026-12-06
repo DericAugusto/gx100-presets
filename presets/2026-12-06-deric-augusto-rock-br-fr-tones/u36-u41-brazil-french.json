@@ -4,7 +4,7 @@
     "Vox wah: parked fully back (heel) when not used; rock it only where the live line says so. No memory here has a WAH block.",
     "EXP1 (GX-100 #17) is a volume pedal in every preset: keep it toe down (full volume).",
     "Studio gear is unknown for most of these songs: the presets follow the described tone and the era; each note says what is sourced.",
-    "Levels: driven presets use AIRD LEVEL about 65 as in U01; clean, chorus and acoustic-sim presets (U36-1, U36-3, U37-2, U37-3, U37-4, U38-3, U40, U41-1, U41-3) need matching by ear at the first listening test; log it in knowledge/rig-calibration.md.",
+    "Levels: driven presets use AIRD LEVEL about 65 as in U01; clean, chorus and acoustic-sim presets (U36-1, U36-3, U37-2, U37-3, U37-4, U38-3, U40, U41-1, U41-3) need matching by ear at the first listening test; log it in corrections.md.",
     "OVERDRIVE types (BLUES OD on U38-2 and U39-4, OD-1 on U41-4) use the order confirmed with Tone Studio (2026-12-06)."
   ],
   "template_memory": 200,
@@ -29,7 +29,7 @@
       "guitar": "Position 2 (inner humbucker coil + middle), volume 10, tone 8; pick near the bridge for the harmonics",
       "live": "As loaded for the whole song. CTL1 adds a subtle chorus if you hear one on the record (not documented).",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#ainda-e-cedo-legiao-urbana-1985---slot-u36-1-ainda-e-cedo",
+      "source": "tones/brazil-1.md#ainda-e-cedo-legiao-urbana-1985---slot-u36-1-ainda-e-cedo",
       "notes": "Dado's confirmed rig for the first LP: Ibanez Roadstar 2 into a Fender Twin at EMI, basically clean, with distortion discouraged by the engineers. TWIN COMBO at the edge of clean (GAIN 32) for the thin, slightly edgy post-punk tone; the Strat's position 2 stands in for the Roadstar's single coils (pickup position unknown). PARAMETRIC EQ trims lows and lifts 3.15 kHz so the harmonics cut. Effects on the record are undocumented: the CTL1 chorus is a listener impression only, kept subtle. Small room reverb (the album was miked roomy). Clean amp: match the level to the rest of the bank by ear.",
       "effects": [
         {
@@ -146,7 +146,7 @@
       "guitar": "Position 2 for the shuffle rhythm, volume 10; position 1 for the fills",
       "live": "Rhythm as loaded. CTL1 adds a light drive push for the choruses and fills; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#musica-urbana-versions---slot-u36-2-musica-urbana",
+      "source": "tones/brazil-1.md#musica-urbana-versions---slot-u36-2-musica-urbana",
       "notes": "Open choice resolved as asked: the Capital Inicial 1986 electric hit (Loro Jones, producer Bozo Barretti), not Legiao's acoustic Musica Urbana 2. Loro Jones' guitar, amp and effects are unknown (no source): this is a style match from the described tone and the mid-80s Brazilian new wave era, a tight clean-to-crunch shuffle. BRIT STACK at low-medium gain with GAIN SW LOW keeps the chords separated; light compressor for the 80s tightness; low-mid EQ lift for body; short plate as typical 80s studio ambience (assumed). CTL1: X DISTORTION at low drive as a crunch push.",
       "effects": [
         {
@@ -260,7 +260,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 10; strum with a medium pick",
       "live": "Acoustic-style strum as loaded. CTL1 turns the acoustic simulator off for a plain clean electric layer.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#eduardo-e-monica-dois-1986---slot-u36-3-eduardo-monica",
+      "source": "tones/brazil-1.md#eduardo-e-monica-dois-1986---slot-u36-3-eduardo-monica",
       "notes": "The record is Renato Russo's acoustic strum (recorded in one take with engineer Serginho); Dado's electric part, if any, is unknown. AC GUITAR SIM (factory) into TRANSPARENT clean approximates the acoustic: a Strat through a 1x12 cannot fully give a flat-top's body. Gentle compressor, low cut 125 Hz to tame the sim's boom on the 1x12, short room. Dois used a Yamaha SPX 90 (confirmed, album level) but its use on this song is unknown, so no modulation. CTL1 removes the sim (plain clean electric): the level jump is likely, match AC SIM LEVEL by ear.",
       "effects": [
         {
@@ -371,7 +371,7 @@
       "guitar": "Position 4 for the arpeggios, volume 10, tone 8; position 1 for the blues solo and the noisy three-note riff",
       "live": "Arpeggios as loaded (clean, light chorus). CTL1 for Dado's blues solo and the noisy riff after the chorus: drive on, chorus off; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#pais-e-filhos-as-quatro-estacoes-1989---slot-u36-4-pais-e-filhos",
+      "source": "tones/brazil-1.md#pais-e-filhos-as-quatro-estacoes-1989---slot-u36-4-pais-e-filhos",
       "notes": "Dado played the electric parts (Motown-like main part, a blues-style solo and a noisy counter riff, his memoir); a Telecaster is likely on the album, amp unknown (the JTM45 is documented for the next album only). TWIN COMBO clean with a light chorus for the 'sweet, crystalline' layered sound a blog describes (effects not sourced). The record is several layered guitars including acoustic 12-string: one preset covers the main electric part only. CTL1: X DISTORTION (low drive) on and CHORUS off for the solo and the riff. Light delay and reverb.",
       "effects": [
         {
@@ -524,7 +524,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 8 for the verses, 10 for the solo; tone 9",
       "live": "Verses with the guitar volume at 8 (edge of breakup). Solo: volume 10 and CTL1 (drive push and echo); press again after it.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#lanterna-dos-afogados-big-bang-1989---slot-u37-1-lanterna",
+      "source": "tones/brazil-1.md#lanterna-dos-afogados-big-bang-1989---slot-u37-1-lanterna",
       "notes": "Herbert Vianna's 1989 studio rig is undocumented (no source), and the tone is known only from a listener description (driven rock, solo is the highlight). Style match from the era: BRIT STACK medium crunch that cleans up with the guitar volume, low-mid EQ for body. CTL1: X DISTORTION push plus an ANALOG DELAY for the singing solo (the delay is a period assumption). If the user hears the verse part as clean, play it with the guitar volume lower.",
       "effects": [
         {
@@ -661,7 +661,7 @@
       "guitar": "Position 4, volume 10, tone 8",
       "live": "Clean as loaded. CTL1 adds a light edge for the heavier chorus sections; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#cuide-bem-do-seu-amor-longo-caminho-2002---slot-u37-2-cuide-bem-amor",
+      "source": "tones/brazil-1.md#cuide-bem-do-seu-amor-longo-caminho-2002---slot-u37-2-cuide-bem-amor",
       "notes": "2002 track (not 1980s), Herbert on guitar after his accident; guitars, amp and effects unknown, electric vs acoustic parts unknown. Style match for a 'gentle but heavy' ballad: TWIN COMBO clean with weight (BASS 50, low-mid lift), light compressor, faint slapback and a small hall. CTL1: X DISTORTION low drive for weight on the heavier sections (assumption, not documented). Clean amp: match the level by ear.",
       "effects": [
         {
@@ -793,7 +793,7 @@
       "guitar": "Position 2, volume 10, tone 10; light, staccato offbeat strumming",
       "live": "Herbert's riff as loaded (clean, chorused). CTL1 switches to Liminha's phaser guitar part (chorus off, phaser on); press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#alagados-selvagem-1986---slot-u37-3-alagados",
+      "source": "tones/brazil-1.md#alagados-selvagem-1986---slot-u37-3-alagados",
       "notes": "Open choice resolved as asked: the preset follows Herbert's riff; CTL1 gives Liminha's credited 'phaser guitar' (the only confirmed effect). Guitars and amps are unknown (Squier and Telecaster are forum recollections). JC-120 clean (Herbert's era amp per a blog and forums), CHORUS on the main rhythm (listener guess, not sourced), light compressor. Liminha's part: 4-stage PHASER, slow. Reggae-ska groove: short, bright, dry; no tremolo or flanger (listener guesses only).",
       "effects": [
         {
@@ -929,7 +929,7 @@
       "guitar": "Position 2, volume 10, tone 10",
       "live": "Clean chorused rhythm as loaded. CTL1 adds a light drive for the lead lines and fills; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#meu-erro-o-passo-do-lui-1984---slot-u37-4-meu-erro",
+      "source": "tones/brazil-1.md#meu-erro-o-passo-do-lui-1984---slot-u37-4-meu-erro",
       "notes": "Gear unknown; forums say Strat into a Roland Jazz Chorus with 'chorus always on' on the whole album, a blog lists a dbx compressor and a Roland digital delay (mid-80s stage rig, no source). Built on that disputed picture and the bright new-wave pop-ska tone: COMPRESSOR, JC-120 clean, stereo-type CHORUS (mono output), short ANALOG DELAY. CTL1: X DISTORTION at low drive for the lead lines (assumption).",
       "effects": [
         {
@@ -1077,7 +1077,7 @@
       "guitar": "Position 1, volume 9 for the rhythm, 10 for the solo; tone 9",
       "live": "Rhythm as loaded. Closing solo: CTL1 (drive push and echo, singing sustain); press again after it.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#bete-balanco-maior-abandonado-1984---slot-u38-1-bete-balanco",
+      "source": "tones/brazil-1.md#bete-balanco-maior-abandonado-1984---slot-u38-1-bete-balanco",
       "notes": "Frejat's 1980s gear is undocumented (no source). The closing solo is described as 'Eric Clapton incorporated by a Santana' and the production as controlled and clean: BOUTIQUE at crunch for a pick-sensitive rhythm, then CTL1 adds X DISTORTION (sustain) and a light ANALOG DELAY for the singing solo. EQ low-mid for humbucker weight. Style match only.",
       "effects": [
         {
@@ -1214,7 +1214,7 @@
       "guitar": "Position 1, volume 10, tone 9",
       "live": "Riff as loaded. CTL1: Blues Driver-style push for the solo; press again after it.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#pro-dia-nascer-feliz-barao-vermelho-2-1983---slot-u38-2-dia-nascer-feliz",
+      "source": "tones/brazil-1.md#pro-dia-nascer-feliz-barao-vermelho-2-1983---slot-u38-2-dia-nascer-feliz",
       "notes": "Frejat's guitar, amp and effects are unknown; the riff and solo are blues-influenced rock. Tone file proposal: BRIT STACK medium-high crunch, no delay. CTL1: OVERDRIVE BLUES OD for the solo (tone file proposal; style choice, no pedal is documented; OVERDRIVE type order confirmed with Tone Studio). Dry small room as the early-80s Som Livre sound (assumed).",
       "effects": [
         {
@@ -1317,7 +1317,7 @@
       "guitar": "Position 4, volume 10, tone 8",
       "live": "Clean ballad as loaded. CTL1 for the melodic lead lines (light drive); press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#por-voce-puro-extase-1998---slot-u38-3-por-voce",
+      "source": "tones/brazil-1.md#por-voce-puro-extase-1998---slot-u38-3-por-voce",
       "notes": "1998 Frejat-era ballad (not Cazuza era) with cellos and electronic timbres; guitar parts and gear unknown. Style match: TWIN COMBO clean, light compressor, slight delay and a medium hall for the polished late-90s production. CTL1: X DISTORTION at low drive for lead lines (assumption). Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1449,7 +1449,7 @@
       "guitar": "Position 1, volume 10, tone 10",
       "live": "Rhythm riff as loaded. CTL1 for Meanda's solo (push, about +3 dB); press again after it.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-1.md#exagerado-cazuza-1985---slot-u38-4-exagerado",
+      "source": "tones/brazil-1.md#exagerado-cazuza-1985---slot-u38-4-exagerado",
       "notes": "Guitarist Rogerio Meanda (not Frejat); he names no gear. Described as hard-hitting, direct rock in a bright 80s pop-rock production, cleaner than Barao. BRIT STACK crunch with a bit of treble, small plate. CTL1: X DISTORTION push with a higher EFFECT LEVEL for the solo (about +3 dB, match by ear). Style match only.",
       "effects": [
         {
@@ -1551,7 +1551,7 @@
       "guitar": "Position 2 for the rhythm, volume 10; position 1 for the solos",
       "live": "Rhythm as loaded. Solos: switch to position 1 and press CTL1 (clean boost); press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#nos-vamos-invadir-sua-praia-ultraje-a-rigor-1985---slot-u39-1-invadir-praia",
+      "source": "tones/brazil-2.md#nos-vamos-invadir-sua-praia-ultraje-a-rigor-1985---slot-u39-1-invadir-praia",
       "notes": "Roger (rhythm) and Carlinhos (lead); all guitar gear unknown. Described as dry, bright, mid-gain rock and roll with a striking riff, production close and direct. BRIT STACK low gain (GAIN SW LOW), bright, short spring reverb (factory REVERB PLUS) as the proposal's nod to the album's surf and rockabilly side. CTL1: factory BOOSTER CLEAN BOOST for the solos. Inference from the style only; no authenticity claimed.",
       "effects": [
         {
@@ -1662,7 +1662,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 9",
       "live": "Open-chord rhythm as loaded (light chorus). CTL1 for the heavier choruses and fills. Solo: rock the Vox wah.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#a-sua-maneira-capital-inicial-2002---slot-u39-2-a-sua-maneira",
+      "source": "tones/brazil-2.md#a-sua-maneira-capital-inicial-2002---slot-u39-2-a-sua-maneira",
       "notes": "2002 studio take; guitarists Yves Passarell, Fred Nascimento and Marcelo Sussekind with no per-song split; gear unknown. Arrangement modeled on Soda Stereo's 'De musica ligera' (Cerati's AC30 is an unsourced gear-database entry). DIAMOND AMP crunch with a light chorus, plate reverb. CTL1: X DISTORTION for the 'pulsating and aggressive' electric sections (reviewer). Wah for solos is the user's real Vox pedal (no WAH block).",
       "effects": [
         {
@@ -1792,7 +1792,7 @@
       "guitar": "Position 2 for the offbeat skank, volume 10; position 1 for the lead lines",
       "live": "Skank chops as loaded. CTL1 for the lead lines (light drive); press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#marvin-titas-1984--1988---slot-u39-3-marvin",
+      "source": "tones/brazil-2.md#marvin-titas-1984--1988---slot-u39-3-marvin",
       "notes": "Version proposed by the tone file: the rock band sound (Go Back, Montreux 1988, the single; the 1984 studio take is similar). Bellotto played a Gibson Les Paul in 1988 (confirmed); amps and effects unknown. Reggae-leaning pop rock with modest gain: TWIN COMBO at the edge, low-mid EQ for Les Paul weight, short ANALOG DELAY for the skank chops, factory spring reverb. CTL1: X DISTORTION at low drive for the lead part. Not the 1997 acoustic arrangement.",
       "effects": [
         {
@@ -1932,7 +1932,7 @@
       "guitar": "Position 1, volume 10, tone 9",
       "live": "Riff as loaded. CTL1 for the rasping solos (Blues Driver-style push); press again after.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#posando-de-star-barao-vermelho-1982---slot-u39-4-posando-star",
+      "source": "tones/brazil-2.md#posando-de-star-barao-vermelho-1982---slot-u39-4-posando-star",
       "notes": "Frejat is the only guitarist; guitar and amp unknown (Les Paul and JCM800 claims are unsourced guesses). Target the raw, dry, live-in-studio early-80s blues rock (no click, two weekends at Sigla): BRIT STACK edge-to-crunch, small dry room, no delay. CTL1: OVERDRIVE BLUES OD for the 'rasping' solos (tone file proposal; OVERDRIVE type order confirmed with Tone Studio).",
       "effects": [
         {
@@ -2035,7 +2035,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 10; bright, light offbeat strum",
       "live": "Jangly riff as loaded. CTL1 adds a light edge for the fuller strummed sections; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#skank-target-song-garota-nacional-o-samba-pocone-1996---slot-u40-1-skank",
+      "source": "tones/brazil-2.md#skank-target-song-garota-nacional-o-samba-pocone-1996---slot-u40-1-skank",
       "notes": "Song proposed by the tone file. Samuel Rosa says the album used Rickenbacker 12-strings (interview, album level); amps and effects unknown. A Strat has no 12-string: compressor plus a fast, shallow CHORUS give a jangly sheen (approximation; an octave shimmer was not used, as the tone file asks to wait for verification). DIAMOND AMP clean with BRIGHT on for the Rickenbacker chime, short delay, spring reverb. CTL1: X DISTORTION at low drive (assumption).",
       "effects": [
         {
@@ -2191,7 +2191,7 @@
       "guitar": "Position 2, volume 10, tone 10",
       "live": "Clean chops as loaded. CTL1 throws the dub echo on the chops you want to repeat; press again to stop (repeats carry over).",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#o-rappa-target-song-minha-alma-lado-b-lado-a-1999---slot-u40-2-o-rappa",
+      "source": "tones/brazil-2.md#o-rappa-target-song-minha-alma-lado-b-lado-a-1999---slot-u40-2-o-rappa",
       "notes": "Song proposed by the tone file. Xandao plays a clean electric part (tab label); gear unknown. Clean, dub-reggae texture over a heavy rhythm section: JC-120 clean, no gain, dark ANALOG DELAY with more feedback on CTL1 for the dub throws (CARRYOVER on), medium plate. Set the delay time to the song by ear (420 ms is a starting point).",
       "effects": [
         {
@@ -2310,7 +2310,7 @@
       "guitar": "Position 4, volume 10, tone 10",
       "live": "Thin dry clean as loaded. CTL1 adds a light chorus if you hear one (usual for the period, not sourced).",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#kid-abelha-target-song-como-eu-quero-seu-espiao-1984---slot-u40-3-kid-abelha",
+      "source": "tones/brazil-2.md#kid-abelha-target-song-como-eu-quero-seu-espiao-1984---slot-u40-3-kid-abelha",
       "notes": "Song proposed by the tone file. Bruno Fortunato on guitar, Liminha producing; gear unknown. Thin, Police-like new wave with 'no pressure or distortion' (reader opinion): JC-120 clean, compressor, lean lows, short room. The chorus is the period pattern, not sourced for this record, so it sits on CTL1. Reference only: nothing about the guitar is documented.",
       "effects": [
         {
@@ -2427,7 +2427,7 @@
       "guitar": "Position 2, volume 10, tone 10",
       "live": "Chorused clean as loaded. CTL1 adds a Summers-style echo for the intro and fills; press again to remove.",
       "memory_level": 100,
-      "source": "knowledge/tones/brazil-2.md#biquini-cavadao-target-song-tedio-1985-single-and-1986-album---slot-u40-4-biquini-titas",
+      "source": "tones/brazil-2.md#biquini-cavadao-target-song-tedio-1985-single-and-1986-album---slot-u40-4-biquini-titas",
       "notes": "Open choice resolved as asked: BIQUINI TITAS = Tedio (Titas is covered by U39-3 Marvin). Herbert Vianna played the guitar (confirmed); his 1983-85 rig per a blog: Strat, Roland Jazz Chorus, dbx compressor, Roland digital delay, chorus-heavy Andy Summers style (era, not this session). COMPRESSOR before a JC-120 clean, CHORUS on, CTL1 ANALOG DELAY. Herbert's part, not Carlos Coelho's.",
       "effects": [
         {
@@ -2562,7 +2562,7 @@
       "guitar": "Position 4, volume 10, tone 10; firm down-down, up-down-up strum (138 bpm)",
       "live": "Acoustic-style strum as loaded. CTL1 turns the acoustic simulator off if it sounds artificial through the Marshall (plain clean electric strum).",
       "memory_level": 100,
-      "source": "knowledge/tones/french.md#je-temmene-au-vent-louise-attaque-1997---slot-u41-1-temmene-au-vent",
+      "source": "tones/french.md#je-temmene-au-vent-louise-attaque-1997---slot-u41-1-temmene-au-vent",
       "notes": "The record is Gaetan Roussel's acoustic rhythm guitar (model unknown), dry and rough, producer Gordon Gano; no electric guitar and no effects documented; the violin carries the identity. AC GUITAR SIM (factory) into TRANSPARENT clean, compressor, low cut 125 Hz, a 4 kHz lift for pick attack, very short room: approximation, a Strat lacks the acoustic body. CTL1 removes the sim; match AC SIM LEVEL by ear.",
       "effects": [
         {
@@ -2673,7 +2673,7 @@
       "guitar": "Position 2, volume 10, tone 10",
       "live": "Rhythm as loaded. CTL1 adds a short single-repeat slapback (Revox-style echo); press again to remove.",
       "memory_level": 100,
-      "source": "knowledge/tones/french.md#fais-pas-ci-fais-pas-ca-jacques-dutronc-1968---slot-u41-2-fais-pas-ci",
+      "source": "tones/french.md#fais-pas-ci-fais-pas-ca-jacques-dutronc-1968---slot-u41-2-fais-pas-ci",
       "notes": "Personnel and gear of this B-side are undocumented (Alarcen and Padovan probable for the 1968 sessions, unproven). Generic 1960s garage/yeye rhythm per the tone file: DELUXE COMBO at light breakup, very light compressor, factory spring reverb. CTL1: 70 ms single-repeat ANALOG DELAY as a nod to Dutronc's Revox tape echo (general Vogue practice, not tied to this track).",
       "effects": [
         {
@@ -2800,7 +2800,7 @@
       "guitar": "Position 2 for the 16th rhythm, volume 10; position 1 for the riff",
       "live": "Funk-rock rhythm as loaded. CTL1 adds a light crunch for the riff or lead lines; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/french.md#resiste-france-gall-1981---slot-u41-3-resiste",
+      "source": "tones/french.md#resiste-france-gall-1981---slot-u41-3-resiste",
       "notes": "Claude Engel and Paul Breslin are credited (parts unknown); guitars, amps and effects of the record are unknown. Period approximation of the polished Berger/Janiaud production: compressor, JC-120 clean and bright, light chorus, short room. CTL1: X DISTORTION at low drive for a riff with light crunch (the tone file suggests checking by ear whether a drive is on the riff).",
       "effects": [
         {
@@ -2930,7 +2930,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 7",
       "live": "Rhythm crunch as loaded. CTL1: OD-1 style boost for solos; rock the Vox wah in solos as needed.",
       "memory_level": 100,
-      "source": "knowledge/tones/french.md#fr-extra---proposal-for-slot-u41-4",
+      "source": "tones/french.md#fr-extra---proposal-for-slot-u41-4",
       "notes": "First option of the tone file: Bertignac-style French rock crunch, P90 SG/Les Paul Junior into a Vox AC30 Top Boost with a BOSS OD-1 as solo boost (teaching blog, treat with caution). Kept rather than the 80s clean chorus because it differs from U43-4 CRUNCH VOX by being song-specific: P90-like midrange (EQ lift 1.25 kHz, trimmed lows, tone 7 on the humbucker) and an OD-1 boost on CTL1; U43-4 should stay a generic Vox crunch. Clean chorus is already covered by U41-3. OVERDRIVE TYPE order confirmed with Tone Studio (2026-12-06). Wah is the real Vox pedal (no WAH block).",
       "effects": [
         {

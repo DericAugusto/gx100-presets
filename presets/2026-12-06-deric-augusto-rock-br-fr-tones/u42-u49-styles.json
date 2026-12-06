@@ -46,7 +46,7 @@
       "guitar": "Position 4 (middle + neck), volume 10, tone 8; position 2 for more snap",
       "live": "As loaded. CTL1 adds the Twin's vibrato-channel tremolo (slow, moderate). EXP1 for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
+      "source": "tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
       "notes": "Archetype: Fender Twin Reverb, 85 W, the clean-headroom reference (confirmed); Summers started on a Twin (confirmed). TWIN COMBO at low GAIN (22) so pick attack never breaks up, BRIGHT SW on (Twin bright switch), mids slightly scooped as on a blackface tone stack. Spring reverb from the factory REVERB PLUS SPRING, the Twin's own reverb type. CTL1: TREMOLO, standing in for the Twin's vibrato channel (an amplitude tremolo on the real amp). EQ only trims lows for the 1x12. Clean amp: match the level to U01 by ear (AIRD LEVEL 55-65).",
       "effects": [
         {
@@ -156,7 +156,7 @@
       "guitar": "Position 4, volume 10, tone 10; position 2 for funk or new wave chops",
       "live": "Loaded with the JC chorus on (channel 2 sound). CTL1 turns the chorus off for the dry channel 1 sound.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
+      "source": "tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
       "notes": "Archetype: Roland JC-120 (confirmed: solid state, 120 W stereo, Dimensional Space Chorus, spring reverb). JC-120 model at low GAIN, flat EQ (all 50), BRIGHT SW on as on the JC's BRI switch. CHORUS on, slow and medium depth as proposed; the real JC chorus is stereo (dry on one speaker, wet on the other), our rig is mono into one Marshall, so a MONO chorus with full DIRECT LEVEL reproduces the summed sound only. CHORUS PRE-DELAY 16 = 8 ms (raw is half-milliseconds). Reverb ROOM light (the JC spring is subtle). Clean amp: match by ear.",
       "effects": [
         {
@@ -260,7 +260,7 @@
       "guitar": "Position 2 (bridge humbucker inner coil + middle), volume 10, tone 9; position 4 for softer arpeggios",
       "live": "As loaded: chorus and echo for arpeggios and add9 chords. CTL1 swaps the chorus for a slow flanger (Walking on the Moon). Tap the echo by ear: TIME is 340 ms, an 8th note near 88 BPM; shorten it for faster songs.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
+      "source": "tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
       "notes": "Summers: chorus plus Echoplex 'very characteristic of the Police sound' (confirmed); JC-120 in the studio from Zenyatta Mondatta (likely); Electric Mistress on 'Walking on the Moon' (likely). JC-120 clean, PRIME CHORUS (BOSS's richer chorus) instead of the JC chorus of U42-2 so the two presets differ. Echoplex = tape: factory SPACE ECHO, single head, light wow/flutter, FEEDBACK 25 as proposed (Echoplex settings unknown). CTL1 toggles PRIME CHORUS off and FLANGER on together (slow sweep, low resonance: the Mistress was used subtly). Mono rig: the stereo JC/Dimension spread cannot be reproduced. Clean amp: match by ear.",
       "effects": [
         {
@@ -412,7 +412,7 @@
       "guitar": "Position 5 (neck, as Rodgers), volume 10, tone 10; position 4 for more quack. Not the bridge humbucker",
       "live": "As loaded for muted 16th chops (voicings of 2-3 strings). CTL1 adds a clean boost for single-note lines and fills.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
+      "source": "tones/styles.md#u42-clean---clean-twin-clean-jc-clean-chorus-clean-comp",
       "notes": "Rodgers (confirmed): Strat neck pickup only, guitar volume and tone 10, miked Deluxe Reverb (volume 4, treble 7, bass 5) mixed under a direct track, Neve 33609 compressor and Pultec EQ (settings unknown), thin pick. DELUXE COMBO with TREBLE 70, BASS 50 mirrors his amp; BOSS COMP SUSTAIN 45, ATTACK 60 as proposed (the 33609 is a gentler bus compressor: lower SUSTAIN if it pumps). EQ high-mid lift at 2.5 kHz and HIGH GAIN +2 stand in for the Pultec air and the direct track's snap. CTL1 BOOSTER CLEAN BOOST about +2 dB for fills (keep the jump small). Clean amp: match by ear.",
       "effects": [
         {
@@ -526,7 +526,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 9; volume 7 cleans it up; position 2 for a lighter crunch",
       "live": "Rhythm as loaded. CTL1 adds a low-drive push for solos (more sustain, about the same level).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
+      "source": "tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
       "notes": "EVH Plexi on a Variac (likely; voltage claims vary, knob values disputed, not used). BRIT STACK GAIN 58, GAIN SW MID, MIDDLE lowered a little for the brown character, SAG +3 and RESONANCE +2 approximate the Variac sag and the loose low end as proposed (no Variac model: tune by ear). EQ low-mid +2 at 400 Hz for the Strat's lighter body. Gate 22 (do not cut sustain). CTL1 X DISTORTION at low DRIVE as a push (the Strat into a Plexi needs some help for EVH-style lead). Reverb: short plate (EVH records had a plate/room ambience).",
       "effects": [
         {
@@ -628,7 +628,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "Rhythm as loaded. CTL1 = solo mode: mid boost plus a 400 ms delay.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
+      "source": "tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
       "notes": "JCM800 2203: master-volume amp, crunch from the preamp (likely); Slash 2203 with 6550, Zakk preamp and master high. MAXIMUM (higher-gain vintage Marshall) rather than BRIT STACK so this crunch is hotter and tighter than U43-1. GAIN 68, MIDDLE 60, low-mid +2 at 315 Hz for Les Paul weight. CTL1: BOOSTER MID BOOST (the classic TS-style push into a JCM800) plus ANALOG DELAY 400 ms for leads. Keep the boost EFFECT LEVEL near 55 so the solo jump stays small; raise it if solos need to cut.",
       "effects": [
         {
@@ -754,7 +754,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10 for the crunch, 6-7 for clean; position 3 for a thinner, glassy tweed",
       "live": "Play it with the guitar volume: rolled back = clean, full up = breakup. CTL1 adds a short slapback for rockabilly or roots parts.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
+      "source": "tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
       "notes": "Tweed amps (likely): 5E3 Deluxe overdrive that cleans up with the guitar volume (Neil Young), 5F6-A Bassman copied for the JTM45. TWEED COMBO (the GX-100 model is a 4x10 Bassman) at GAIN 65 with TREBLE and PRESENCE moderate as proposed; SAG +2 for the soft tweed compression. No pedal (the proposal says none). EQ low-mid +2 for weight. CTL1 ANALOG DELAY 110 ms slapback is an addition for 50s/roots use. Tweeds have no reverb: a small room only.",
       "effects": [
         {
@@ -861,7 +861,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle), volume 10, tone 10; position 1 for May-style leads with CTL1",
       "live": "Chiming rhythm as loaded with a short echo (Edge feel). CTL1 adds a treble booster (Brian May style) for heavier riffs and leads.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
+      "source": "tones/styles.md#u43-crunch---crunch-plexi-crunch-brit-crunch-tweed-crunch-vox",
       "notes": "AC30/6 Top Boost: chime and breakup; May drove an AC30 with a treble booster, Edge used a 1964 AC30 (likely). DIAMOND AMP at medium GAIN, TREBLE up and BRIGHT SW on as proposed, BASS lower (AC30s are lean). ANALOG DELAY short and quiet for the Edge feel (proposal). CTL1 BOOSTER TREBLE BOOST into the amp (May's Rangemaster-type booster, likely). May's deep-mid treble-booster sound needs the amp pushed: raise the booster BOOST if it is too polite. Gate low.",
       "effects": [
         {
@@ -981,7 +981,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "Rhythm as loaded, palm mutes tight. CTL1 adds a 380 ms delay for leads.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
+      "source": "tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
       "notes": "Mesa Dual Rectifier, 'defined the sound of heavy music in the 1990s' (confirmed). RECTI STACK (modern channel) GAIN 72, MIDDLE 40 (scooped but not zero), BASS 55, as proposed. EQ cut near 800 Hz (the Black Album chain cut 750 Hz and 1.2 kHz) kept mild at -3 because the 1x12 and the Strat's Alnico 2 humbucker already lack body; low-mid +1 at 200 Hz for chug. Gate 40, after the amp, detecting the input (the proposal puts it before the amp; DETECT INPUT gives the same keying). Only the bridge humbucker tolerates this gain.",
       "effects": [
         {
@@ -1088,7 +1088,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "As loaded for tight riffs and leads. CTL1 adds a 420 ms delay for solos.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
+      "source": "tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
       "notes": "Peavey 5150 (1991-92, Soldano-derived lead channel, likely): high gain but tight. No 5150 model: X-ULTRA (BOSS high gain with dense mids) chosen over X-HI GAIN for the 5150's mid-forward voice (X-HI GAIN is the alternative if it feels too compressed). Tightening boost before the amp: OVERDRIVE T-SCREAM with DRIVE 0 and level up, BOTTOM cut (Mansoor's tip, proposed). AIRD GAIN kept at 62 (the boost adds gain). Gate 40.",
       "effects": [
         {
@@ -1208,7 +1208,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10. Black Album is in D standard (Sad But True): tune down if playing along",
       "live": "Downpicked rhythm as loaded. CTL1 adds a 400 ms delay for leads.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
+      "source": "tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
       "notes": "Hetfield (confirmed, printed settings): Mark IIC++ Lead Drive 6, Bass 2, Middle 0, graphic EQ 80 Hz +2, 750 Hz -12, 6.6 kHz +3, EMG 81, layered tracks. JUGGERNAUT (big metal stack) as proposed instead of a Mesa Mark model. The V-scoop goes into the PARAMETRIC EQ: LOW +2, 800 Hz -5 Q 0.5, HIGH +2 (the full -12 dB scoop sounds hollow on one 1x12 without the layered tracks and the JCM800 that restored mids: deepen it by ear). X DISTORTION at DRIVE 0 as a tightener (no Metal Zone needed, as proposed). Gate 45 for high-gain metal. The Strat's Alnico 2 humbucker is far weaker than an EMG 81.",
       "effects": [
         {
@@ -1327,7 +1327,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10; pick hard and mute well",
       "live": "Tight rhythm as loaded. CTL1 adds a clean digital delay (dotted feel by ear, 450 ms) for leads and ambient fills.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
+      "source": "tones/styles.md#u44-gain---gain-recto-gain-5150-gain-metal-gain-modern",
       "notes": "Mansoor (confirmed, interview paraphrase): Axe-Fx Freeman BE-100 model with bright on and gain about 6/10, EQ near noon, Tube Screamer tightening bass and highs, built-in gate. X-TITAN (tight high gain with edge) at GAIN 56 on the 0-120 scale as proposed, BRIGHT SW on, tone controls near noon. Tightener: BOOSTER MID BOOST with BOTTOM -20 (a different flavour from the T-SCREAM of U44-2). Strict gate 45, release short. CTL1: factory DELAY (clean digital, like his modern rigs), not an analog one.",
       "effects": [
         {
@@ -1441,7 +1441,7 @@
       "guitar": "Position 5 (neck) or 4, volume 10, tone 8",
       "live": "Loaded at solo level (+3 dB). CTL1 turns the Muff off for the clean, delayed sound of verses and arpeggios (quieter: match by ear with the Muff EFFECT LEVEL).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
+      "source": "tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
       "notes": "Gilmour: 'That probably is a Big Muff' (likely), MXR digital delay about 370 ms on The Wall and a Hiwatt (fan sources); Muff sustain about 70 % and tone 30-40 % are tone-guide values, used as a start only. FUZZ MUFF FUZZ 70, TONE -10. No Hiwatt model: BRIT STACK at low GAIN with flat, full mids as a loud clean platform (as in U01-1). ANALOG DELAY 440 ms FB 28 and REVERB HALL M with CARRYOVER on, as proposed. PARAMETRIC EQ LEVEL +3 (solo). Delay TIME in ms: retune per song (Comfortably Numb about 440, Time about 400).",
       "effects": [
         {
@@ -1572,7 +1572,7 @@
       "live": "Memory BPM is 120: the delay is a dotted 8th of the BPM. Tap or set the song tempo on the pedal (dotted 8th = 60000 / BPM x 0.75 ms). CTL1 adds grit for louder sections.",
       "memory_level": 100,
       "bpm": 120,
-      "source": "knowledge/tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
+      "source": "tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
       "notes": "Edge: dotted-eighth delay, time = 60000 / BPM x 0.75 ms (likely), Korg SDD-3000 (digital) and Memory Man, AC30 (likely; settings fan-sourced). DIAMOND AMP bright and lightly driven, light compressor for even repeats. The factory DELAY (clean digital, like the SDD-3000) with TIME = dotted 8th synced to the memory BPM (raw 2009 = 1/8D: delay times store the note values in reverse order after 2000, confirmed with Tone Studio), FEEDBACK 30, EFFECT LEVEL 60 as proposed. Rhythm-level preset (no +3 dB): these parts sit in the band. CTL1 X DISTORTION low drive.",
       "effects": [
         {
@@ -1696,7 +1696,7 @@
       "guitar": "Position 5 (neck), volume 10, Strat tone knob 3-5 (Clapton method: tone down, amp up)",
       "live": "Loaded at solo level (+3 dB). CTL1 adds a warm overdrive push for more sustain on held notes.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
+      "source": "tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
       "notes": "Clapton woman tone (confirmed): SG neck pickup, guitar tone rolled to about 1, JTM45/100 with everything at 10. Santana: Mesa/Boogie Mark I cranked, neck pickup, amp compression for sustain (likely, guitar disputed). BG COMBO (Mesa combo, lead) as proposed for Santana: singing sustain with TREBLE 40 and MIDDLE 65 so it stays warm; the guitar tone knob does the rest. Closer to Clapton: try BRIT STACK at GAIN 80 in its place. CTL1 OVERDRIVE WARM OD (proposed push). ANALOG DELAY 380 ms and HALL S for space. EQ LEVEL +3 (solo), HIGH CUT 6.3 kHz for the woolly top.",
       "effects": [
         {
@@ -1816,7 +1816,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10; rock the real Vox wah for wah solos",
       "live": "Loaded at solo level (+3 dB) with delay. CTL1 adds a low-drive push for the highest, most compressed lines.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
+      "source": "tones/styles.md#u45-lead---lead-sustain-lead-delay-lead-warm-lead-scream",
       "notes": "EVH 5150 or JCM800 lead channel; Slash 2203 with 6550 (likely). X-HI GAIN (BOSS high gain, wide range) as proposed, a different model from U44-2 (X-ULTRA) and U43-2 (MAXIMUM). MIDDLE 65 and a 1 kHz lift so the lead cuts. The proposed SOLO SW is replaced by PARAMETRIC EQ LEVEL +3 dB (library rule). CTL1 X DISTORTION low drive as an extra push. ANALOG DELAY 420 ms and a plate on, gate 30 with long release so tails survive.",
       "effects": [
         {
@@ -1935,7 +1935,7 @@
       "guitar": "Position 4, volume 10, tone 7; let chords ring, EXP1 for swells",
       "live": "As loaded: shimmer reverb. CTL1 adds a TERA ECHO smear (diffuse, wide echo) for pads. Trails carry over memory changes.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
+      "source": "tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
       "notes": "Shimmer (likely, secondary): pitch shifter +1 octave inside a feedback loop with a long reverb, then highs rolled off. Factory SHIMMER REVERB, TIME 7.0 s, voice 1 +12 at 40, voice 2 +24 quiet (12), HIGH CUT 6.3 kHz and TONE -10 for the rolled-off top, PRE-DELAY 40 ms. Amp: DIAMOND AMP clean (Edge's AC30) with a light compressor for sustain. CTL1 TERA ECHO (factory) layered after the shimmer. CARRYOVER on for both. Firmware 2.05 raised SHIMMER REVERB's level (note in effect-parameters.md): lower EFFECT LEVEL if it is too loud.",
       "effects": [
         {
@@ -2060,7 +2060,7 @@
       "guitar": "Position 4, volume 10, tone 8",
       "live": "As loaded: long, darkening tape echo into a hall. CTL1 adds a 375 ms analog layer (Edge-style double delay). Trails carry over.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
+      "source": "tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
       "notes": "Greenwood: Roland RE-201 Space Echo, Boss RV-3, volume pedal, Vox AC30 (likely); Edge delays (likely). Factory SPACE ECHO 520 ms, FEEDBACK 45, HIGH CUT lowered, heads 1+3 for the RE-201 multi-head smear, light wow/flutter; then REVERB HALL M 3.5 s, as proposed (500+ ms, feedback 40-50). Amp: MATCH COMBO clean (Matchless DC-30, an AC30-derived EL84 circuit) so this differs from the DIAMOND AMP presets; swap in DIAMOND AMP for a closer AC30. CTL1 ANALOG DELAY 375 ms layer. CARRYOVER on.",
       "effects": [
         {
@@ -2185,7 +2185,7 @@
       "guitar": "Position 4 or 5, volume 10, tone 6; strum softly and let the slow gear swell each chord",
       "live": "As loaded: every chord swells in automatically (SLOW GEAR). CTL1 turns the swell off for picked lines. EXP1 is also a volume pedal for manual swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
+      "source": "tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
       "notes": "Explosions in the Sky (confirmed rig): Fender Twin Reverb and Dual Showman, Boss RV-3 on everything, DL4 and DE7 delays with an expression pedal for longer decay. TWIN COMBO clean, factory SLOW GEAR for automatic swells, then SHIMMER DELAY (proposed) 600 ms FB 50 with a quiet +12 voice, and REVERB HALL M 8.0 s (RV-3 style) with CARRYOVER on. Volume pedal placement is disputed (sources disagree); ours is after the amp and before the delay, so swells feed the trails. Firmware 2.05 raised SHIMMER DELAY's level: lower its EFFECT LEVEL if too loud.",
       "effects": [
         {
@@ -2312,7 +2312,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 3-4 (tone low, as proposed)",
       "live": "As loaded: dark delay wash. CTL1 adds a gritty overdrive wash (Distortron-style) for crescendos. Trails carry over.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
+      "source": "tones/styles.md#u46-ambient---ambient-rev-ambient-delay-ambient-pad-ambient-dark",
       "notes": "Proposal: tone low, EQ cutting above 4 kHz, reverb LOW CUT up and HIGH CUT down, ANALOG DELAY feedback high. Mark Smith uses a ZVex Distortron for the swell washes of 'Greet Death' (confirmed rig): CTL1 factory X OVERDRIVE as that wash. BOUTIQUE (pick-sensitive crunch) at low GAIN with TREBLE 35 as a dark, slightly warm clean. ANALOG DELAY 700 ms FB 60, HIGH CUT 2 kHz; REVERB HALL M 7.0 s with LOW CUT 315 Hz, HIGH CUT 2.5 kHz. Watch for runaway delay at FB 60 with the overdrive on.",
       "effects": [
         {
@@ -2431,8 +2431,8 @@
       "guitar": "Position 4 (middle + neck), volume 10, tone 10; position 2 for a thinner, Tele-like snap",
       "live": "Muted 16th chops and double-stops as loaded. CTL1 adds a very light SD-1 edge for bluesy licks (Prince). Rhythm wah: rock the real Vox wah.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
-      "notes": "Rodgers (confirmed, see U42-4): neck pickup, muted chucking, voicings of at most three strings. Sign o' the Times (knowledge/tones/alt-pop.md#sign-o-the-times-prince-1987---slot-u47-1-funk-clean): Prince alone at Sunset Sound, Hohner Telecaster in the period (likely), amp for this track unknown; Mesa Mark IIB clean documented for 1984 only; Boss board, SD-1 not documented on this track. BG COMBO (Mesa combo) clean at GAIN 22 follows that 1984 fact; DELUXE COMBO is in U42-4. Fast BOSS COMP (ATTACK 70 keeps the pick snap), CTL1 OVERDRIVE SD-1 DRIVE 10 as the proposed 'touch'. Dry, medium room. Leaves space: the track is Fairlight and drum machine. Clean amp: match by ear.",
+      "source": "tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
+      "notes": "Rodgers (confirmed, see U42-4): neck pickup, muted chucking, voicings of at most three strings. Sign o' the Times (tones/alt-pop.md#sign-o-the-times-prince-1987---slot-u47-1-funk-clean): Prince alone at Sunset Sound, Hohner Telecaster in the period (likely), amp for this track unknown; Mesa Mark IIB clean documented for 1984 only; Boss board, SD-1 not documented on this track. BG COMBO (Mesa combo) clean at GAIN 22 follows that 1984 fact; DELUXE COMBO is in U42-4. Fast BOSS COMP (ATTACK 70 keeps the pick snap), CTL1 OVERDRIVE SD-1 DRIVE 10 as the proposed 'touch'. Dry, medium room. Leaves space: the track is Fairlight and drum machine. Clean amp: match by ear.",
       "effects": [
         {
           "type": "COMPRESSOR",
@@ -2545,7 +2545,7 @@
       "guitar": "Position 4 with the tone knob at 7, or position 2 for Tele-bridge tightness (sources disagree); mute right after each chop",
       "live": "Off-beat stabs as loaded. CTL1 adds a dub echo (dotted quarter feel, 450 ms) for dub breaks; turn it off again for the groove.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
+      "source": "tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
       "notes": "Chinna Smith: 1968 Telecaster on most recordings (interview snippet); technique (staccato off-beat chop, muted) and amps (Twin, JC-120, Vox) are common to guides; pickup disputed. JC-120 clean (the GX-100's Twin goes to U42-1), bass cut hard (EQ LOW CUT 200 Hz, BASS 30) so the chop sits above the bass, high-mid bark at 1.25 kHz. Short spring reverb (factory REVERB PLUS SPRING, the Jamaican studio sound) and a dub echo on CTL1 (ANALOG DELAY FB 45, dark). Reverb and pickup choices are mine, as the tone file says.",
       "effects": [
         {
@@ -2671,8 +2671,8 @@
       "guitar": "Position 2 or 4, volume 10, tone 9",
       "live": "Clean arpeggios as loaded (chorus plus light echo). The Logical Song: press CTL1 (slow Leslie replaces the chorus) and play fills and the chorus arpeggio; the Wurlitzer riff is keys.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
-      "notes": "Styles proposal: JC-120 with PRIME CHORUS or TWIN COMBO with ANALOG DELAY. The Logical Song (knowledge/tones/alt-pop.md#the-logical-song-breakfast-in-america-1979---slot-u47-3-pop-clean): Les Pauls through Leslies, two 1176 compressors (confirmed); proposal ROTARY slow, AIRD NATURAL, BOSS COMP, light chorus, ROOM. NATURAL (plain clean) chosen as in that proposal; the JC and Twin are in U42. CTL1 swaps PRIME CHORUS (off) for ROTARY SLOW (on). Not covered: the Wurlitzer hook and the Guild 12-string layer (try U48-3 with CTL1 for that). Clean amp: match by ear.",
+      "source": "tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
+      "notes": "Styles proposal: JC-120 with PRIME CHORUS or TWIN COMBO with ANALOG DELAY. The Logical Song (tones/alt-pop.md#the-logical-song-breakfast-in-america-1979---slot-u47-3-pop-clean): Les Pauls through Leslies, two 1176 compressors (confirmed); proposal ROTARY slow, AIRD NATURAL, BOSS COMP, light chorus, ROOM. NATURAL (plain clean) chosen as in that proposal; the JC and Twin are in U42. CTL1 swaps PRIME CHORUS (off) for ROTARY SLOW (on). Not covered: the Wurlitzer hook and the Guild 12-string layer (try U48-3 with CTL1 for that). Clean amp: match by ear.",
       "effects": [
         {
           "type": "COMPRESSOR",
@@ -2824,7 +2824,7 @@
       "guitar": "Position 1 (bridge humbucker, like his JB-loaded Strat copy), volume 10, tone 10",
       "live": "Power chords as loaded. CTL1 = solo: Blues Driver push (his BD-2) plus a light delay (his Carbon Copy).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
+      "source": "tones/styles.md#u47-funk-reggae-pop---funk-clean-reggae-pop-clean-pop-crunch",
       "notes": "Armstrong (confirmed, Premier Guitar rig rundown): two 100 W Marshall 1959 SLP reissues modded by Golub (crunch and SE Lead mods), EQ 'set to noon' mid-focused, Vintage 30 4x12, BD-2 on solos, MXR Carbon Copy. BRIT STACK at GAIN 70 (the mods add gain to the Plexi), all tone controls at 50, GAIN SW HIGH for the modded preamp. CTL1 OVERDRIVE BLUES OD (BD-2) plus ANALOG DELAY 380 ms. Gate 30. Low-mid +2 for Les Paul Jr / 4x12 weight.",
       "effects": [
         {
@@ -2950,7 +2950,7 @@
       "guitar": "Position 4 (middle + neck), volume 10, tone 10; strum lightly",
       "live": "As loaded for strumming. CTL1 adds a dual chorus that thickens it toward a 12-string.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
+      "source": "tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
       "notes": "BOSS AC-3 (confirmed): Standard, Jumbo, Enhanced, Piezo modes; TOP and BODY shape the body. No player-based reference exists (unknown). This is the Standard (dreadnought) voice: AC GUITAR SIM BODY 50, LOW +5, HIGH +5. Light compressor after the sim to even strums. A magnetic Strat into a sim never fully matches a flat-top (forum consensus, disputed details). Chain as proposed: AC GUITAR SIM first (no drive before it), AIRD TRANSPARENT, EQ with a mid cut and treble lift, REVERB ROOM. AC GUITAR SIM LOW/HIGH are stored raw (display + 50). The level of the sim against electric presets is unknown: match by ear. CTL1: CHORUS DUAL (alt-pop proposal for imitating 12-strings).",
       "effects": [
         {
@@ -3089,7 +3089,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle), volume 10, tone 10; fingers or thumbpick",
       "live": "As loaded. CTL1 adds soft repeats (380 ms) for instrumental intros and slow pieces.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
+      "source": "tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
       "notes": "Enhanced mode = sharper attack for fingerstyle (AC-3, confirmed modes; this mapping is the tone file's proposal). AC GUITAR SIM BODY 40, HIGH +10 for definition; COMPRESSOR light with slow attack so each note's attack passes (proposal: 'COMPRESSOR light'). A magnetic Strat into a sim never fully matches a flat-top (forum consensus, disputed details). Chain as proposed: AC GUITAR SIM first (no drive before it), AIRD TRANSPARENT, EQ with a mid cut and treble lift, REVERB ROOM. AC GUITAR SIM LOW/HIGH are stored raw (display + 50). The level of the sim against electric presets is unknown: match by ear. CTL1 ANALOG DELAY quiet repeats; REVERB PLATE for a slightly larger space than U48-1.",
       "effects": [
         {
@@ -3216,7 +3216,7 @@
       "guitar": "Position 4 (middle + neck) or 3, volume 10, tone 10",
       "live": "Bright strumming as loaded. CTL1 adds an octave-up voice for a 12-string imitation.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
+      "source": "tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
       "notes": "Jumbo = more low end and sparkle; acoustic bright: raise presence and BRIGHT SW (proposal). AC GUITAR SIM BODY 60, LOW +3, HIGH +15; TRANSPARENT with PRESENCE 65 and BRIGHT SW on; EQ air at 6.3 kHz. CTL1: PITCH SHIFTER 1 VOICE +12 at a low blend (alt-pop proposal: octave up low blend to imitate 12-strings; a real 12-string doubles only the four lower courses at the octave, so this is an approximation). A magnetic Strat into a sim never fully matches a flat-top (forum consensus, disputed details). Chain as proposed: AC GUITAR SIM first (no drive before it), AIRD TRANSPARENT, EQ with a mid cut and treble lift, REVERB ROOM. AC GUITAR SIM LOW/HIGH are stored raw (display + 50). The level of the sim against electric presets is unknown: match by ear.",
       "effects": [
         {
@@ -3344,7 +3344,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 7",
       "live": "As loaded. CTL1 adds a clean boost (about +2 dB) for single-note melodies.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
+      "source": "tones/styles.md#u48-acoustic---acoustic-sim-fingerstyle-acoustic-bright-acoustic-warm",
       "notes": "Acoustic warm: neck position 5, lower treble (proposal). AC GUITAR SIM BODY 70, LOW +8, HIGH -8; TRANSPARENT with TREBLE 40; EQ HIGH CUT 8 kHz and a gentler mid cut (-2 at 500 Hz) so it stays round. Small hall. CTL1 BOOSTER CLEAN BOOST for melody lines (placed before the amp; keep its level small). A magnetic Strat into a sim never fully matches a flat-top (forum consensus, disputed details). Chain as proposed: AC GUITAR SIM first (no drive before it), AIRD TRANSPARENT, EQ with a mid cut and treble lift, REVERB ROOM. AC GUITAR SIM LOW/HIGH are stored raw (display + 50). The level of the sim against electric presets is unknown: match by ear.",
       "effects": [
         {
@@ -3467,7 +3467,7 @@
       "guitar": "Position 4 or 5, volume 10 for full fuzz, 7 to clean up (Fuzz Face trick)",
       "live": "As loaded. CTL1 adds a Uni-Vibe (CLASSIC VIBE) for Machine Gun / Band of Gypsys swirl. The real Vox wah sits before the fuzz: if it squeals, back the wah off (Mayer's warning).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
+      "source": "tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
       "notes": "Hendrix (confirmed, Roger Mayer interviews): Fuzz Face with a 100 W Marshall stack; it reacts to pickup impedance and to a wah before it; pedal order wah, Fuzz Face, Octavia, Uni-Vibe, amp (likely). FUZZ '60S FUZZ (Fuzz Face) at 80 into BRIT STACK at medium GAIN, as proposed. CTL1 factory CLASSIC VIBE (Uni-Vibe) placed before the amp, as in his chain. Gate low so the fuzz decay survives. The GX-100 input buffer is not a germanium fuzz's real load: cleanup with the guitar volume may be weaker than with a real Fuzz Face.",
       "effects": [
         {
@@ -3579,7 +3579,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 6-8; play above the 12th fret for the strongest octave",
       "live": "As loaded: octave-up fuzz. CTL1 adds a sub-octave (-1 oct) below for a fat, synth-like line.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
+      "source": "tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
       "notes": "Octavia (built by Roger Mayer, distorted octave-up) on 'Purple Haze' (confirmed, IEEE Spectrum). FUZZ OCT FUZZ into BRIT STACK, as proposed; neck pickup and high frets bring the octave out. CTL1: factory OCTAVE with -1 OCT (not on the original; a common modern companion). The octave-up only appears clearly on single notes.",
       "effects": [
         {
@@ -3690,7 +3690,7 @@
       "guitar": "Position 1 for dirt, position 4 for clean experiments; tone 10",
       "live": "As loaded: crunchy dirt into a Space Echo. CTL1 adds a fixed octave-up shift (Whammy-style). Turn FEEDBACK up on the pedal for self-oscillation; EXP1 volume for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
+      "source": "tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
       "notes": "Greenwood (likely, gear site): Digitech Whammy, Small Stone, Space Echo, killswitch stutter, Shredmaster, AC30. Factory DISTORTION GUV DS (Marshall Guv'nor, the Shredmaster's sibling Marshall pedal) into DIAMOND AMP (AC30) clean-ish; PITCH SHIFTER first in the chain (best tracking on the clean signal) as the Whammy, +12 FAST, on CTL1; SPACE ECHO 450 ms FB 55. The tone file also proposes RING MODULATOR: not used, as no ring modulator is in Greenwood's documented gear. Killswitch stutter: use the EXP1 volume pedal. Watch the echo level with the octave on.",
       "effects": [
         {
@@ -3829,7 +3829,7 @@
       "guitar": "Position 1 or 3, volume 10; face the Marshall for feedback, use the guitar volume and EXP1 to shape it",
       "live": "As loaded: Muff wall, noise suppressor off (block present, off). CTL1 adds a two-octaves-down voice (MXR Blue Box style).",
       "memory_level": 100,
-      "source": "knowledge/tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
+      "source": "tones/styles.md#u49-fuzz-and-noise---fuzz-octave-fuzz-experiment-noise",
       "notes": "Sonic Youth (likely, several summaries): Jazzmasters/Jaguars, Peavey Roadmaster head and Marshall 1960B (Moore), Mesa Mark III (Ranaldo), Rat, Big Muff and MXR Blue Box 'variants of distortion', alternate tunings. FUZZ MUFF FUZZ high into ORNG STACK (dirty channel) at medium gain: no Peavey model; the Orange is a raw, loose British stack chosen for variety (BRIT STACK is the proposed alternative). NOISE SUPPRESSOR off as proposed (kept in the chain, off: turn it on at 15 if the hum is too much). CTL1 factory OCTAVE -2 OCT before the fuzz (Blue Box: fuzz two octaves down; the octave tracks better on the clean signal). Feedback depends on the room and volume.",
       "effects": [
         {

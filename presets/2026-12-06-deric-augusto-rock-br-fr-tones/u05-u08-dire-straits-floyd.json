@@ -3,7 +3,7 @@
   "setup": [
     "Vox wah: leave it OFF (treadle not engaged) in these banks. Money for Nothing's parked wah is the internal WAH block (U05-3); no preset here uses a rocked wah.",
     "EXP1 (GX-100 #17) is a volume pedal in every preset: keep it toe down; use it for swells in the Pink Floyd presets.",
-    "Levels: rhythm presets at the U01 reference (AIRD LEVEL 65); solo presets +3 dB by PARAMETRIC EQ LEVEL; clean amps (U05-1, U05-2, U05-4, U07-3, U08-3) set by ear. Log corrections in knowledge/rig-calibration.md."
+    "Levels: rhythm presets at the U01 reference (AIRD LEVEL 65); solo presets +3 dB by PARAMETRIC EQ LEVEL; clean amps (U05-1, U05-2, U05-4, U07-3, U08-3) set by ear. Log corrections in corrections.md."
   ],
   "template_memory": 200,
   "protected_slots": [
@@ -30,7 +30,7 @@
       "guitar": "Position 2 (middle + humbucker coil), volume 10, tone 10; fingers, no pick. Try positions 3 and 4",
       "live": "Verses and fills as loaded, dynamics from the fingers. CTL1 adds a light clean boost (+ about 2 dB) for the first solo or louder fills; press again for the verse. Final solo: memory 2 (SULTANS SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/dire-straits.md#sultans-of-swing-dire-straits-1978---slots-u05-1-sultans-clean-u05-2-sultans-solo",
+      "source": "tones/dire-straits.md#sultans-of-swing-dire-straits-1978---slots-u05-1-sultans-clean-u05-2-sultans-solo",
       "notes": "Red '61 Strat into 'a Fender Twin' (Knopfler's own words; a Vibrolux is also claimed, disputed: both clean Fenders). TWIN COMBO at low gain, no drive. Pickup is disputed (bridge+middle most supported): position 2 of the HSS is the nearest match, but its split coil is hotter than a vintage single coil, so treble is trimmed slightly and the level is set for position 2. Orange Squeezer is only a rumour: ORANGE compressor kept light. Spring reverb (REVERB PLUS SPRING, the Twin's own reverb) is an assumption: no reverb is documented. CTL1 boost is a live convenience, not on the record. Clean amp: match the perceived level to U01 by ear.",
       "effects": [
         {
@@ -153,7 +153,7 @@
       "guitar": "Position 2, volume 10, tone 10; fingers, no pick",
       "live": "Loaded +3 dB louder than SULTANS CLEAN. Dig in with the fingers for the hot triplet runs. CTL1 adds a short slapback for a bigger room in the outro (live addition).",
       "memory_level": 100,
-      "source": "knowledge/tones/dire-straits.md#sultans-of-swing-dire-straits-1978---slots-u05-1-sultans-clean-u05-2-sultans-solo",
+      "source": "tones/dire-straits.md#sultans-of-swing-dire-straits-1978---slots-u05-1-sultans-clean-u05-2-sultans-solo",
       "notes": "Same Twin as SULTANS CLEAN: the solo grows by touch and level, not by gain (tone file). GAIN raised only from 30 to 40 for a touch of edge on hard picking, compressor a bit firmer for sustain, PARAMETRIC EQ LEVEL +3 dB and a 1.25 kHz lift to cut. Pickup disputed as in U05-1. Slapback on CTL1 is not documented on the record (Davies printed delays to tape on other songs). Match by ear against U05-1.",
       "effects": [
         {
@@ -280,7 +280,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 7; fingers, no pick",
       "live": "Leave the real Vox wah OFF (not engaged): the parked wah is the internal WAH block, fixed position, EXP1 stays volume. Riff and solo as loaded; CTL1 adds a small push for the solo (press again after it).",
       "memory_level": 100,
-      "source": "knowledge/tones/dire-straits.md#money-for-nothing-brothers-in-arms-1985---slot-u05-3-money-4-nothing",
+      "source": "tones/dire-straits.md#money-for-nothing-brothers-in-arms-1985---slot-u05-3-money-4-nothing",
       "notes": "Les Paul Junior (Dorfsman; model disputed) into a Laney or Kelley amp (disputed); no Laney model, so BRIT STACK at medium gain with strong mids. Parked wah: reported by secondary sources only (disputed, a poster doubts any wah); CRY WAH at fixed PEDAL POSITION 45 (half-cocked, starting guess: try 35-60). The famous 'phasey' sound came from out-of-phase mics: approximated with the EQ (low cut 125 Hz, a narrow 400 Hz notch, 1.25 kHz hump, highs trimmed), not a phaser. Bridge humbucker stands in for the Junior's P-90. Gain kept moderate: the character is mid focus, not saturation. X DISTORTION on CTL1 is a low-drive push, a live addition. To hear it without wah, switch the WAH block off in Tone Studio.",
       "effects": [
         {
@@ -406,7 +406,7 @@
       "guitar": "Position 5 (neck) or 4, volume 10, tone 10; fingers; capo 3 (open G optional)",
       "live": "Loaded as the resonator imitation (acoustic sim on). CTL1 switches the acoustic sim off for a plain clean Strat in the full-band choruses; press again for the verse. Match the two levels by ear.",
       "memory_level": 100,
-      "source": "knowledge/tones/dire-straits.md#romeo-and-juliet-making-movies-1980---slot-u05-4-romeo--juliet",
+      "source": "tones/dire-straits.md#romeo-and-juliet-making-movies-1980---slot-u05-4-romeo--juliet",
       "notes": "Original: 1937 National Style O resonator, open G capo 3, fingerpicked (confirmed); electric Strat in the choruses, amp unknown. A resonator cannot be reproduced: AC GUITAR SIM with a small body plus EQ (thin low end, nasal 1.6 kHz cone peak, bright 4 kHz) gives a metallic acoustic-like approximation. TRANSPARENT amp, light compressor for sustain, short room reverb (processing unknown). Electric chorus tone (CTL1) is a guess: clean Strat through the same flat amp. Clean amp: match the perceived level by ear.",
       "effects": [
         {
@@ -517,7 +517,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 8-10, tone 8",
       "live": "Loaded with the echo on for the intro chords. CTL1 switches the echo off for a tighter verse rhythm; press again for the echoed parts. Solo: memory 2 (TIME SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#time-dark-side-of-the-moon-1973---slots-u06-1-time-u06-2-time-solo",
+      "source": "tones/pink-floyd.md#time-dark-side-of-the-moon-1973---slots-u06-1-time-u06-2-time-solo",
       "notes": "Black Strat; amp disputed (Gilmour unsure: Hiwatt; Parsons and Thomas: Fender Twin). Hiwatt version: BRIT STACK at moderate gain with flat mids and tight SAG (no Hiwatt model), driven by a BOOSTER as the Colorsound Power Boost. Binson echo about 300-350 ms (figures disputed): ANALOG DELAY 330 ms. Plate reverb for Abbey Road. Humbucker stands in for the bridge single coil: guitar volume 8 cleans it toward the original. The low-mixed Leslie (fan site) is left out.",
       "effects": [
         {
@@ -639,7 +639,7 @@
       "guitar": "Position 1, volume 8-10, tone 6-8 (alternative: position 2 for single-coil bite)",
       "live": "Loaded louder (+3 dB) with fuzz and echo. CTL1 adds a low-mixed rotary speaker layer (studio colour); optional. Use the guitar volume to tame the fuzz on the humbucker.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#time-dark-side-of-the-moon-1973---slots-u06-1-time-u06-2-time-solo",
+      "source": "tones/pink-floyd.md#time-dark-side-of-the-moon-1973---slots-u06-1-time-u06-2-time-solo",
       "notes": "Fuzz Face (silicon) at full fuzz into a loud amp, then the Binson (gilmourish, likely); amp disputed (Hiwatt or Twin). '60S FUZZ, but FUZZ only 70 because the humbucker drives it harder (tone file pitfall); BRIT STACK at lower gain as a clean, loud platform. Dark and mid-forward: high cut 8 kHz, 400 Hz lift. ANALOG DELAY 330 ms. Leslie mixed low is a fan-site claim: ROTARY on CTL1, off by default. Not a Big Muff tone. Match the level against U06-1 by ear.",
       "effects": [
         {
@@ -777,7 +777,7 @@
       "guitar": "Position 1, volume 10 (riff) or 6-7 (tremolo part), tone 8",
       "live": "Riff as loaded, palm muted. CTL1 swaps the boost for the tremolo rhythm part (boost off, tremolo on); press again to return. Solos: memory 4 (MONEY SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#money-dark-side-of-the-moon-1973---slots-u06-3-money-riff-u06-4-money-solo",
+      "source": "tones/pink-floyd.md#money-dark-side-of-the-moon-1973---slots-u06-3-money-riff-u06-4-money-solo",
       "notes": "Riff: Colorsound Power Boost into the album amp (amp undocumented; Hiwatt generic). BOOSTER into BRIT STACK at moderate gain, dry with a small plate. The tremolo part was clean through a Kepex gate (gilmourish only, not in Wikipedia): TREMOLO is an approximation (WAVEFORM 70 toward a choppy shape; RATE set by ear, no tempo sync). Roll the guitar volume back for a cleaner tremolo part. Match the level by ear when CTL1 swaps the boost off.",
       "effects": [
         {
@@ -899,7 +899,7 @@
       "guitar": "Position 1, volume 9, tone 8 (solo 3: tone 10, high frets)",
       "live": "Loaded for solos 1 and 3 (fuzz, echo, plate). CTL1 makes the dry solo 2 (echo and reverb off); press again for solo 3.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#money-dark-side-of-the-moon-1973---slots-u06-3-money-riff-u06-4-money-solo",
+      "source": "tones/pink-floyd.md#money-dark-side-of-the-moon-1973---slots-u06-3-money-riff-u06-4-money-solo",
       "notes": "Fuzz Face with Binson echo for solos 1 and 3, solo 2 recorded dry (Wikipedia). '60S FUZZ at 70 (humbucker), BRIT STACK, ANALOG DELAY 300 ms (repeat mode). Double tracking and ADT cannot be reproduced. Solo 3 was on the Bill Lewis 24-fret guitar: brighter, use the guitar tone. +3 dB by PARAMETRIC EQ LEVEL; match by ear.",
       "effects": [
         {
@@ -1026,7 +1026,7 @@
       "guitar": "Position 1, volume 10, tone 8",
       "live": "Riff as loaded (heavy boost and slow phaser). CTL1 switches the phaser off for unphased stabs; press again. Solo: memory 2 (CIGAR SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#have-a-cigar-wish-you-were-here-1975---slots-u07-1-have-a-cigar-u07-2-cigar-solo",
+      "source": "tones/pink-floyd.md#have-a-cigar-wish-you-were-here-1975---slots-u07-1-have-a-cigar-u07-2-cigar-solo",
       "notes": "Strat bridge pickup, Colorsound Power Boost heavy (treble 9:00, bass 12:00, volume 3:00) plus MXR Phase 90 at 11:00 (gilmourish, likely); amp undocumented. BOOSTER MID BOOST with TONE down (treble low) into BRIT STACK, SCRIPT PHASER (Phase 90 model) before the amp like a pedalboard, RATE 25 for a slow churn. No wah (none documented). CTL1 phaser toggle is a live choice.",
       "effects": [
         {
@@ -1140,7 +1140,7 @@
       "guitar": "Position 1, volume 10, tone 9",
       "live": "Loaded +3 dB with heavy boost and phaser. CTL1 adds a soft echo (live addition); press again for dry.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#have-a-cigar-wish-you-were-here-1975---slots-u07-1-have-a-cigar-u07-2-cigar-solo",
+      "source": "tones/pink-floyd.md#have-a-cigar-wish-you-were-here-1975---slots-u07-1-have-a-cigar-u07-2-cigar-solo",
       "notes": "Same documented chain as the riff (Power Boost heavy plus Phase 90), pushed a little harder for sustain. The album's synth filter sweep and 'radio' effect over the solo are studio processing, not reproduced. +3 dB by PARAMETRIC EQ LEVEL; the echo on CTL1 is not documented. Match by ear.",
       "effects": [
         {
@@ -1272,7 +1272,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 8",
       "live": "Swell notes with EXP1 (volume pedal). CTL1 adds the Phase 90 for Syd's theme; press again to remove.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#shine-on-you-crazy-diamond-wish-you-were-here-1975---slots-u07-3-shine-on-intro-u07-4-shine-on-solo",
+      "source": "tones/pink-floyd.md#shine-on-you-crazy-diamond-wish-you-were-here-1975---slots-u07-3-shine-on-intro-u07-4-shine-on-solo",
       "notes": "Black Strat neck pickup; intro probably direct to the console (disputed: also 'straight into the amp'), clean, slow, wet. Our neck single coil (Alnico 5) is close to the original. TWIN COMBO at low gain as a clean, wide platform (TRANSPARENT is the DI alternative), compressor for sustain instead of drive. The Binson Echorec gave the space: ANALOG DELAY 480 ms with a long plate. Syd's theme clean with Phase 90 (gilmourish): SCRIPT PHASER on CTL1. Leslie left out (barely audible). Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1402,7 +1402,7 @@
       "guitar": "Position 1, volume 10, tone 8 (alternative: position 2 for single-coil bite)",
       "live": "Loaded for the mild-boost solo (part 2). CTL1 adds the heavy boost and the Phase 90 for the part 3 solo; press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#shine-on-you-crazy-diamond-wish-you-were-here-1975---slots-u07-3-shine-on-intro-u07-4-shine-on-solo",
+      "source": "tones/pink-floyd.md#shine-on-you-crazy-diamond-wish-you-were-here-1975---slots-u07-3-shine-on-intro-u07-4-shine-on-solo",
       "notes": "Solo 2: mild Power Boost (volume 12:00); solo 3: heavy boost (volume 3:00) plus Phase 90 at 11:00 (gilmourish, likely); Hiwatt. BOOSTER mild into BRIT STACK; CTL1 turns on an X DISTORTION at low drive (the extra boost) and the SCRIPT PHASER. Uni-Vibe on this song is only claimed in comments (disputed): swap SCRIPT PHASER for CLASSIC VIBE to try it. Echorec space as ANALOG DELAY 450 ms. +3 dB by PARAMETRIC EQ LEVEL; check that the CTL1 jump stays small.",
       "effects": [
         {
@@ -1552,7 +1552,7 @@
       "guitar": "Position 2 (thinner, Esquire-like bite) or 1, volume 10, tone 10",
       "live": "Riff as loaded, raw fuzz. CTL1 adds a short Echorec-style echo; press again for dry. Psychedelic middle: memory 2 (INTERSTEL PSYCH).",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#interstellar-overdrive-piper-at-the-gates-of-dawn-1967---slots-u08-1-interstellar-u08-2-interstel-psych",
+      "source": "tones/pink-floyd.md#interstellar-overdrive-piper-at-the-gates-of-dawn-1967---slots-u08-1-interstellar-u08-2-interstel-psych",
       "notes": "Barrett, 1962 Esquire bridge pickup into a Selmer (TruVoice or Stereomaster); fuzz model unknown (Tone Bender MkII or Buzz-Tone, databases only). '60S FUZZ into BRIT STACK at lowish gain, bright and thin (no Selmer model; the tone file proposes BRIT STACK or DELUXE COMBO). The Binson is in the photo but not proven on the take, so the echo is on CTL1 and off by default. Loud, lo-fi: high cut 8 kHz.",
       "effects": [
         {
@@ -1674,7 +1674,7 @@
       "guitar": "Position 1, volume 10, tone 10; slide (or a lighter, as Barrett did) and feedback near the amp",
       "live": "Loaded with feedback (hold a note and it rises), fuzz and a multi-head tape echo. CTL1 adds a runaway analog delay on top (self-oscillating wash); EXP1 swells and fades; tails carry over to the next memory. Return to memory 1 for the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#interstellar-overdrive-piper-at-the-gates-of-dawn-1967---slots-u08-1-interstellar-u08-2-interstel-psych",
+      "source": "tones/pink-floyd.md#interstellar-overdrive-piper-at-the-gates-of-dawn-1967---slots-u08-1-interstellar-u08-2-interstel-psych",
       "notes": "Undefined slot designed from the tone file proposal: the improvised middle of the song (Barrett overdrove the Echorec input and ran dry plus echo, summaries only; slide and echo boxes live). SPACE ECHO stands in for the Binson Echorec (no Echorec model): HEAD 1+2+3 for multi-head repeats, high feedback, wow and flutter. FEEDBACKER (the tone file proposal; NORMAL mode, DEPTH 70) is on from the start, first in the chain so the fuzz colours it: held notes swell into feedback that the 1x12 at home volume will not give; lower DEPTH if it takes over. The second delay on CTL1 (ANALOG DELAY, feedback 85) adds the runaway chaos; watch the volume. Fuzz higher than U08-1, gate low so tails survive. The noise of the record is only suggested. FEEDBACKER TRIGGER ON: the parameter guide says feedback is applied only when TRIGGER is ON; never heard on this rig, check it first (DEPTH sets how readily it starts).",
       "effects": [
         {
@@ -1829,7 +1829,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 8",
       "live": "Verses as loaded (clean, wide, ambient). CTL1 adds a low-mixed rotary speaker layer; press again for without. Solos: memory 4 (CNUMB SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#comfortably-numb-the-wall-1979---slots-u08-3-cnumb-verse-u08-4-cnumb-solo",
+      "source": "tones/pink-floyd.md#comfortably-numb-the-wall-1979---slots-u08-3-cnumb-verse-u08-4-cnumb-solo",
       "notes": "Black Strat into a clean Hiwatt plus a Yamaha RA-200 rotary in parallel mixed low (likely); MXR Dyna Comp. TWIN COMBO clean as the Hiwatt clean channel stand-in, D-COMP light, ANALOG DELAY 370 ms (gilmourish; Guitar World: subtle long delay added in the mix), large plate for the distant room miking. ROTARY at low effect level over the full dry signal approximates the parallel RA-200; on CTL1 so it can be judged by ear. Electric Mistress is disputed: not used. Chorus acoustics (high-strung) and pedal steel are not this preset. Clean amp: match the level by ear.",
       "effects": [
         {
@@ -1965,7 +1965,7 @@
       "guitar": "Position 1, volume 9-10, tone 7 (alternative: position 2)",
       "live": "Loaded for the first solo (+3 dB). CTL1 adds a booster in front of the Muff for the outro solo; press again after. EXP1 for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/pink-floyd.md#comfortably-numb-the-wall-1979---slots-u08-3-cnumb-verse-u08-4-cnumb-solo",
+      "source": "tones/pink-floyd.md#comfortably-numb-the-wall-1979---slots-u08-3-cnumb-verse-u08-4-cnumb-solo",
       "notes": "MXR Dyna Comp, EH Big Muff (sustain 70, tone 30-40, volume 50-60 per gilmourish), clean Hiwatt, RA-200 rotary in parallel, delay about 370 ms (disputed: added in the mix). D-COMP, MUFF FUZZ with FUZZ 60 and TONE down because the humbucker makes the Muff thick (tone file pitfall), BRIT STACK at low gain as a clean loud platform, 500 Hz lift for the throaty mid, ROTARY low, ANALOG DELAY 370 ms, hall. Outro booster on CTL1 follows the proposal; keep the jump small. +3 dB by PARAMETRIC EQ LEVEL; match by ear.",
       "effects": [
         {

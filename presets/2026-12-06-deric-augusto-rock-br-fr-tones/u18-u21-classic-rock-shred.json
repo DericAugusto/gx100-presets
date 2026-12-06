@@ -4,7 +4,7 @@
     "EXP1 (GX-100 #17) is a volume pedal in every preset of these banks: keep it toe down (full volume). Swells in Dreams and Free Bird come from it.",
     "Vox wah: parked (off) for all 16 presets; none of these records documents a rocked wah.",
     "Tuning: Eruption and I'm the One were recorded a half step down (Eb, likely). Tune the Strat down a half step for them, or play in standard (the presets do not pitch-shift). Hot for Teacher tuning is disputed (Eb or slightly sharp of E); everything else standard.",
-    "Levels: rhythm presets use AIRD LEVEL 65 like U01; solo presets (FREEBIRD SOLO, HOTEL SOLO, ERUPTION, BEAT IT, DOVER LEAD, DOVER ALT, CRAZY SOLO) add PARAMETRIC EQ LEVEL +3 dB. Clean presets (FREEBIRD INTRO, HOTEL CALI, DREAMS): match by ear at the first listening test and log it in knowledge/rig-calibration.md."
+    "Levels: rhythm presets use AIRD LEVEL 65 like U01; solo presets (FREEBIRD SOLO, HOTEL SOLO, ERUPTION, BEAT IT, DOVER LEAD, DOVER ALT, CRAZY SOLO) add PARAMETRIC EQ LEVEL +3 dB. Clean presets (FREEBIRD INTRO, HOTEL CALI, DREAMS): match by ear at the first listening test and log it in corrections.md."
   ],
   "template_memory": 200,
   "protected_slots": [
@@ -20,7 +20,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle, the Strat sound Gibbons used), volume 10, tone 8; intro with volume 7. Position 1 for a thicker, Les Paul-like riff",
       "live": "Intro: volume about 7 and a light touch, then volume 10 for the riff. CTL1 for the solos (small push, press again after). Pinch harmonics: bridge humbucker (position 1) and thumb grazing, not a setting.",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#la-grange-tres-hombres-1973---slot-u18-1-la-grange",
+      "source": "tones/classic-rock-us.md#la-grange-tres-hombres-1973---slot-u18-1-la-grange",
       "notes": "Gibbons: a 1955 Strat 'straight guitar into amp', a 1968/69 Marshall Super Lead 100, 'pure tube distortion' (confirmed); the Les Paul for the heavier riff is disputed. BRIT STACK (Plexi) at medium gain with a mid push, no drive pedal; the 'mystery setting' of his 3-way switch is approximated by position 2. Knob settings unknown (the 5/6/7/6 numbers on tone sites are unsourced). CTL1 X DISTORTION at low drive is a live solo push, not on the record. The Cooper Time Cube doubling is only likely and mostly tied to Tush, so no delay; the twin-guitar overdubs cannot be played by one guitar. Tuning unknown, standard assumed.",
       "effects": [
         {
@@ -122,7 +122,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 7; glass or metal slide",
       "live": "Slide intro as loaded (slap echo on). CTL1 removes the echo for the clean arpeggiated verse chords; press again for the slide lines. EXP1 for swells.",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#free-bird-lynyrd-skynyrd-1973---slots-u18-2-freebird-intro-u18-3-freebird-solo",
+      "source": "tones/classic-rock-us.md#free-bird-lynyrd-skynyrd-1973---slots-u18-2-freebird-intro-u18-3-freebird-solo",
       "notes": "Rossington played slide on an SG (year disputed) in E-A-D-G-G-E tuning (B string down to G, confirmed): our standard-tuned Strat cannot give that doubled drawl unless the user retunes the B string to G. Amp for this track unknown (Marshalls and a Fender Twin were in the studio): TWIN COMBO at the edge of breakup, light compressor for slide sustain. Kooper 'helped get the delayed slide sound' (type unknown): ANALOG DELAY slap at 120 ms. Plate reverb (Studio One had an EMT plate). Neck pickup chosen for the warm SG-like tone; the SG pickup used is unknown. Clean amp: match level by ear. Mellotron and organ are not reproducible.",
       "effects": [
         {
@@ -241,7 +241,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; position 2 for a thinner Firebird-like bite",
       "live": "Loaded louder than the intro (+3 dB). The detuned double (PITCH SHIFTER) is on, like the double-tracked record; CTL1 removes it if fast runs smear. EXP1 for swells on held notes.",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#free-bird-lynyrd-skynyrd-1973---slots-u18-2-freebird-intro-u18-3-freebird-solo",
+      "source": "tones/classic-rock-us.md#free-bird-lynyrd-skynyrd-1973---slots-u18-2-freebird-intro-u18-3-freebird-solo",
       "notes": "Collins plays the whole outro, double-tracked (Kooper and Rossington, confirmed); guitar disputed (Firebird I more probable than the Explorer), amp unknown with Marshalls likely. BRIT STACK at moderate gain, a light compressor and a BOOSTER MID BOOST in front for the long sustain, as the tone file proposes (booster model not documented). PITCH SHIFTER with two voices at +/-7 cents and 18/28 ms approximates the double-tracking in mono (approximation; the harmonised parts need a second guitar). Delay and plate are mix choices, not documented. Solo level +3 dB by PARAMETRIC EQ.",
       "effects": [
         {
@@ -392,7 +392,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 9; chorus counter-line: position 4, volume 6",
       "live": "Riff as loaded. CTL1 for the solo (small push). For the clean chorus counter-line use position 4 and guitar volume 6; the a cappella intro has no guitar.",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#carry-on-wayward-son-leftoverture-1976---slot-u18-4-carry-on",
+      "source": "tones/classic-rock-us.md#carry-on-wayward-son-leftoverture-1976---slot-u18-4-carry-on",
       "notes": "Williams: Gibson L6S (bright humbuckers) into a borrowed 100 W Marshall head (his red Marshall Lead was damaged), confirmed; Livgren's guitar and both players' settings are unknown. BRIT STACK at moderate-high gain, no drive pedal, presence up for the L6S brightness. The riff is doubled in unison by two guitars and the song leans on keys and acoustic: one guitar covers only the main riff and solo. The solo author (Williams 'winged it' vs a joint credit) is disputed. CTL1 X DISTORTION is a live push. Tuning unknown, standard assumed.",
       "effects": [
         {
@@ -494,7 +494,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 7; capo 7 to use the Em shapes of the tabs (optional)",
       "live": "Intro and verses as loaded (Leslie swirl on). CTL1 turns the ROTARY off for a steadier sound under the vocal. Solo: memory 2 (HOTEL SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#hotel-california-eagles-1976---slots-u19-1-hotel-cali-u19-2-hotel-solo",
+      "source": "tones/classic-rock-us.md#hotel-california-eagles-1976---slots-u19-1-hotel-cali-u19-2-hotel-solo",
       "notes": "Felder's intro: a Takamine 12-string, its DeArmond pickup through an Echoplex and a Leslie (plus two small Orange amps), blended with a miked acoustic (confirmed). No 12-string here: AC GUITAR SIM for the acoustic body, PITCH SHIFTER voice 1 one octave up at low level for the octave strings and voice 2 detuned +8 cents for the unison courses (approximation; a real 12-string has unisons on the B and E strings only). ROTARY slow with dry signal kept (the acoustic mic was dry), ANALOG DELAY as the Echoplex (time unknown). Clean amp TRANSPARENT: match level by ear. Capo 7 comes from tab sites only.",
       "effects": [
         {
@@ -656,7 +656,7 @@
       "guitar": "Felder (Les Paul): position 1, volume 10, tone 8. Walsh (Telecaster): position 2, volume 10, tone 10, with CTL1",
       "live": "Loaded for Felder's lines (+3 dB over rhythm). For Walsh's answers switch to position 2 and press CTL1 (brighter, Tele-like); press again for Felder. The harmonised outro needs a second guitar or a backing track.",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#hotel-california-eagles-1976---slots-u19-1-hotel-cali-u19-2-hotel-solo",
+      "source": "tones/classic-rock-us.md#hotel-california-eagles-1976---slots-u19-1-hotel-cali-u19-2-hotel-solo",
       "notes": "Felder: 1959 Les Paul into a narrow-panel Tweed Deluxe 'just cranked up' (confirmed). TWEED COMBO (a tweed Bassman model, the closest tweed circuit) driven hard with some SAG for the tweed compression; settings unknown. Walsh played a Telecaster, the amp is disputed (Roland Cube 'I think', or a tweed): CTL1 adds a TREBLE BOOST at about unity level as a Tele-like brightness, an approximation. Delay and plate are mix choices (not documented). Solo level +3 dB by PARAMETRIC EQ.",
       "effects": [
         {
@@ -777,7 +777,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 7; fingers only, no pick",
       "live": "Fingerpick softly; swell notes with EXP1 (heel down, then toe). CTL1 adds a slow, light Leslie (unconfirmed for this song).",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#dreams-rumours-1977---slot-u19-3-dreams",
+      "source": "tones/classic-rock-us.md#dreams-rumours-1977---slot-u19-3-dreams",
       "notes": "Buckingham: 1959 Strat (likely), fingerpicked, volume-pedal swells (Morley inferred), four signals blended (DI, miked amp, head, pedal) for a wide spread; amp unknown (Hiwatt era). No Hiwatt clean model: TWIN COMBO clean with a light compressor for even fingerpicking. A Leslie and a delay are mentioned by Caillat for his guitar in general, not for Dreams: ROTARY is off by default on CTL1, delay kept light (375 ms, a dotted 8th at about 120 BPM). Plate reverb for the wide ambience. Clean amp: match level by ear.",
       "effects": [
         {
@@ -912,7 +912,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8; position 2 for a thinner Strat bite (more hum with the boost)",
       "live": "Rhythm as loaded; guitar volume 5 for the plucked verse figure. Ending solo: press CTL1 (Stratoblaster-style boost), press again after it.",
       "memory_level": 100,
-      "source": "knowledge/tones/classic-rock-us.md#the-chain-rumours-1977---slot-u19-4-the-chain",
+      "source": "tones/classic-rock-us.md#the-chain-rumours-1977---slot-u19-4-the-chain",
       "notes": "Buckingham: Strat with an Alembic Stratoblaster (about 12 dB of gain, confirmed by Rick Turner) at maximum into a Hiwatt Custom 100. No Hiwatt model: BRIT STACK with flatter mids and tight SAG (cleaner headroom, as in U01-1). CTL1 BOOSTER CLEAN BOOST plays the Stratoblaster for the solo; its level is near unity to keep the jump small. The verse riff is a Dobro (resonator): not reproducible, the guitar volume gives a cleaner pluck. Pickup unknown. ANALOG DELAY at low mix follows the tone file proposal, not the record (no effects documented). Tuning unknown, standard assumed.",
       "effects": [
         {
@@ -1033,7 +1033,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10; tuned a half step down (Eb)",
       "live": "Phaser on for the whole piece, as on the record. Before the final dive and harmonic press CTL1 for the long echo (Univox); it rings over the memory change (CARRYOVER ON).",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#eruption-van-halen-1978---slots-u20-1-eruption",
+      "source": "tones/shred.md#eruption-van-halen-1978---slots-u20-1-eruption",
       "notes": "Frankenstrat (one PAF-type humbucker) into a 1968 Marshall Super Lead on a Variac at 80-85 V, controls all up (confirmed). Brown sound: BRIT STACK at medium-high gain with SAG +4 for the Variac sag (the Variac is not modelled), BRIGHT off and HIGH CUT 8 kHz for its softer top. MXR Phase 90 on for the solo (Eddie, likely): SCRIPT PHASER before the amp, slow. BOOSTER MID BOOST at low boost stands for the MXR 6-band EQ mid push and the Echoplex preamp (likely, Kehew). The flanger is disputed for this track and left out. CTL1 SPACE ECHO is the Univox echo of the final harmonic (time and feedback guessed). Chamber reverb (HALL S) small. Solo level +3 dB. Eb tuning is likely, not confirmed.",
       "effects": [
         {
@@ -1165,7 +1165,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle) for the thinner 1978 crunch, volume 10; position 1 if too thin. Tuned a half step down (Eb)",
       "live": "Rhythm as loaded. CTL1 turns on the Phase 90 for the solos (about 1:19-1:37 and from 3:29); press again for the rhythm.",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#im-the-one-van-halen-1978---slots-u20-2-im-the-one",
+      "source": "tones/shred.md#im-the-one-van-halen-1978---slots-u20-2-im-the-one",
       "notes": "Same rig as Eruption, played live with the band, one guitar, no overdubs (confirmed). Cleaner and thinner than the later brown sound: BRIT STACK a little lower gain, the mid push lighter, SAG +3 for the Variac. Phase 90 on the solos only (fan timestamps, likely): CTL1 SCRIPT PHASER, which also lifts the solos slightly, so no extra level. Knob settings online are auto-generated (unknown). Position 2 follows the tone file proposal; Eddie used one humbucker, so position 1 is the safer fallback.",
       "effects": [
         {
@@ -1278,7 +1278,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "Shuffle riff as loaded. CTL1 for the solo (small push), press again for the verses. The drum intro has no guitar.",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#hot-for-teacher-1984-rhythm-and-solo---slots-u20-3-hot-teacher",
+      "source": "tones/shred.md#hot-for-teacher-1984-rhythm-and-solo---slots-u20-3-hot-teacher",
       "notes": "1984: the same Marshall Super Lead with a Variac (setting likely 85 V) and an Eventide Harmonizer on the guitars 'all the time' to split the signal to both sides (Eddie, confirmed); Landee added no flange or phase. PITCH SHIFTER two voices at +/-9 cents with short pre-delays stands for the Harmonizer (mono rig, so it thickens rather than widens; approximation). Guitar disputed ('58 Flying V or Kramer): the bridge humbucker suits both (the tone file suggests position 2 for brightness; try it). BRIT STACK, more open and less compressed than 1978. CTL1 X DISTORTION is a live solo push. Tuning disputed (Eb or slightly sharp of E). The MXR flanger and Variac 90 V found online are unsourced.",
       "effects": [
         {
@@ -1399,7 +1399,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10; Lukather riff: volume 6",
       "live": "Solo as loaded (+3 dB, echo on). CTL1 removes the echo for the riff or dry tapping; for the Lukather rhythm riff roll the guitar volume to about 6.",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#beat-it-michael-jackson-1982---slots-u20-4-beat-it",
+      "source": "tones/shred.md#beat-it-michael-jackson-1982---slots-u20-4-beat-it",
       "notes": "Eddie's solo: Frankenstrat (likely) and his Echoplex (likely); the amp is disputed (a rented Marshall or a borrowed Hartley Thompson solid-state combo). MAXIMUM (higher-gain vintage Marshall) with a MID BOOST in front for the very high gain singing tone; SAG -1 for the tighter feel either amp story allows. ANALOG DELAY as the Echoplex (time and mix guessed), plate for Swedien's mix. Lukather's rhythm (Les Paul into a Rivera Deluxe Reverb, double-tracked) is a different rig: the guitar volume only approximates it. Tuning unknown, standard assumed.",
       "effects": [
         {
@@ -1520,7 +1520,7 @@
       "guitar": "Position 1 (bridge humbucker, for the ES-335 bridge pickup), volume 10, tone 8",
       "live": "Loaded for the main solo (+3 dB). Intro and heads: memory 2 (DOVER ALT, Strat voice), same level. CTL1 removes the echo if the room is boomy; on the record it stays on.",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#cliffs-of-dover-eric-johnson-ah-via-musicom-1990---slots-u21-1-dover-lead-u21-2-dover-alt",
+      "source": "tones/shred.md#cliffs-of-dover-eric-johnson-ah-via-musicom-1990---slots-u21-1-dover-lead-u21-2-dover-alt",
       "notes": "Eric's chain (confirmed): Echoplex into a Tube Driver into a 100 W Marshall Super Lead, both channels jumpered. GW settings (likely): Marshall presence 0, bass 4, middle 2.5, treble 0; Tube Driver drive 4, hi and lo 0. Order kept: ANALOG DELAY (Echoplex, about 380 ms, low level and feedback; time guessed) before the drive. No Tube Driver model: OVERDRIVE WARM OD at low drive, tone down. BRIT STACK with treble 15 and presence 5 rather than 0, because the model at 0 may sound muffled: lower them if still bright. Main solo on the ES-335 bridge pickup per both Eric and GW (which guitar when is disputed). Solo level +3 dB. Reverb is a mix guess (studio processing unknown).",
       "effects": [
         {
@@ -1641,7 +1641,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle), volume 10, tone 7; position 3 (middle) if too quacky",
       "live": "Intro run, melody heads and ending as loaded, at the same level as DOVER LEAD. CTL1 turns the Tube Driver off for the cleaner chordal passages; press again for lead.",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#cliffs-of-dover-eric-johnson-ah-via-musicom-1990---slots-u21-1-dover-lead-u21-2-dover-alt",
+      "source": "tones/shred.md#cliffs-of-dover-eric-johnson-ah-via-musicom-1990---slots-u21-1-dover-lead-u21-2-dover-alt",
       "notes": "Undefined slot, designed from the tone file: DOVER ALT is not a recorded variant; the best-supported contrast is the 1954 Strat (intro, heads and end; Eric says the whole track was the Strat with the ES-335 punched in for the main solo; GW says Strat for the intro and about 10 s of the solo) against the ES-335 of DOVER LEAD. Eric's separate clean rig (two Twin Reverbs, chorus, delay) is live only, so it was not used. Same Echoplex, Tube Driver and Marshall chain (DiMarzio HS-2 bridge, tone 7, per GW), with less treble and a 6.3 kHz cut because the Strat sounds brighter and thinner, and +2 dB at 315 Hz for body. Position 2 is the closest our HSS gets to a Strat bridge single coil. Same +3 dB as DOVER LEAD so the two can alternate.",
       "effects": [
         {
@@ -1762,7 +1762,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "Riff and verses as loaded. CTL1 adds the 408 ms echo for the fills and the bridge; press again for the riff. Solo: memory 4 (CRAZY SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#crazy-train-ozzy-osbourne-blizzard-of-ozz-1980---slots-u21-3-crazy-train-u21-4-crazy-solo",
+      "source": "tones/shred.md#crazy-train-ozzy-osbourne-blizzard-of-ozz-1980---slots-u21-3-crazy-train-u21-4-crazy-solo",
       "notes": "Randy: Les Paul Custom, MXR Distortion+ always on (output 10, distortion 4, confirmed by Randy), MXR 10-band EQ (GW values, likely) into a rented Marshall 100 W (presence 5, bass 2, mid 6, treble 7, volume I 6; Variac 90-92 V per Norman). DISTORTION DIST+ and GRAPHIC EQ with the GW curve trimmed in the lows for the 1x12 (125 Hz +1, 250 Hz +4, 500 Hz +8 instead of +3/+7/+10, which boom and blur into a driven amp on a single 12; LEVEL -3; restore the printed values by ear if thin), BRIT STACK at moderate gain, bass low, treble high (Norman: brighter than Eddie), SAG +2 for the Variac. Studio double: subtle AMS chorus (confirmed, Norman): CHORUS low rate, low depth, low level. Gated heavily on the record: NS 32. Delay 408 ms on CTL1 (likely detail). Standard tuning.",
       "effects": [
         {
@@ -1912,7 +1912,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "Loaded for the solo (+3 dB, triple-track double and echo on). CTL1 removes the double if the fast legato runs smear. Back to memory 3 for the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/shred.md#crazy-train-ozzy-osbourne-blizzard-of-ozz-1980---slots-u21-3-crazy-train-u21-4-crazy-solo",
+      "source": "tones/shred.md#crazy-train-ozzy-osbourne-blizzard-of-ozz-1980---slots-u21-3-crazy-train-u21-4-crazy-solo",
       "notes": "Same chain as CRAZY TRAIN (confirmed for the album). The solo was played in many passes and triple-tracked (centre plus doubles left and right a few dB back, Norman): PITCH SHIFTER two voices at +/-6 cents with 15/25 ms pre-delay approximates the triple in mono. Same trimmed GRAPHIC EQ curve as U21-3 with slightly more 1 kHz (tone file: slightly higher mid boost), 408 ms delay on (likely), NS lower for sustain. Solo level +3 dB. Which guitar played the solo is unconfirmed.",
       "effects": [
         {

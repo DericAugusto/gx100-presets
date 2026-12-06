@@ -26,7 +26,7 @@
       "guitar": "Position 4 (neck + middle), volume 5-6, tone 8; volume 10 for the louder verse stabs",
       "live": "Intro and quiet verses at guitar volume 5-6; turn up to 10 for the loud chord stabs. CTL1 adds a light push for the climactic verses. Solo: press memory 6 (SIBLY SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#since-ive-been-loving-you-led-zeppelin-iii-1970",
+      "source": "tones/led-zeppelin.md#since-ive-been-loving-you-led-zeppelin-iii-1970",
       "notes": "Amp disputed: a 100 W Marshall (Guitar Player) or a forgotten, knobless amp in the room (Manning, secondhand); guitar disputed (Les Paul most cited). Dynamics came from pick attack and the guitar volume pot, so this is one BRIT STACK set at the edge of breakup (GAIN 45, GAIN SW LOW): clean at guitar volume 5-6, light grit at 10. Position 4 follows the tone file proposal (3-4); the bridge with volume low is a forum claim, try position 1 at volume 4 as the alternative. EQ adds Les Paul low-mid body. No effects documented; a medium room reverb stands in for the live take's room (approximation). CTL1 X DISTORTION is a live addition. Clean-ish amp: match its level to U01-1 by ear.",
       "effects": [
         {
@@ -128,7 +128,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8 (position 2 for a thinner, more nasal voice)",
       "live": "Loaded louder than U02-1 (+3 dB). CTL1 adds sustain for the climax of the solo (high bends). After the solo, press memory 5 to return to the verse sound.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#since-ive-been-loving-you-led-zeppelin-iii-1970",
+      "source": "tones/led-zeppelin.md#since-ive-been-loving-you-led-zeppelin-iii-1970",
       "notes": "Warm, saturated, sustained lead with expressive bends; bridge/middle pickup per the tone file. Same disputed amp as U02-1: BRIT STACK with more gain (GAIN SW MID), mids up, light compression for sustain (no heavy compression documented). Page said he could not get the sound he wanted from the amp, so the original is rawer than most covers: keep pick attack. The proposal's BLUES OD was not used: no pedal is documented and the X DISTORTION push (CTL1) covers the climax. Echoplex is a single weak source: no echo, room reverb only. Louder than U02-1 by PARAMETRIC EQ LEVEL +3 dB.",
       "effects": [
         {
@@ -242,7 +242,7 @@
       "guitar": "Retune to DADGAD (low to high D A D G A D). Position 1, volume 10, tone 7; position 2 for a thinner, Danelectro-like voice",
       "live": "Riff as loaded. CTL1 adds a tape-style echo for the slide trails and the bridge sections; press again for the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#kashmir-physical-graffiti-1975",
+      "source": "tones/led-zeppelin.md#kashmir-physical-graffiti-1975",
       "notes": "DADGAD is confirmed: the preset assumes the Strat is retuned (standard tuning loses the drone). Guitar disputed (Danelectro 3021 per Page 2020, or the '59 Les Paul per Nevison); amp not named, gain level unknown, so BRIT STACK at moderate gain (GAIN 55) per the tone file, chosen by the described droning tone. Confirmed studio chain (Nevison): Helios or 1176 limiters (COMPRESSOR, moderate), Revox tape delay with varispeed (CTL1 ANALOG DELAY with slight modulation, 375 ms = an eighth at about 80 bpm; timing on the record unknown) and an AKG BX20 spring (REVERB PLATE as the smoother studio stand-in; an amp-style SPRING would twang). The phaser on the record is on the drums, not the guitar. The electric 12-string slide trails cannot be reproduced (no 12-string on a GX-100).",
       "effects": [
         {
@@ -361,7 +361,7 @@
       "guitar": "Rhythm (fanfare chords, final riff): position 1, volume 10, tone 8. Solo: position 2 (Telecaster bridge stand-in), volume 10, tone 10",
       "live": "Fanfare and rhythm as loaded. Solo: switch to position 2 and press CTL1 (push plus tape echo); press CTL1 again and go back to position 1 for 'And as we wind on down the road'.",
       "memory_level": 100,
-      "source": "knowledge/tones/led-zeppelin.md#for-our-rig-proposal-not-verified",
+      "source": "tones/led-zeppelin.md#for-our-rig-proposal-not-verified",
       "notes": "ZEP EXTRA was undefined; the tone file proposes Stairway to Heaven (Telecaster solo, Les Paul/Marshall, Echoplex), so it is built here and the name stays ZEP EXTRA. The tone file has no Stairway section: only the IV rig row backs it (Telecaster for the Stairway solo, confirmed; amps mostly a Hiwatt, 'possibly one Marshall'). The Supro amp often quoted for this solo is not in the tone file sources: unverified. The acoustic intro and the 12-string parts are not covered (no acoustic or 12-string here). BRIT STACK at moderate gain per the proposal, mids forward. The Strat has no bridge single coil: position 2 plus the EQ upper-mid bite approximates the Tele bridge. CTL1 adds a small X DISTORTION push (slight level lift) and a factory SPACE ECHO (tape echo, closer to an Echoplex than ANALOG DELAY) as a short, quiet slap; the Echoplex on this solo is the proposal's claim, unsourced, so keep it subtle.",
       "effects": [
         {
@@ -487,7 +487,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 1-2 (woman tone); volume 7-8 for the lighter riff",
       "live": "Riff as loaded; the guitar volume cleans it up. CTL1 adds a small push for the chorus ('I've been waiting so long'). Solo: press memory 10 (SUNSHINE SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#sunshine-of-your-love-disraeli-gears-1967",
+      "source": "tones/cream-clapton.md#sunshine-of-your-love-disraeli-gears-1967",
       "notes": "Woman tone (Clapton's 1968 demo, confirmed): humbucker, volume 10, tone at 0-1 into a cranked Marshall, which rebuilds treble and sustain. Fool SG bridge pickup, volume 10, tone 1 (one article; others say either pickup): the Strat bridge humbucker with its own tone knob (Player HSS) is the closest. Marshall JTM45/100 stacks (confirmed: stacks; model disputed), normal channel with all EQ at 10 (one article): BRIT STACK with high BASS, MIDDLE, TREBLE and PRESENCE so the rolled-off tone gets its treble back. Gain moderate (thick but singing, volume-pot cleanup). EQ adds SG low-mid weight. Dowd: the room is 30-40 percent of the record (Atlantic, close ribbon plus a mic 2.5 ft back), hence a fuller ROOM reverb than U01. No effects documented; CTL1 is a live addition.",
       "effects": [
         {
@@ -589,7 +589,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 2-3 (woman tone); alternative position 1 with tone 0",
       "live": "Loaded louder than U03-1 (+3 dB). CTL1 adds sustain for the long held notes. After the solo press memory 9.",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#sunshine-of-your-love-disraeli-gears-1967",
+      "source": "tones/cream-clapton.md#sunshine-of-your-love-disraeli-gears-1967",
       "notes": "Woman tone (Clapton's 1968 demo, confirmed): humbucker, volume 10, tone at 0-1 into a cranked Marshall, which rebuilds treble and sustain. Neck pickup for the solo (one article): the Strat neck is a single coil, thinner than the SG humbucker, so the tone file pitfall applies: amp BASS and MIDDLE plus EQ low-mid +3 dB at 315 Hz compensate, not more gain. If it stays thin, try position 1 with tone 0. Same Marshall as U03-1 with a bit more gain; light COMPRESSOR stands in for the sustain of a 125-130 dB room. Thick, vocal, singing tone; the solo quotes 'Blue Moon'. Louder than U03-1 by PARAMETRIC EQ LEVEL +3 dB. Same room as U03-1.",
       "effects": [
         {
@@ -703,7 +703,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 3-5 (woman-tone leaning)",
       "live": "Intro chords and chorus as loaded; leave the Vox wah off. CTL1 engages the internal wah parked half-way for the nasal verse fills; press again for the chorus. Solo: press memory 12 (WHITE ROOM WAH).",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#white-room-wheels-of-fire-1968",
+      "source": "tones/cream-clapton.md#white-room-wheels-of-fire-1968",
       "notes": "Wah confirmed as a Vox (Clapton, 1970; model disputed); guitar and amp not tied to this track (Fool SG and a Marshall by era, unknown). The tone file describes a fixed-filter wah in the verses and full sweeps in the solo, so this preset carries the parked sound: factory WAH VO WAH (V846 model) at PEDAL POSITION 55, before the amp, on CTL1; the rocked wah of the solo is the real Vox pedal in U03-4. The parked position is a guess: move PEDAL POSITION 40-70 by ear. BRIT STACK at moderate gain with the woman-tone EQ of U03-1. Overdubbed, doubled guitars on the record cannot be reproduced by one guitar.",
       "effects": [
         {
@@ -804,7 +804,7 @@
       "guitar": "Position 1, volume 10, tone 6 (position 4 for a softer outro)",
       "live": "Rock the real Vox V847-A wah (it sits before the GX-100, as on the original, wah before drive). Loaded louder than U03-3 (+3 dB). CTL1 adds sustain for the outro. After the solo press memory 11.",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#white-room-wheels-of-fire-1968",
+      "source": "tones/cream-clapton.md#white-room-wheels-of-fire-1968",
       "notes": "Full wah sweeps in the solo on a Vox (confirmed; model disputed: V846 or Clyde McCoy type). The user's V847-A is a close relative, so no internal WAH block. Fat Marshall gain behind it: BRIT STACK a bit hotter than U03-3; mids slightly lower than the rhythm so the wah peak cuts; tone knob higher than in U03-3 because the wah already darkens the heel position. Guitar and amp by era only (unknown for this track). Louder than U03-3 by PARAMETRIC EQ LEVEL +3 dB.",
       "effects": [
         {
@@ -918,7 +918,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 5 (or position 2)",
       "live": "Rhythm as loaded. CTL1 adds a push for the woman-tone fills between vocal lines (roll the tone down for them). Solo: press memory 14 (BREW SOLO).",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#strange-brew-disraeli-gears-1967",
+      "source": "tones/cream-clapton.md#strange-brew-disraeli-gears-1967",
       "notes": "Guitars disputed (Les Paul Custom through a Fender Twin for the rhythm, hedged; SG for the lead overdubs); amp unknown (Marshall stacks for the album generally). Dry, close sound per the tone file. BRIT STACK at a lower gain than Sunshine (GAIN 52) per the proposal; if the record's rhythm sounds cleaner to you, the Twin claim points to TWIN COMBO (a live trial, not the proposal). Tone 5 per the proposal. Dry: small ROOM, lower level than the Sunshine presets. CTL1 X DISTORTION is a live addition.",
       "effects": [
         {
@@ -1020,7 +1020,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 2 (woman tone); alternative position 1 with tone 0",
       "live": "Loaded louder than U04-1 (+3 dB). CTL1 adds sustain for the long bends. After the solo press memory 13.",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#strange-brew-disraeli-gears-1967",
+      "source": "tones/cream-clapton.md#strange-brew-disraeli-gears-1967",
       "notes": "Woman tone (Clapton's 1968 demo, confirmed): humbucker, volume 10, tone at 0-1 into a cranked Marshall, which rebuilds treble and sustain. Lead overdubs 'thought to' be the SG (hedged); amp unknown, Marshall by album. Rounded, vocal, sustained, with Albert King bends (the solo is adapted from 'Oh Pretty Woman'): copy the sustain and vowel, not the phrasing. BRIT STACK hot with high BASS and MIDDLE, EQ low-mid +3 dB for the single-coil neck (see U03-2), HIGH CUT 8 kHz as the proposal's extra roll-off if the guitar tone knob stays too bright. Dry, close room. Louder than U04-1 by PARAMETRIC EQ LEVEL +3 dB.",
       "effects": [
         {
@@ -1134,7 +1134,7 @@
       "guitar": "Position 3 (middle), volume 10, tone 8; position 4 for a rounder riff",
       "live": "Riff as loaded; it is edge of breakup, so guitar volume 8 cleans it. CTL1 adds a push for the solo with a small level lift.",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#cocaine-slowhand-1977",
+      "source": "tones/cream-clapton.md#cocaine-slowhand-1977",
       "notes": "Blackie Strat (likely), middle pickup (third-party site): the user's Strat single coils match the original closely here. Amp for this track unknown; Clapton's 1976 favourite was a Music Man HD-130 (no GX-100 model), Twin Reverb tied to Blackie in general: TWIN COMBO per the proposal, pushed to the edge of breakup with mids up (dry, mid-heavy, less gain than most covers). Mild COMPRESSOR and a touch of ROOM per the proposal. George Terry's rhythm guitar is a second part not covered. Clean-ish amp: match the level to U01-1 by ear. CTL1 X DISTORTION is a live addition for the solo.",
       "effects": [
         {
@@ -1248,7 +1248,7 @@
       "guitar": "Position 2 (Strat bridge stand-in), volume 10, tone 10; slide lines on position 1",
       "live": "Riff and leads as loaded. CTL1 adds the rotary speaker for the riff just before the band enters; press again when the band comes in.",
       "memory_level": 100,
-      "source": "knowledge/tones/cream-clapton.md#layla-layla-and-other-assorted-love-songs-1970",
+      "source": "tones/cream-clapton.md#layla-layla-and-other-assorted-love-songs-1970",
       "notes": "Clapton's Strat 'Brownie' and Allman's gold-top Les Paul (Ron Albert, confirmed) through small Fender amps (Champs, Princeton or Vibro-Champ: disputed). DELUXE COMBO, the smallest Fender model, cranked for the compressed small-amp drive, with a low X DISTORTION push always on for the sustain. Position 2 stands in for the Strat bridge pickup (none on an HSS). CTL1: factory ROTARY for the Fender Vibratone on the riff intro (likely, one source); the Vibratone is a single rotating drum, so ROTOR/HORN favours the rotor (raw 20); speed unknown, FAST chosen by ear. Two harmonised guitars and Allman's slide cannot be reproduced by one guitar; the record is pitched slightly sharp. The piano coda is not a guitar preset.",
       "effects": [
         {

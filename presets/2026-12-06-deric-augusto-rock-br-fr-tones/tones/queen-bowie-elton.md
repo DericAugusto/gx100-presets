@@ -2,7 +2,7 @@
 Updated 2026-12-06. Guitarists: Brian May (Queen, Under Pressure), Mick Wayne (Space Oddity electric), Mick Ronson
 (Starman), Davey Johnstone (Rocket Man); David Bowie plays acoustic 12-string on his songs. Slots: U29-1 KILLER QUEEN,
 U29-2 SOMEBODY LOVE, U29-3 BOHEMIAN SOLO, U29-4 BOHEMIAN HEAVY, U30-1 SPACE ODDITY, U30-2 STARMAN, U30-3 ROCKET MAN,
-U30-4 UNDER PRESSURE (names from docs/presets.md). Producers/engineers: Roy Thomas Baker (Queen, to 1975), Queen + Mike
+U30-4 UNDER PRESSURE (slot names of this library's [`bank-map.md`](../bank-map.md)). Producers/engineers: Roy Thomas Baker (Queen, to 1975), Queen + Mike
 Stone (1976), Gus Dudgeon (Space Oddity, Rocket Man), Ken Scott (Starman, Honky Chateau engineer), Dave Richards (Under
 Pressure). Many per-song details (knob settings, exact guitar of Wayne/Johnstone) are NOT documented; marked unknown.
 

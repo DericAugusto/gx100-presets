@@ -1,5 +1,5 @@
 # US classic rock: guitar tones
-Updated 2026-12-06. Guitarists: Billy Gibbons (ZZ Top), Allen Collins and Gary Rossington (Lynyrd Skynyrd), Kerry Livgren and Rich Williams (Kansas), Don Felder and Joe Walsh (Eagles), Lindsey Buckingham (Fleetwood Mac). Slots: U18-1 LA GRANGE, U18-2 FREEBIRD INTRO, U18-3 FREEBIRD SOLO, U18-4 CARRY ON, U19-1 HOTEL CALI, U19-2 HOTEL SOLO, U19-3 DREAMS, U19-4 THE CHAIN (names from docs/presets.md). Kansas and Fleetwood Mac have the weakest documentation: many "unknown" cells.
+Updated 2026-12-06. Guitarists: Billy Gibbons (ZZ Top), Allen Collins and Gary Rossington (Lynyrd Skynyrd), Kerry Livgren and Rich Williams (Kansas), Don Felder and Joe Walsh (Eagles), Lindsey Buckingham (Fleetwood Mac). Slots: U18-1 LA GRANGE, U18-2 FREEBIRD INTRO, U18-3 FREEBIRD SOLO, U18-4 CARRY ON, U19-1 HOTEL CALI, U19-2 HOTEL SOLO, U19-3 DREAMS, U19-4 THE CHAIN (slot names of this library's [`bank-map.md`](../bank-map.md)). Kansas and Fleetwood Mac have the weakest documentation: many "unknown" cells.
 
 ## Rig by era
 | Era / album | Guitars | Amps | Effects | Studio | Confidence |

@@ -11,7 +11,7 @@ Rules for this file: levels as in `README.md`. "snippet" after a source number m
 text was read (page blocked or not opened). Knob values from tone-guide sites are not given as facts. GX-100
 verified effects (`spec/effects.json`): COMPRESSOR, X DISTORTION, AIRD PREAMP, NOISE SUPPRESSOR, PARAMETRIC
 EQ, ANALOG DELAY, REVERB. Anything else below is marked (unverified) and needs a real-preset comparison
-(`docs/verification.md`). AIRD PREAMP TYPE names: see `sound-design.md`. Strat HSS positions: 1 bridge
+(`docs/verification.md`). AIRD PREAMP TYPE names: see `knowledge/gx100/sound-design.md`. Strat HSS positions: 1 bridge
 humbucker, 2 bridge+middle, 3 middle, 4 middle+neck, 5 neck.
 
 ## Amp families (reference for U42-U44)
@@ -153,7 +153,7 @@ humbucker, 2 bridge+middle, 3 middle, 4 middle+neck, 5 neck.
 | Reference players | No player-based interview found for acoustic simulation; only product pages and forums | unknown | 35, 47 |
 
 ### For our rig (proposal, not verified)
-- ACOUSTIC SIM (modes mirror the AC-3: Standard = dreadnought, Jumbo = more low end and sparkle, Enhanced = sharper attack for fingerstyle): AC GUITAR SIM (unverified; its parameters are in `effect-parameters.md`) first in the chain, then AIRD PREAMP TYPE TRANSPARENT (verified), PARAMETRIC EQ (verified) with a mid cut and treble lift, REVERB ROOM (verified). Position 2 or 4. Fingerstyle: COMPRESSOR light; acoustic bright: raise presence and BRIGHT SW; acoustic warm: neck position 5, lower treble.
+- ACOUSTIC SIM (modes mirror the AC-3: Standard = dreadnought, Jumbo = more low end and sparkle, Enhanced = sharper attack for fingerstyle): AC GUITAR SIM (unverified; its parameters are in `knowledge/gx100/effect-parameters.md`) first in the chain, then AIRD PREAMP TYPE TRANSPARENT (verified), PARAMETRIC EQ (verified) with a mid cut and treble lift, REVERB ROOM (verified). Position 2 or 4. Fingerstyle: COMPRESSOR light; acoustic bright: raise presence and BRIGHT SW; acoustic warm: neck position 5, lower treble.
 - Pitfall: a magnetic Strat will not match a flat-top; AC RESONANCE (unverified) is meant for piezo pickups.
 
 ## U49 Fuzz and noise - FUZZ, OCTAVE FUZZ, EXPERIMENT, NOISE

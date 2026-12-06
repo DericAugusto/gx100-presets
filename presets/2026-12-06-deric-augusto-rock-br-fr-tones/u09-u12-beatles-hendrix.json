@@ -4,7 +4,7 @@
     "Vox wah: parked fully back (heel) when not used; rock it only where the live line says so. No memory in these banks has a WAH block.",
     "EXP1 (GX-100 #17) is a volume pedal in every preset: keep it toe down (full volume).",
     "Tuning: U09 and U10 standard pitch (U10-3 see its guitar line). U11 and U12 (Hendrix): tune the Strat down a half step (Eb) to play with the records.",
-    "Loudness: rhythm presets use AIRD LEVEL 65 as in U01; solo presets (U10-2, U10-4, U11-3, U11-4, U12-2) add +3 dB with PARAMETRIC EQ LEVEL. Clean and acoustic presets (U10-1, U10-3, U11-1, U11-2) and the fuzz presets: match them by ear at the first listening test and log it in knowledge/rig-calibration.md."
+    "Loudness: rhythm presets use AIRD LEVEL 65 as in U01; solo presets (U10-2, U10-4, U11-3, U11-4, U12-2) add +3 dB with PARAMETRIC EQ LEVEL. Clean and acoustic presets (U10-1, U10-3, U11-1, U11-2) and the fuzz presets: match them by ear at the first listening test and log it in corrections.md."
   ],
   "template_memory": 200,
   "protected_slots": [
@@ -28,7 +28,7 @@
       "guitar": "Position 4 (neck + middle), volume 8, tone 10; position 2 for a brighter, Rickenbacker-like jangle",
       "live": "As loaded for the strummed rhythm; it edges up when you dig in. CTL1 adds a small push for the 'aah' build-ups and the last chorus (press again to leave).",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#twist-and-shout-please-please-me-1963",
+      "source": "tones/beatles.md#twist-and-shout-please-please-me-1963",
       "notes": "Rickenbacker 325 and Gretsch Duo Jet into Vox AC30 (with add-on treble boost) or AC15, recorded live in Studio 2 with distant mics; knob settings unknown. DIAMOND AMP (AC30) just below breakup with BRIGHT ON for the treble boost; light COMPRESSOR stands in for the desk TD114 compression; EQ HIGH CUT 8 kHz for the 1963 tape top. Short PLATE for the EMT plate/chamber. Guitar volume 8 keeps it at the edge; at 10 it breaks up a little more. Pickups unknown: Strat single coils are the nearest. CTL1 push is a live addition (the record has no pedal).",
       "effects": [
         {
@@ -141,7 +141,7 @@
       "guitar": "Rhythm: position 4, volume 10, tone 6 (Casino neck P-90 warmth). Coda lead: position 1, tone 8",
       "live": "Rhythm as loaded, play it restrained and dry. CTL1 for Harrison's coda lead lines (switch to position 1); press again to leave.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#come-together-abbey-road-1969",
+      "source": "tones/beatles.md#come-together-abbey-road-1969",
       "notes": "Casino rhythm sound is disputed: DI into the desk with Fairchild/RS124 compression and preamp clipping (one secondary source) or Fender Twins (forum citing Recording The Beatles). Middle road: DELUXE COMBO at light breakup with a firmer COMPRESSOR, almost no room ('very dry and close, zero space'). The famous slapback is on the vocal and claps, not the guitar, so no delay. Coda lead was Harrison's Les Paul; CTL1 X DISTORTION adds the drive, the coda swirl is undocumented and not added. Clean-ish amp: match level by ear.",
       "effects": [
         {
@@ -254,7 +254,7 @@
       "guitar": "Position 2 (inner coil + middle), volume 10, tone 10; pick close to the bridge. Position 3 for a thinner riff",
       "live": "Riff and rhythm as loaded. CTL1 for the solo and the rising middle section; press again for the riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#day-tripper-single-1965",
+      "source": "tones/beatles.md#day-tripper-single-1965",
       "notes": "Vox AC30/AC50 on a bright driven-clean to light crunch; the guitar is unknown (Casinos arrived only in 1966, Strats were in use), so the Strat position 2 is a fair match. DIAMOND AMP mid-crunch, EQ lift at 2.5 kHz for the bridge bite, light COMPRESSOR for EMI's compression. Do not add more gain: the riff is clean-ish crunch. CTL1 X OVERDRIVE at low drive is the proposal's light boost for the solo (a live addition: no pedal on the record).",
       "effects": [
         {
@@ -367,7 +367,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 8-10",
       "live": "As loaded for the whole song. CTL1 adds a short modulated double (ADT-like) for the intro and the thick double-tracked feel; press again for a tighter sound.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#revolution-single-1968",
+      "source": "tones/beatles.md#revolution-single-1968",
       "notes": "Confirmed: no amp, guitars DI'd into overdriven EMI REDD desk preamps, one into another, double-tracked. Two stages here too: X DISTORTION (high drive, treble up, bottom cut) into AIRD TRANSPARENT pushed to GAIN 40, mild COMPRESSOR before. Fizz is the point; the Marshall speaker still filters some top, so EQ keeps a 3.15 kHz lift and HIGH CUT 12.5 kHz. Higher gate (35) for the gated feel. The CTL1 doubler (30 ms delay with modulation) only approximates hand double-tracking. Level of this chain is a guess: match by ear.",
       "effects": [
         {
@@ -497,7 +497,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 8",
       "live": "As loaded: acoustic simulation for the strummed chords. CTL1 turns the simulation off for a plain clean electric (if the room needs body); press again to return.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#while-my-guitar-gently-weeps-white-album-1968",
+      "source": "tones/beatles.md#while-my-guitar-gently-weeps-white-album-1968",
       "notes": "Original: Gibson J-200 acoustic, miked. AC GUITAR SIM (factory effect) on a TRANSPARENT clean amp approximates it; a Strat through a sim never fully has the acoustic top, and the Marshall speaker trims the sparkle (EQ +2 dB at 5 kHz compensates). LOW/HIGH of the sim are raw values (50 = 0). Compressor for an even strum, PLATE for the studio space. Level of the sim and clean amp is a guess: match by ear.",
       "effects": [
         {
@@ -606,7 +606,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 8-10, tone 5",
       "live": "As loaded for fills and the solo, with the slow ADT-style wobble. CTL1 adds a small push for the long outro solo; press again to leave. Vibrato by hand, soft attack.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#while-my-guitar-gently-weeps-white-album-1968",
+      "source": "tones/beatles.md#while-my-guitar-gently-weeps-white-album-1968",
       "notes": "Clapton played Harrison's Les Paul 'Lucy' with the Beatles' gear; amp disputed (Guitar World: Deluxe Reverb almost full). DELUXE COMBO driven, warm (treble and presence down, tone 5 on the guitar), EQ low-mid +3 dB for the Les Paul weight, LEVEL +3 dB for the solo. The wobble on the record is ADT with a varied oscillator at the mix (confirmed), not a pedal: CHORUS (factory) slow and shallow, 6 ms pre-delay, stands in for it. The CTL1 push is a live addition.",
       "effects": [
         {
@@ -734,7 +734,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 7. Standard tuning in D shapes; the Let It Be album version runs slow (about Db), Naked is at true pitch: tune to the version you play along with",
       "live": "As loaded for the fingerpicked and strummed part. CTL1 adds a slow, shallow vibrato for a dreamy wobble (e.g. 'Jai guru deva' lines); press again to remove.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#across-the-universe-1968-70",
+      "source": "tones/beatles.md#across-the-universe-1968-70",
       "notes": "Original: acoustic (Martin D-28 or a Gibson, disputed), miked, with ambience and tape-speed changes. AC GUITAR SIM (factory) on a TRANSPARENT clean amp, light compressor, low hall reverb (proposal). The record's 'vibrato effect' is unexplained (studio ambience/ADT details unknown): CTL1 VIBRATO is an approximation, use it sparingly. Sitar/tambura drone cannot be played on one guitar. Level of the sim is a guess: match by ear.",
       "effects": [
         {
@@ -854,7 +854,7 @@
       "guitar": "Single solo: position 2, volume 10, tone 8 (Telecaster-like). Album solo: position 1, tone 10",
       "live": "Loaded = single version (Leslie swirl). Press CTL1 before the solo for the album version (Leslie off, raw drive), press again to return. Choose the version of the record you play with.",
       "memory_level": 100,
-      "source": "knowledge/tones/beatles.md#let-it-be-1969-70",
+      "source": "tones/beatles.md#let-it-be-1969-70",
       "notes": "Two documented solos: single (30 Apr 1969) Rosewood Telecaster through a Leslie 147RV (confirmed); album (4 Jan 1970) raw, biting, distorted, likely Les Paul 'Lucy', amp unknown. Kept apart, one per CTL1 state, so the sounds do not blur. DELUXE COMBO light breakup for both (band amps were Twin Reverbs; the Leslie's own amp adds grit, ROTARY DRIVE 20). ROTARY (factory) SLOW with DIRECT MIX 0, as the guitar went only through the Leslie; fast or slow speed is unknown. Album: X DISTORTION DRIVE 45 for the strident drive. EQ LEVEL +3 dB: a solo preset.",
       "effects": [
         {
@@ -987,7 +987,7 @@
       "guitar": "Position 4 (neck + middle, the 'between neck and middle' setting), guitar volume 6-7 for the verses, tone 10. Tune down a half step (Eb), as Hendrix did; otherwise you play 100 cents sharp against the record.",
       "live": "Verses with the guitar volume back; for the solo go to U11-4. CTL1 adds a gentle slow rotary shimmer if you want it on the intro; press again to remove.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#little-wing-axis-bold-as-love-1967",
+      "source": "tones/hendrix.md#little-wing-axis-bold-as-love-1967",
       "notes": "Strat in the in-between position into a Marshall at low gain; Kramer: the tones came from the guitar volume knob, the amp stayed set (confirmed). BRIT STACK at moderate gain, which cleans up at guitar volume 6-7. Knob settings are unknown (web values are reconstructions). The homemade Leslie is documented on the lead, so the rhythm is dry by default and the CTL1 ROTARY (factory) is an option. Uni-Vibe (CLASSIC VIBE) not used: first used in 1969, after this record. Glockenspiel and vocal Leslie are not guitar parts. Clean-ish: match level by ear.",
       "effects": [
         {
@@ -1092,7 +1092,7 @@
       "guitar": "Position 4, volume 8, tone 10. Eb tuning presumed (album norm, not stated for this song)",
       "live": "Verses as loaded. CTL1 adds a Fuzz Face for the louder chorus lines and riffs; with the fuzz on, the guitar volume shapes the gain. For the solo and coda go to U11-3.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#bold-as-love-axis-bold-as-love-1967",
+      "source": "tones/hendrix.md#bold-as-love-axis-bold-as-love-1967",
       "notes": "Strat into a Marshall; pickup, amp settings and the verse effects are undocumented. BRIT STACK low gain for a soft, round clean. Forum opinion says the verses are fuzz with the guitar volume down: CTL1 '60S FUZZ (factory) lets you try it. The verse 'chorus-like movement' is only a listening description, so no modulation is added. Clean-ish: match level by ear.",
       "effects": [
         {
@@ -1195,7 +1195,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 10. Eb tuning presumed",
       "live": "Solo as loaded. At the coda (drum break and guitar ride-out) press CTL1 for the slow, deep flanging that imitates the tape phasing; press again to stop.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#bold-as-love-axis-bold-as-love-1967",
+      "source": "tones/hendrix.md#bold-as-love-axis-bold-as-love-1967",
       "notes": "Sustained, singing fuzz in the upper register. No source ties a specific fuzz to this solo; the Axis Fuzz (Fuzz Face-like) was first used in these sessions, so '60S FUZZ (factory) into a BRIT STACK at medium gain. The coda's stereo tape phasing (Chkiantz, confirmed; drums or guitar disputed) is approximated by a mono FLANGER (factory), slow and deep, LFO-swept (EXP1 stays volume). EQ LEVEL +3 dB: a solo preset. Fuzz level is a guess: match by ear.",
       "effects": [
         {
@@ -1311,7 +1311,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 10. Tune down a half step (Eb), as Hendrix did; otherwise you play 100 cents sharp against the record.",
       "live": "Solo as loaded, louder than U11-1. CTL1 turns the rotary off for a dry lead; press again to bring it back.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#little-wing-axis-bold-as-love-1967",
+      "source": "tones/hendrix.md#little-wing-axis-bold-as-love-1967",
       "notes": "Lead through a tiny homemade Leslie (Kramer: a 6-7 inch speaker on a Meccano chassis, rubber-band motor; confirmed), much louder and thicker than the verses. Same BRIT STACK idea as U11-1 with a bit more gain (Hendrix rolled the guitar volume up), ROTARY (factory) SLOW with some DIRECT MIX so it stays a quiet, small swirl, not fast. Fuzz use is unknown and not added. EQ LEVEL +3 dB: a solo preset.",
       "effects": [
         {
@@ -1415,7 +1415,7 @@
       "guitar": "Position 4, volume 8, tone 7. Eb tuning presumed (Hendrix norm, not stated for this song)",
       "live": "As loaded with the 350 ms echo. CTL1 turns the echo off for a tighter live mix; press again to bring it back. For the solos go to U12-2.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#all-along-the-watchtower-electric-ladyland-1968",
+      "source": "tones/hendrix.md#all-along-the-watchtower-electric-ladyland-1968",
       "notes": "Rhythm electric: dark, mid-heavy, restrained, under the acoustics; amp undocumented. BRIT STACK crunch with bass and mids up, treble and presence down, EQ HIGH CUT 6.3 kHz. The ~350 ms tape echo with 3-4 repeats and delayed reverb is Owsinski's by-ear analysis of the mix (likely): ANALOG DELAY 350 ms, low level, and PLATE with 40 ms pre-delay. The 12-string and acoustic basic tracks cannot be reproduced.",
       "effects": [
         {
@@ -1521,7 +1521,7 @@
       "guitar": "Position 1 for the straight and slide solos (closest to the Flying V Kramer remembers), position 4 or 5 for the wah solo and the last 'rhythm solo' (Strat). Volume 10. Eb tuning presumed",
       "live": "Solo 1 as loaded. Solo 2 slide (lighter, knife or bottle on the record): CTL1 on for more sustain. Solo 3 after the 'Hey!': rock the real Vox wah. Last eight bars: wah parked back, CTL1 off, guitar volume 8 for the slightly overdriven sound.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#all-along-the-watchtower-electric-ladyland-1968",
+      "source": "tones/hendrix.md#all-along-the-watchtower-electric-ladyland-1968",
       "notes": "Each solo has its own sound on the record; one preset with CTL1 and the real Vox wah covers them (no WAH block). Strat vs Flying V for the solos is disputed; amp undocumented. BRIT STACK at medium-high gain, light COMPRESSOR for the hard tape compression Kramer describes, the same 350 ms echo and delayed PLATE as U12-1. No fuzz: none documented on this track. Wah model unknown (Vox type likely). EQ LEVEL +3 dB: a solo preset.",
       "effects": [
         {
@@ -1651,7 +1651,7 @@
       "guitar": "Position 2, volume 10, tone 10 (the solo was a Telecaster bridge pickup); position 1 for a fatter riff. Eb tuning presumed (album norm, not stated for this song)",
       "live": "Riff and verses as loaded (Fuzz Face). Press CTL1 for the solo (adds the octave fuzz), press again after it. Use the guitar volume to clean up between riffs.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#purple-haze-are-you-experienced-1967",
+      "source": "tones/hendrix.md#purple-haze-are-you-experienced-1967",
       "notes": "Riff: Fuzz Face into a Marshall Super Lead (confirmed); solo: the first Octavia on record, with a Fuzz Face (Shapiro) or a booster (Mayer), on a borrowed Telecaster. '60S FUZZ (factory) always on into BRIT STACK at medium gain; CTL1 adds OCT FUZZ, placed first because a switch toggles the first FUZZ in the chain (so the order is Octavia into Fuzz Face). OCT FUZZ only approximates the Octavia's octave-up wave shaping, and the Strat will not match the Tele exactly. The varispeed outro cannot be reproduced. Fuzz levels are a guess: match by ear.",
       "effects": [
         {
@@ -1767,7 +1767,7 @@
       "guitar": "Position 2, volume 10, tone 10; position 1 for a fatter riff. Eb tuning presumed (album norm)",
       "live": "Intro: hold the bent note and let the feedback rise (FEEDBACKER always on). Riff as loaded. CTL1 for the solo (+3 dB and a mid push); press again after it.",
       "memory_level": 100,
-      "source": "knowledge/tones/hendrix.md#foxy-lady-are-you-experienced-1967",
+      "source": "tones/hendrix.md#foxy-lady-are-you-experienced-1967",
       "notes": "Fuzz Face in front of a Marshall Super Lead into four cabinets, one U67 about eight feet away in a large room at CBS (confirmed mic and cabs; fuzz likely; settings unknown). '60S FUZZ (factory) high, BRIT STACK at lowish gain so the fuzz does the work, a slightly bigger ROOM for the distant mic. The intro feedback came from the loud amp, not a pedal; the 1x12 at home volume will not give it, so a FEEDBACKER (NORMAL mode, DEPTH 45, always on, first in the chain into the fuzz) makes held notes bloom into feedback; lower DEPTH or switch it off in Tone Studio if held riff chords bloom too much. Gate threshold 22 so the feedback tails are not cut. CTL1 turns on a first PARAMETRIC EQ (+3 dB, +2 dB at 1 kHz) as the solo push. Fuzz level is a guess: match by ear. FEEDBACKER TRIGGER ON: the parameter guide says feedback is applied only when TRIGGER is ON; never heard on this rig, check it first (DEPTH sets how readily it starts).",
       "effects": [
         {

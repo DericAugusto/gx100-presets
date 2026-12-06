@@ -20,7 +20,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 7; pick softly",
       "live": "Interlude arpeggios as loaded. CTL1 turns the chorus off (dry JC-120) to compare; the record's chorus is likely, not confirmed. For the harmony melody that follows, press U22-3.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#master-of-puppets-master-of-puppets-1986---slots-u22-1-puppets-clean-u22-2-puppets-rhythm-u22-3-puppets-solo",
+      "source": "tones/metal.md#master-of-puppets-master-of-puppets-1986---slots-u22-1-puppets-clean-u22-2-puppets-rhythm-u22-3-puppets-solo",
       "notes": "JC-120 with chorus follows the book-derived claim that Hetfield's studio rig used a JC-120 for clean parts since Ride the Lightning; no interview names the amp or chorus for this section (unknown for this song). Who plays the clean chords is disputed. Gain low so arpeggios stay clean on position 4; a light chorus (factory CHORUS) and a short room reverb (the Quantec short room at the mix, likely). Clean level: match to U22-2 by ear. The record stacks several guitars and a harmony line that one preset cannot reproduce.",
       "effects": [
         {
@@ -126,7 +126,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "As loaded for all rhythm parts; strict down-picking. CTL1 adds a Tube Screamer push for the melodic harmony lines inside the song (small level jump).",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#master-of-puppets-master-of-puppets-1986---slots-u22-1-puppets-clean-u22-2-puppets-rhythm-u22-3-puppets-solo",
+      "source": "tones/metal.md#master-of-puppets-master-of-puppets-1986---slots-u22-1-puppets-clean-u22-2-puppets-rhythm-u22-3-puppets-solo",
       "notes": "Mesa Mark IIC+ preamp into a Marshall power amp (confirmed). BG COMBO (Mesa combo lead) is the nearest model to a Mark; RECTI STACK is the alternative if it sounds too loose. Mark settings in the sources are for Battery and disputed (bass 2, middle 4, treble 7, presence 4.5): BASS 25, MIDDLE 40, TREBLE 65, PRESENCE 45. The 5-band V curve (boost 80 and 240 Hz, cut 2.2 and 6.6 kHz per one source) is done with PARAMETRIC EQ but keeps 800 Hz (pitfall in the tone file): low-mid 250 Hz +2, cut 2.00 kHz -3, HIGH CUT 8 kHz to tame fizz on the 1x12. No pedal on the original rhythm; the CTL1 T-SCREAM is a live addition (Hammett's solo pedal). Noise suppressor 40 for high gain. The original is four to eight stacked guitars: one preset sounds thinner. Standard E (tape sped up slightly).",
       "effects": [
         {
@@ -230,7 +230,7 @@
       "guitar": "Position 1, volume 10, tone 10 (Hammett's Jackson Randy Rhoads V)",
       "live": "Rock the Vox wah where Hammett uses it (in and out on some passages). CTL1 removes the delay for the tight harmony lines.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#master-of-puppets-master-of-puppets-1986---slots-u22-1-puppets-clean-u22-2-puppets-rhythm-u22-3-puppets-solo",
+      "source": "tones/metal.md#master-of-puppets-master-of-puppets-1986---slots-u22-1-puppets-clean-u22-2-puppets-rhythm-u22-3-puppets-solo",
       "notes": "Hammett: Jackson Randy Rhoads V into the Mark IIC+/Marshall rig (confirmed), Tube Screamer on hand (likely). Same BG COMBO as U22-2 with more gain and mids (thicker, brighter than the rhythm per the tone file), factory OVERDRIVE T-SCREAM at low drive as the boost. Louder by PARAMETRIC EQ LEVEL +3 dB. Short ANALOG DELAY and small room from the tone file proposal; delay on the solo is not documented. Who plays the clean-section melody (Hetfield or Hammett) is disputed; this preset covers both. The backward guitars are not reproduced.",
       "effects": [
         {
@@ -352,7 +352,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 7; pick softly (Hammett played softly to stay in tune)",
       "live": "As loaded for the clean verses. CTL1 turns the chorus off for a drier clean to compare. Heavy section: press U23-1; solos: U23-2.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#fade-to-black-ride-the-lightning-1984---slots-u22-4-fade-clean-u23-1-fade-heavy-u23-2-fade-solo",
+      "source": "tones/metal.md#fade-to-black-ride-the-lightning-1984---slots-u22-4-fade-clean-u23-1-fade-heavy-u23-2-fade-solo",
       "notes": "Clean chain is unknown for this song: Hammett only describes a 'very Dire Straits-type sound' (a sound comparison, not gear). Tone file proposal: position 4, gain near zero, DELUXE COMBO, light chorus, short reverb (reverb used early on the album, unsourced). COMPRESSOR light for the even, soft arpeggios (Dire Straits-like, an addition). The record runs about 22 cents sharp (tape speed). Clean level: match to U23-1 by ear. The acoustic guitar is not covered.",
       "effects": [
         {
@@ -469,7 +469,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "As loaded. CTL1 adds a Tube Screamer push for the tighter outro riffing and the harmony lines.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#fade-to-black-ride-the-lightning-1984---slots-u22-4-fade-clean-u23-1-fade-heavy-u23-2-fade-solo",
+      "source": "tones/metal.md#fade-to-black-ride-the-lightning-1984---slots-u22-4-fade-clean-u23-1-fade-heavy-u23-2-fade-solo",
       "notes": "Borrowed Danish 100 W Marshall (likely); model and knobs unknown (fan sites guess a JCM800 2203 at gain 6-8). MAXIMUM (higher-gain vintage Marshall) at medium-high gain, mids kept (no scoop: this is the 1984 Marshall sound, not the 1986 Mesa recipe). Hetfield's last distortion pedal was on this album (pedal unknown, not tied to this track), so the CTL1 T-SCREAM push is an approximation. PARAMETRIC EQ adds the Explorer's low-mid weight the Strat lacks.",
       "effects": [
         {
@@ -573,7 +573,7 @@
       "guitar": "Position 5 (neck), volume 10, tone 8 (Hammett used the neck pickup 'to get that warm sound')",
       "live": "Intro and middle solos as loaded (parked wah). CTL1 removes the parked wah for an open voice (try it on the long final solo). Keep the real Vox wah parked at heel.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#fade-to-black-ride-the-lightning-1984---slots-u22-4-fade-clean-u23-1-fade-heavy-u23-2-fade-solo",
+      "source": "tones/metal.md#fade-to-black-ride-the-lightning-1984---slots-u22-4-fade-clean-u23-1-fade-heavy-u23-2-fade-solo",
       "notes": "Hammett: black Flying V, neck pickup (confirmed), wah 'all the way in the up position' (confirmed), Tube Screamer on the album solos (likely, not tied to this track), Marshall amp. Parked wah = internal WAH CRY WAH at a fixed PEDAL POSITION 60, a nasal mid hump; 'up position' is ambiguous (toe or heel), so try PEDAL POSITION 40-80 by ear. MAXIMUM with T-SCREAM at low drive, noise suppressor for the neck single coil. Louder by PARAMETRIC EQ LEVEL +3 dB. Delay and plate are the tone file proposal; the first solo is doubled and the middle solo harmonised on the record (one guitar here).",
       "effects": [
         {
@@ -706,7 +706,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 10",
       "live": "Gallop rhythm as loaded. CTL1 adds a clean boost (MXR Micro Amp idea) for the twin-lead harmony riff.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#the-trooper-iron-maiden-piece-of-mind-1983---slots-u23-3-trooper-rhythm-u23-4-trooper-solo",
+      "source": "tones/metal.md#the-trooper-iron-maiden-piece-of-mind-1983---slots-u23-3-trooper-rhythm-u23-4-trooper-solo",
       "notes": "Four 50 W Marshalls in a big wooden room (confirmed); knobs unknown. BRIT STACK (Plexi) at medium-high gain, GAIN SW HIGH, mid-forward EQ (low-mid 500 Hz +2) for the Destroyer/SG humbucker voice; no pedal on the rhythm (tone file). Rhythm double-tracked on the record (one guitar here). Room reverb for the wooden room; a slapback on rhythm is a forum opinion only, not used. CTL1 BOOSTER CLEAN BOOST is Smith's solo-boost Micro Amp used for the harmony riff (an addition); keep its jump small (match by ear, EFFECT LEVEL 55-65). Harmony needs two guitars.",
       "effects": [
         {
@@ -810,7 +810,7 @@
       "guitar": "Smith: position 1, volume 10. Murray: position 4 (neck + middle), volume 10",
       "live": "Smith's solo as loaded (T-SCREAM). At 2:35 switch the guitar to position 4 and press CTL1: T-SCREAM off, MXR Distortion+ on for Murray's solo.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#the-trooper-iron-maiden-piece-of-mind-1983---slots-u23-3-trooper-rhythm-u23-4-trooper-solo",
+      "source": "tones/metal.md#the-trooper-iron-maiden-piece-of-mind-1983---slots-u23-3-trooper-rhythm-u23-4-trooper-solo",
       "notes": "Smith used a Tube Screamer and Micro Amp for solo boosts; Murray an MXR Distortion Plus, FET booster and graphic EQ (gear lists confirmed, not documented per track). Smith's guitar on the track is unknown (SG or Destroyer). CTL1 swaps the factory OVERDRIVE T-SCREAM for the factory DISTORTION DIST+. Murray's '57 Strat had a Super Distortion bridge, but the tone file proposes position 4 for his Strat voice; try position 1 if it sounds too thin. Louder by PARAMETRIC EQ LEVEL +3 dB; short delay and room from the proposal.",
       "effects": [
         {
@@ -951,7 +951,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 7 (avoid ice-pick treble); volume 6-7 for the sparse intro chords",
       "live": "As loaded. CTL1 adds a light X DISTORTION push for the lead fills between vocal lines. Solos: U24-2.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
+      "source": "tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
       "notes": "SG Special (P90) with a modified Rangemaster into a 100 W Laney Supergroup, bass 0, middle, treble, presence 10 (confirmed). Factory BOOSTER TREBLE BOOST as the Rangemaster (cuts bass, hollow honk), then BRIT STACK (no Laney model; the Supergroup is Plexi-like) at moderate gain: less gain than people expect. BASS 15, MIDDLE 75, TREBLE 70, PRESENCE 70 follow the Laney settings without making the 1x12 harsh. Not scooped; low-mid 500 Hz +2. The siren and sped-up ending are studio additions. Recording runs a little sharp; standard E.",
       "effects": [
         {
@@ -1068,7 +1068,7 @@
       "guitar": "Position 1, volume 10, tone 8",
       "live": "Solos as loaded. CTL1 adds a light X DISTORTION push for more sustain on long bends. Rock the real Vox wah only if wanted (wah not tied to this song).",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
+      "source": "tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
       "notes": "Same rig as U24-1 (confirmed), solos improvised live in the studio. Tone file: same chain with a slight volume boost, no extra delay: PARAMETRIC EQ LEVEL +3 dB, gain a little higher. CTL1 is a live addition for sustain. No delay.",
       "effects": [
         {
@@ -1185,7 +1185,7 @@
       "guitar": "Position 1 (bridge humbucker), volume 10, tone 7",
       "live": "As loaded; down-pick hard. CTL1 adds a light X DISTORTION push for the single-note riff fills. Solo: U24-4.",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
+      "source": "tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
       "notes": "Same Rangemaster and Laney rig as War Pigs (confirmed); the title track may be on a Les Paul (one source, disputed). MAXIMUM here (the tone file's other candidate, a higher-gain vintage Marshall) at lower gain than U24-1's BRIT STACK, so the bank offers both Sabbath amp voices: if one is clearly better, copy it to the other. Factory BOOSTER TREBLE BOOST as the Rangemaster. Mid-forward, not scooped.",
       "effects": [
         {
@@ -1302,7 +1302,7 @@
       "guitar": "Position 1, volume 10, tone 8",
       "live": "Solo as loaded, with the ring-modulated copy on as on the record. CTL1 turns the ring modulator off for the dry solo only (Iommi: 'sounds horrible').",
       "memory_level": 100,
-      "source": "knowledge/tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
+      "source": "tones/metal.md#war-pigs-and-paranoid-paranoid-1970---slots-u24-1-war-pigs-u24-2-war-pigs-solo-u24-3-paranoid-u24-4-paranoid-solo",
       "notes": "The original solo is dry on the left and a ring-modulated copy on the right, added by Bain and Allom after the amp (confirmed). One mono chain cannot split them, so RING MODULATOR sits after the amp and EQ with the dry signal kept (DIRECT MIX 100) and the ring-modulated copy mixed lower (EFFECT LEVEL 40): the summed mono of the record. Carrier frequency of the original is unknown: FREQUENCY 50 is a starting point, set it by ear (higher = more metallic). Same Rangemaster and MAXIMUM chain as U24-3, louder by PARAMETRIC EQ LEVEL +3 dB; the ring modulator adds a little level, match it by ear.",
       "effects": [
         {
@@ -1417,7 +1417,7 @@
       "guitar": "Position 1 (bridge humbucker, like Clarke's DiMarzio-loaded Strat), volume 10, tone 10",
       "live": "Riff as loaded. CTL1 adds a mid boost for the solo; rock the real Vox wah in the solo as Clarke did.",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#ace-of-spades-motorhead-1980---slot-u25-1-ace-of-spades",
+      "source": "tones/roots-punk-hardrock.md#ace-of-spades-motorhead-1980---slot-u25-1-ace-of-spades",
       "notes": "Clarke: 70s Strat with a DiMarzio bridge (pickup model disputed), Boss OD-1 (likely), Marshall (1980 model unknown). Factory OVERDRIVE OD-1 into MAXIMUM at medium gain: hard mid-forward crunch, not saturated metal. PARAMETRIC EQ pushes 800 Hz and cuts lows (Lemmy's distorted bass fills them). CTL1 BOOSTER MID BOOST for the solo is a live addition; keep the jump small. Tuning: half step down is claimed by one modeling source only (unknown): play in standard. The opening riff is Lemmy's bass.",
       "effects": [
         {
@@ -1535,7 +1535,7 @@
       "guitar": "Position 2 (humbucker inner coil + middle) for the Mosrite single-coil bite, volume 10; position 1 is thicker than the original",
       "live": "Down-strokes only, as loaded (dry). CTL1 adds a short room (the U87 room mic) if the room is dead.",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#blitzkrieg-bop-ramones-1976---slot-u25-2-blitzkrieg",
+      "source": "tones/roots-punk-hardrock.md#blitzkrieg-bop-ramones-1976---slot-u25-2-blitzkrieg",
       "notes": "Mosrite (model unknown) into a Marshall Super Lead 1959 at full volume (likely), no effects. BRIT STACK at medium-high gain ('distorted but not overly saturated'), bass low, treble up, low cut 125 Hz to keep down-strokes tight. Dry and loud per the proposal; the room reverb on CTL1 stands for the SM57 + U87 at 6 ft miking (confirmed), off by default. Noise suppressor for the single coil.",
       "effects": [
         {
@@ -1625,7 +1625,7 @@
       "guitar": "Position 4 (neck + middle), volume 10, tone 8; pick hard for the grit (alternative: position 1, tone 7)",
       "live": "Rhythm as loaded. CTL1 adds a small clean boost for the intro and solos (amp pushed further into breakup).",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#johnny-b-goode-chuck-berry-1958---slot-u25-3-johnny-b-goode",
+      "source": "tones/roots-punk-hardrock.md#johnny-b-goode-chuck-berry-1958---slot-u25-3-johnny-b-goode",
       "notes": "ES-350T (P-90 or PAF, disputed), amp unknown (a Fender tweed is the usual guess), no effects. TWEED COMBO at the edge of crunch (GAIN 45); PARAMETRIC EQ adds hollow-body low-mids (315 Hz +3) the Strat lacks. Mono Chess room; reverb on the guitar not documented, so only a very small room. The proposal's tiny delay is left out (not documented). CTL1 BOOSTER CLEAN BOOST is a live addition; match the jump by ear. Key of Bb, standard tuning.",
       "effects": [
         {
@@ -1729,7 +1729,7 @@
       "guitar": "Position 4 (neck + middle) or 2 for twang, volume 10, tone 8",
       "live": "Sun slapback as loaded (about 135 ms, one repeat). CTL1 swaps to the slower 7.5 ips slap (266 ms, Blue Moon of Kentucky).",
       "memory_level": 100,
-      "source": "knowledge/tones/roots-punk-hardrock.md#50s-rock-and-roll-scotty-moore-cliff-gallup-slapback---slot-u25-4-50s-rocknroll",
+      "source": "tones/roots-punk-hardrock.md#50s-rock-and-roll-scotty-moore-cliff-gallup-slapback---slot-u25-4-50s-rocknroll",
       "notes": "Moore: 1952 tweed Fender Deluxe (confirmed to May 1955), no pedals; Sun slapback from a second Ampex, one repeat, after the whole mix (confirmed); time disputed: 134-137 ms (15 ips) or about 266 ms (7.5 ips). TWEED COMBO (the only tweed model; it is a Bassman, not a Deluxe) clean to lightly dirty. ANALOG DELAY 135 ms, feedback 0, level 40, darkened for tape. CTL1 turns it off and turns on a factory DELAY at 266 ms (a different effect type, so no duplicate block). SPACE ECHO would be the tape model (factory; not judged clearly better for one clean repeat). Gallup's Gretsch and Bigsby are not reproduced.",
       "effects": [
         {
