@@ -3,27 +3,34 @@
 Usage (from the repository root)::
 
   python tools/gx100_cli.py describe BACKUP.tsl [MEMORY_NUMBER ...]
-  python tools/gx100_cli.py build BACKUP.tsl PRESETS.json OUT.tsl [--mode full|only_new]
+  python tools/gx100_cli.py build BACKUP.tsl PRESETS OUT.tsl [--mode full|only_new]
+  python tools/gx100_cli.py release BACKUP.tsl presets/DATE-NAME
   python tools/gx100_cli.py context SLOT
-  python tools/gx100_cli.py sheet PRESETS.json OUT.md
-  python tools/gx100_cli.py pretty IN.tsl [OUT.tsl] [--open]
-  python tools/gx100_cli.py pretty-all
+  python tools/gx100_cli.py sheet PRESETS OUT.md
+  python tools/gx100_cli.py readable IN.tsl [OUT.tsl] [--open]
+  python tools/gx100_cli.py readable-all
 
 ``describe`` lists memory names, or prints the given memories (1-200) as JSON.
-``build`` writes the presets of PRESETS.json (format in ``docs/building.md``)
-into a validated liveset; slot 200 is always protected, names must match the
+``build`` writes the presets of a presets file or folder (PRESETS, format in ``docs/building.md``)
+into a validated liveset; the library's protected memories are never written, names must match the
 bank map, effects must be verified (or listed in ``allow_unverified``) and the
-rig rules of ``knowledge/rig.json`` are applied. ``context`` prints the tone
+rig rules of the library's rig (``rigs/<date>-<owner>/rig.json``) are applied; the liveset is named after
+OUT.tsl. ``release`` builds a dated library folder of ``presets/``
+(``<date>-<name>``) in full mode into ``out/<date>-<name>/<date>-<name>.tsl``
+with its sheet next to it.
+``context`` prints the tone
 research, rig rules, calibration and effect parameters for one slot. ``sheet``
 writes the preset sheet (matrix, explanations, rig and live use) of a
-PRESETS.json. ``pretty`` writes an
-indented copy (default ``out/<name>.pretty.tsl``); ``pretty-all`` refreshes the
-copies of every .tsl in ``backups/``, ``tests/hardware/`` and ``out/``. Input
-files are never modified.
+presets file or folder. ``readable`` writes an indented copy (default
+``out/readable/<name>.readable.tsl``); ``readable-all`` refreshes the copies of every
+.tsl in ``backups/``, ``tests/hardware/`` and ``out/``. Input files are never
+modified.
 """
 import argparse
+import datetime
 import json
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -34,10 +41,12 @@ import validate_tsl
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "out"
-PRETTY_SUFFIX = ".pretty.tsl"
-PRETTY_SOURCES = ("backups", "tests/hardware", "out")
-PROTECTED_SLOT = 200  # the user's own memory (" RUmine?")
+READABLE_DIR = OUT_DIR / "readable"
+READABLE_SUFFIX = ".readable.tsl"
+READABLE_SOURCES = ("backups", "tests/hardware", "out")
 MAX_PRINTED_WARNINGS = 10
+LIVESET_NAME_LENGTH = 60
+LIBRARY_NAME = re.compile(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+")  # presets/<date>-<name>
 MAX_PRINTED_ERRORS = 30
 
 
@@ -78,7 +87,7 @@ def _check_effects(slot, effects, allowed, rig_rules):
     params = dict(effect.get("params", {}))
     for name, value in rig_rules.get(kind, {}).items():
       if params.setdefault(name, value) != value:
-        raise SystemExit(f"slot {slot}: {kind} {name} must be {value} (knowledge/rig.json)")
+        raise SystemExit(f"slot {slot}: {kind} {name} must be {value} (rig.json of the library's rig)")
     checked.append({**effect, "params": params})
   return checked
 
@@ -118,23 +127,27 @@ def _apply_controls(memory, controls, effects):
       raise ValueError(f"{pedal} {set_functions[pedal]} needs a FOOT VOLUME in the chain")
 
 
-def build_presets(request, memories, bank_map=None, rig_rules=None):
-  """Build the memories described by a PRESETS.json request.
+def build_presets(request, memories, bank_map=None, rig_rules=None, protected=None, base=None):
+  """Build the memories described by a presets file.
 
-  :param request: parsed PRESETS.json (format in ``docs/building.md``).
+  :param request: parsed presets file (format in ``docs/building.md``).
   :param memories: raw memories of the backup (template and defaults).
-  :param bank_map: ``{slot: name}``, default the bank map of ``docs/presets.md``.
-  :param rig_rules: required parameters, default ``knowledge/rig.json``.
+  :param bank_map: ``{slot: name}``, default the bank map of the newest library (``knowledge.library``).
+  :param rig_rules: required parameters, default those of the newest library's rig.
+  :param protected: memories never written, default the newest library's ``Protected memories``.
+  :param base: folder the ``source`` paths are relative to, default the newest library.
   :returns: ``{slot: raw memory}``.
   :raises SystemExit: on a protected, invalid or duplicate slot, a name that
     differs from the bank map, a missing source file, an unverified effect
     not allowed, a rig rule broken, or an invalid preset or controls.
   """
   bank_map = knowledge.load_bank_map() if bank_map is None else bank_map
+  protected = knowledge.protected_slots() if protected is None else protected
   rig_rules = knowledge.load_rig_rules() if rig_rules is None else rig_rules
+  base = base or knowledge.library()
   template = _memory(memories, request["template_memory"])
   library = gx100.TypeLibrary(memories)
-  protected = {PROTECTED_SLOT, *request.get("protected_slots", [])}
+  protected = {*protected, *request.get("protected_slots", [])}
   allowed = set(request.get("allow_unverified", []))
   built = {}
   for preset in request["presets"]:
@@ -150,7 +163,7 @@ def build_presets(request, memories, bank_map=None, rig_rules=None):
     source = preset.get("source")
     if source is None:
       print(f"WARNING slot {slot}: no source (tone file section the preset follows)")
-    elif not (ROOT / source.partition("#")[0]).is_file():
+    elif not (base / source.partition("#")[0]).is_file():
       raise SystemExit(f"slot {slot}: source {source} does not exist")
     effects = _check_effects(slot, preset["effects"], allowed, rig_rules)
     try:
@@ -167,42 +180,58 @@ def build_presets(request, memories, bank_map=None, rig_rules=None):
   return built
 
 
+def _library(path):
+  """Return the library folder holding a presets file or folder.
+
+  :raises SystemExit: if it is not in a library folder.
+  """
+  try:
+    folder = knowledge.library(path)
+    knowledge.rig_folder(folder)
+  except ValueError as error:
+    raise SystemExit(str(error))
+  return folder
+
+
 def load_requests(path):
-  """Return the PRESETS.json requests of a file, or of every ``*.json`` of a folder, sorted.
+  """Return the requests of a presets file, or of every ``*.json`` of a folder, sorted.
 
   :raises SystemExit: if the folder has no JSON file.
   """
   path = pathlib.Path(path)
   files = sorted(path.glob("*.json")) if path.is_dir() else [path]
   if not files:
-    raise SystemExit(f"no PRESETS.json in {path}")
+    raise SystemExit(f"no presets file in {path}")
   return [json.loads(f.read_text(encoding="utf-8")) for f in files]
 
 
 def cmd_build(backup_path, presets_path, out_path, mode):
   """Build presets into a liveset and write it if it validates.
 
-  :param presets_path: a PRESETS.json, or a folder whose JSON files are built together.
+  :param presets_path: a presets file, or a folder whose JSON files are built together.
   :param mode: ``full`` writes the backup with the built slots replaced,
     ``only_new`` writes the built memories only, in slot order.
   :returns: 1 if validation fails (nothing is written), else 0.
-  :raises SystemExit: if two requests build the same slot.
+  :raises SystemExit: if two requests build the same slot, or the presets are not in a library
+    folder (its ``bank-map.md`` names the slots and the rig).
   """
+  folder = _library(presets_path)
+  bank_map = knowledge.load_bank_map(folder / knowledge.BANK_MAP_NAME)
+  protected = knowledge.protected_slots(folder)
+  rig_rules = knowledge.load_rig_rules(knowledge.rig_folder(folder))
   backup = gx100.load_tsl(backup_path)
   memories = backup["data"][0]
   built = {}
   for request in load_requests(presets_path):
-    for slot, raw in build_presets(request, memories).items():
+    for slot, raw in build_presets(request, memories, bank_map, rig_rules, protected, folder).items():
       if slot in built:
-        raise SystemExit(f"slot {slot} is built by two PRESETS files")
+        raise SystemExit(f"slot {slot} is built by two presets files")
       built[slot] = raw
   if mode == "full":
     out = [built.get(number, raw) for number, raw in enumerate(memories, 1)]
-    name = f"{backup['name']}_with_new_presets"[:60]
   else:
     out = [built[slot] for slot in sorted(built)]
-    name = "new_presets"
-  liveset = gx100.new_liveset(name, out, backup)
+  liveset = gx100.new_liveset(pathlib.Path(out_path).stem[:LIVESET_NAME_LENGTH], out, backup)
   errors, warnings = validate_tsl.validate_liveset(liveset)
   for line in warnings[:MAX_PRINTED_WARNINGS]:
     print("WARNING", line)
@@ -215,41 +244,90 @@ def cmd_build(backup_path, presets_path, out_path, mode):
   return 0
 
 
+# ------------------------------------------------------------------- release
+def release_paths(library, out_root=OUT_DIR):
+  """Return the folder, liveset and sheet of a library release, all named after the library folder.
+
+  :param library: a library folder of ``presets/`` named ``<date>-<name>``.
+  :raises SystemExit: if the folder name does not start with an ISO date.
+  """
+  stem = pathlib.Path(library).resolve().name
+  if not LIBRARY_NAME.fullmatch(stem):
+    raise SystemExit(f"library folder {stem!r} must be named <YYYY-MM-DD>-<name>")
+  folder = pathlib.Path(out_root) / stem
+  return folder, folder / f"{stem}.tsl", folder / f"{stem}.md"
+
+
+def _commit(library):
+  """Return the short commit of HEAD, marked when the library has uncommitted changes."""
+  def git(*args):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+  commit = git("rev-parse", "--short", "HEAD") or "unknown"
+  return commit + (" + uncommitted changes" if git("status", "--porcelain", "--", str(library)) else "")
+
+
+def cmd_release(backup_path, library):
+  """Build a whole library folder into a liveset and write its sheet next to it.
+
+  :param library: a folder of presets files in ``presets/``, named ``<date>-<name>``.
+  :returns: the exit status of the build.
+  """
+  folder, tsl_path, md_path = release_paths(library)
+  folder.mkdir(parents=True, exist_ok=True)
+  status = cmd_build(backup_path, library, tsl_path, "full")
+  if status == 0:
+    built = (f"Built {datetime.date.today().isoformat()} from `presets/{folder.name}/` at commit "
+             f"{_commit(library)}.")
+    requests = load_requests(library)
+    md_path.write_text(preset_sheet.render(requests, folder.resolve(), folder.name, built,
+                                           knowledge.library(library)),
+                       encoding="utf-8")
+    print(f"wrote {md_path}")
+  return status
+
+
 # ------------------------------------------------------------------- context
-def cmd_context(slot_text):
-  """Print what a preset build of one slot needs (``knowledge.context``)."""
+def cmd_context(slot_text, library_path=None):
+  """Print what a preset build of one slot needs (``knowledge.context``).
+
+  :param library_path: library folder whose bank map names the slot, default the newest.
+  """
   try:
     slot = knowledge.parse_slot(slot_text)
   except ValueError as error:
     raise SystemExit(str(error))
-  if slot == PROTECTED_SLOT:
-    print(f"slot {slot} is the user's protected memory: never build it")
-  print(knowledge.context(slot), end="")
+  try:
+    if slot in knowledge.protected_slots(knowledge.library(library_path)):
+      print(f"slot {slot} is a protected memory of this library: never build it")
+    print(knowledge.context(slot, library_path), end="")
+  except ValueError as error:
+    raise SystemExit(str(error))
   return 0
 
 
 # --------------------------------------------------------------------- sheet
 def cmd_sheet(presets_path, out_path, title=None):
-  """Write the preset sheet (matrix, explanations, rig and live use) of a PRESETS.json or folder.
+  """Write the preset sheet (matrix, explanations, rig and live use) of a presets file or folder.
 
   :param title: sheet title, default the request's own (single file) or a library title.
   """
   requests = load_requests(presets_path)
   target = pathlib.Path(out_path)
-  target.write_text(preset_sheet.render(requests, target.resolve().parent, title), encoding="utf-8")
+  target.write_text(preset_sheet.render(requests, target.resolve().parent, title,
+                                        library=_library(presets_path)), encoding="utf-8")
   print(f"wrote {target}")
   return 0
 
 
-# -------------------------------------------------------------------- pretty
-def pretty_path(source):
-  """Return the default readable copy of a liveset: ``out/<name>.pretty.tsl``."""
+# -------------------------------------------------------------------- readable
+def readable_path(source):
+  """Return the default readable copy of a liveset: ``out/readable/<name>.readable.tsl``."""
   name = source.name
-  stem = name[:-len(PRETTY_SUFFIX)] if name.endswith(PRETTY_SUFFIX) else source.stem
-  return OUT_DIR / f"{stem}{PRETTY_SUFFIX}"
+  stem = name[:-len(READABLE_SUFFIX)] if name.endswith(READABLE_SUFFIX) else source.stem
+  return READABLE_DIR / f"{stem}{READABLE_SUFFIX}"
 
 
-def write_pretty(source, target):
+def write_readable(source, target):
   """Write the indented copy of ``source`` to ``target``.
 
   :raises SystemExit: if the copy would not parse back to the same data.
@@ -258,22 +336,22 @@ def write_pretty(source, target):
   text = gx100.format_tsl(liveset)
   if json.loads(text) != liveset:
     raise SystemExit(f"formatted text of {source} does not match its data")
-  target.parent.mkdir(exist_ok=True)
+  target.parent.mkdir(parents=True, exist_ok=True)
   target.write_text(text, encoding="utf-8")
   print(f"wrote {target}")
 
 
-def cmd_pretty(in_path, out_path=None, open_editor=False):
+def cmd_readable(in_path, out_path=None, open_editor=False):
   """Write a readable copy of a liveset and optionally open it in VS Code.
 
-  :param out_path: default :func:`pretty_path`.
+  :param out_path: default :func:`readable_path`.
   :param open_editor: open the copy with the ``code`` command.
   """
   source = pathlib.Path(in_path)
-  target = pathlib.Path(out_path) if out_path else pretty_path(source)
+  target = pathlib.Path(out_path) if out_path else readable_path(source)
   if target.resolve() != source.resolve():
-    write_pretty(source, target)
-  elif source.name.endswith(PRETTY_SUFFIX):
+    write_readable(source, target)
+  elif source.name.endswith(READABLE_SUFFIX):
     print(f"{source} is already a readable copy")
   else:
     raise SystemExit("refusing to overwrite the input file")
@@ -282,15 +360,15 @@ def cmd_pretty(in_path, out_path=None, open_editor=False):
   return 0
 
 
-def cmd_pretty_all():
+def cmd_readable_all():
   """Refresh the readable copies that are missing or older than their liveset."""
-  for folder in PRETTY_SOURCES:
-    for source in sorted((ROOT / folder).glob("*.tsl")):
-      if source.name.endswith(PRETTY_SUFFIX):
+  for folder in READABLE_SOURCES:
+    for source in sorted((ROOT / folder).rglob("*.tsl")):
+      if source.name.endswith(READABLE_SUFFIX) or READABLE_DIR in source.parents:
         continue
-      target = pretty_path(source)
+      target = readable_path(source)
       if not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
-        write_pretty(source, target)
+        write_readable(source, target)
   return 0
 
 
@@ -306,20 +384,25 @@ def parse_args(argv):
   describe.add_argument("numbers", nargs="*", type=int, metavar="MEMORY_NUMBER")
   build = commands.add_parser("build", help="build presets into a liveset")
   build.add_argument("backup", metavar="BACKUP.tsl")
-  build.add_argument("presets", metavar="PRESETS.json", help="a file, or a folder of them")
+  build.add_argument("presets", metavar="PRESETS", help="a file, or a folder of them")
   build.add_argument("out", metavar="OUT.tsl")
   build.add_argument("--mode", choices=("full", "only_new"), default="full")
+  release = commands.add_parser("release", help="build a library folder into a dated liveset")
+  release.add_argument("backup", metavar="BACKUP.tsl")
+  release.add_argument("library", metavar="DATE-NAME",
+                       help="a library folder of presets/")
   context = commands.add_parser("context", help="print the knowledge for one slot")
   context.add_argument("slot", metavar="SLOT", help="memory number or label, e.g. 86 or U22-2")
-  sheet = commands.add_parser("sheet", help="write the preset sheet of a PRESETS.json")
-  sheet.add_argument("presets", metavar="PRESETS.json", help="a file, or a folder of them")
+  context.add_argument("--library", help="library folder of presets/, default the newest")
+  sheet = commands.add_parser("sheet", help="write the preset sheet of a presets file")
+  sheet.add_argument("presets", metavar="PRESETS", help="a file, or a folder of them")
   sheet.add_argument("out", metavar="OUT.md")
   sheet.add_argument("--title", help="sheet title")
-  pretty = commands.add_parser("pretty", help="write a readable copy")
-  pretty.add_argument("input", metavar="IN.tsl")
-  pretty.add_argument("output", nargs="?", metavar="OUT.tsl")
-  pretty.add_argument("--open", action="store_true", help="open the copy in VS Code")
-  commands.add_parser("pretty-all", help="refresh readable copies")
+  readable = commands.add_parser("readable", help="write a readable copy")
+  readable.add_argument("input", metavar="IN.tsl")
+  readable.add_argument("output", nargs="?", metavar="OUT.tsl")
+  readable.add_argument("--open", action="store_true", help="open the copy in VS Code")
+  commands.add_parser("readable-all", help="refresh readable copies")
   return parser.parse_args(argv)
 
 
@@ -330,13 +413,15 @@ def main(argv):
     return cmd_describe(args.backup, args.numbers)
   if args.command == "build":
     return cmd_build(args.backup, args.presets, args.out, args.mode)
+  if args.command == "release":
+    return cmd_release(args.backup, args.library)
   if args.command == "context":
-    return cmd_context(args.slot)
+    return cmd_context(args.slot, args.library)
   if args.command == "sheet":
     return cmd_sheet(args.presets, args.out, args.title)
-  if args.command == "pretty":
-    return cmd_pretty(args.input, args.output, args.open)
-  return cmd_pretty_all()
+  if args.command == "readable":
+    return cmd_readable(args.input, args.output, args.open)
+  return cmd_readable_all()
 
 
 if __name__ == "__main__":
