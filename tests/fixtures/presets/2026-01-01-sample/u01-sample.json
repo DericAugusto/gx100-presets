@@ -1,0 +1,7 @@
+{
+  "template_memory": 1,
+  "presets": [
+    {"slot": 2, "name": "SAMPLE RIFF", "source": "tones/sample.md",
+     "effects": [{"type": "AIRD PREAMP", "params": {"TYPE": "BRIT STACK", "GAIN": 50}}]}
+  ]
+}

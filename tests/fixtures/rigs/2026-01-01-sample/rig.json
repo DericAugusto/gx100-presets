@@ -1,0 +1,6 @@
+{
+  "description": "Sample rig of the tests: a GX-100 into a power amp and cabinet.",
+  "required_params": {"AIRD PREAMP": {"SP TYPE": "OFF"}},
+  "sheet_setup": ["Sample connection line."],
+  "sheet_controls": ["Sample control line."]
+}

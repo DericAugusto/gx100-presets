@@ -20,10 +20,11 @@ import make_spec  # noqa: E402
 import validate_tsl  # noqa: E402
 
 HARDWARE = ROOT / "tests" / "hardware"
-CLAUDE_TEST = HARDWARE / "claude_test.tsl"
+IMPORT_TEST = HARDWARE / "import_test.tsl"
 BACKUP = ROOT / "backups" / "GX-100_backup.tsl"
+SAMPLE_LIBRARY = ROOT / "tests" / "fixtures" / "presets" / "2026-01-01-sample"
+SAMPLE_RIG = ROOT / "tests" / "fixtures" / "rigs" / "2026-01-01-sample"
 FACTORY_MEMORIES = 100
-UNRESEARCHED_SLOTS = {"U02-4", "U50-1", "U50-2", "U50-3", "U50-4"}  # undefined, tests, the user's own
 SAMPLE_EFFECTS = [
   {"type": "COMPRESSOR", "params": {"SUSTAIN": 40}},
   {"type": "AIRD PREAMP", "params": {"TYPE": "DIAMOND AMP", "GAIN": 40}},
@@ -32,8 +33,8 @@ SAMPLE_EFFECTS = [
 
 
 def load_test_memories():
-  """Return the raw memories of ``tests/hardware/claude_test.tsl``."""
-  return gx100.load_tsl(CLAUDE_TEST)["data"][0]
+  """Return the raw memories of ``tests/hardware/import_test.tsl``."""
+  return gx100.load_tsl(IMPORT_TEST)["data"][0]
 
 
 def slot_value(item, effect, slot_name):
@@ -109,16 +110,18 @@ class SpecTest(unittest.TestCase):
       errors, _ = validate_tsl.validate_memory(raw, f"memory {number}")
       self.assertEqual(errors, [])
 
-  def test_bank_map(self):
-    """The bank map in docs/presets.md has 50 ordered banks of 4 valid, unique names."""
-    names = knowledge.load_bank_map()
-    self.assertEqual(sorted(names), list(range(1, gx100.MAX_MEMORIES + 1)))
-    self.assertEqual(len(set(names.values())), gx100.MAX_MEMORIES)
-    for name in names.values():
-      self.assertTrue(name.strip(), "empty name")
-      self.assertLessEqual(len(name), gx100.NAME_LENGTH, name)
-      self.assertTrue(name.isascii(), name)
-    self.assertEqual(names[gx100_cli.PROTECTED_SLOT], " RUmine?")
+  def test_bank_maps(self):
+    """Every library of presets/ names 200 slots with valid, unique names; its protected memories exist."""
+    for folder in knowledge.libraries():
+      with self.subTest(library=folder.name):
+        names = knowledge.load_bank_map(folder / knowledge.BANK_MAP_NAME)
+        self.assertEqual(sorted(names), list(range(1, gx100.MAX_MEMORIES + 1)))
+        self.assertEqual(len(set(names.values())), gx100.MAX_MEMORIES)
+        for name in names.values():
+          self.assertTrue(name.strip(), "empty name")
+          self.assertLessEqual(len(name), gx100.NAME_LENGTH, name)
+          self.assertTrue(name.isascii(), name)
+        self.assertLessEqual(knowledge.protected_slots(folder), set(names))
 
 
 class KnowledgeTest(unittest.TestCase):
@@ -134,18 +137,42 @@ class KnowledgeTest(unittest.TestCase):
       with self.subTest(text=text), self.assertRaises(ValueError):
         knowledge.parse_slot(text)
 
+  def test_library_folders(self):
+    """The newest library is found, a file finds its library, a folder without a bank map is refused."""
+    self.assertEqual(knowledge.library(), knowledge.libraries()[-1])
+    self.assertEqual(knowledge.library(SAMPLE_LIBRARY / "u01-sample.json"), SAMPLE_LIBRARY)
+    with self.assertRaises(ValueError):
+      knowledge.library(ROOT / "docs")
+
+  def test_library_settings(self):
+    """A library declares its rig, tone research, slots without research and protected memories."""
+    self.assertEqual(knowledge.rig_folder(SAMPLE_LIBRARY), SAMPLE_RIG)
+    self.assertEqual([p.name for p in knowledge.research_files(SAMPLE_LIBRARY)], ["sample.md"])
+    self.assertEqual(knowledge.unresearched_slots(SAMPLE_LIBRARY), {1, 4})
+    self.assertEqual(knowledge.protected_slots(SAMPLE_LIBRARY), {4})
+
   def test_every_slot_has_tone_research(self):
-    """Every named slot is cited by a section of knowledge/tones/."""
-    missing = set(knowledge.load_bank_map()) - set(knowledge.tone_sections())
-    self.assertEqual({knowledge.slot_label(slot) for slot in missing}, UNRESEARCHED_SLOTS)
+    """In every library, each slot is cited by its tone research, except those it lists."""
+    for folder in [SAMPLE_LIBRARY, *knowledge.libraries()]:
+      with self.subTest(library=folder.name):
+        names = knowledge.load_bank_map(folder / knowledge.BANK_MAP_NAME)
+        missing = set(names) - set(knowledge.tone_sections(knowledge.research_files(folder)))
+        self.assertEqual(missing, knowledge.unresearched_slots(folder))
+
+  def test_every_library_names_a_rig(self):
+    """Every library of presets/ links an existing rig of rigs/."""
+    for folder in knowledge.libraries():
+      with self.subTest(library=folder.name):
+        self.assertIn(knowledge.rig_folder(folder), knowledge.rigs())
 
   def test_rig_rules_fit_spec(self):
-    """Every rig rule names a real effect parameter and option."""
-    for effect, params in knowledge.load_rig_rules().items():
-      for name, value in params.items():
-        with self.subTest(effect=effect, param=name):
-          self.assertIn(name, gx100.EFFECTS[effect]["slots"])
-          gx100.raw_for(effect, name, value)
+    """Every rig rule of every rig names a real effect parameter and option."""
+    for rig in [SAMPLE_RIG, *knowledge.rigs()]:
+      for effect, params in knowledge.load_rig_rules(rig).items():
+        for name, value in params.items():
+          with self.subTest(rig=rig.name, effect=effect, param=name):
+            self.assertIn(name, gx100.EFFECTS[effect]["slots"])
+            gx100.raw_for(effect, name, value)
 
   def test_effects_named_prefers_longer_names(self):
     """``X DISTORTION`` is not also reported as ``DISTORTION``."""
@@ -153,14 +180,17 @@ class KnowledgeTest(unittest.TestCase):
                           ["X DISTORTION", "REVERB"])
 
   def test_context(self):
-    """The context of a slot has its name, tone section, rig rules and effects."""
-    text = knowledge.context(86)
-    for part in ("U22-2", "PUPPETS RHYTHM", "metal.md", "SP TYPE OFF", "AIRD PREAMP [verified]"):
+    """The context of a slot has its name, tone section, rig rules, corrections and effects."""
+    text = knowledge.context(2, SAMPLE_LIBRARY)
+    for part in ("U01-2", "SAMPLE RIFF", "tests/fixtures/presets/2026-01-01-sample/tones/sample.md",
+                 "tests/fixtures/rigs/2026-01-01-sample/rig.json", "SP TYPE OFF",
+                 "Sample global rule", "GAIN 60 -> 50", "AIRD PREAMP [verified]"):
       self.assertIn(part, text)
+    self.assertNotIn("STYLE CLEAN: LEVEL", text)  # another bank's correction
 
   def test_context_has_file_level_rig_sections(self):
     """A slot's context holds its file's rig by era and rig hints, once, with their effects."""
-    text = knowledge.context(knowledge.parse_slot("U01-2"))
+    text = knowledge.context(knowledge.parse_slot("U01-2"), SAMPLE_LIBRARY)
     self.assertEqual(text.count("## For our rig (proposal, not verified)"), 1)
     self.assertEqual(text.count("## Rig by era"), 1)
     self.assertIn("BRIT STACK gain HIGH", text)
@@ -307,7 +337,7 @@ class ValidateTest(unittest.TestCase):
   """Detection of invalid livesets."""
 
   def setUp(self):
-    self.liveset = gx100.load_tsl(CLAUDE_TEST)
+    self.liveset = gx100.load_tsl(IMPORT_TEST)
     self.memory = gx100.Memory(self.liveset["data"][0][0])
 
   def test_hardware_files_validate(self):
@@ -362,7 +392,7 @@ class ValidateTest(unittest.TestCase):
 
 
 class BuildPresetsTest(unittest.TestCase):
-  """The ``build`` command's handling of a PRESETS.json request."""
+  """The ``build`` command's handling of a presets file request."""
 
   BANK_MAP = {31: "CNUMB VERSE", 32: "CNUMB SOLO", 200: " RUmine?"}
   RIG_RULES = {"AIRD PREAMP": {"SP TYPE": "OFF"}}
@@ -373,11 +403,12 @@ class BuildPresetsTest(unittest.TestCase):
   def build(self, slot, name="CNUMB VERSE", effects=SAMPLE_EFFECTS, controls=None, **request):
     """Run the build of one preset."""
     preset = {"slot": slot, "name": name, "effects": effects,
-              "source": "knowledge/tones/pink-floyd.md"}
+              "source": "tones/sample.md"}
     if controls is not None:
       preset["controls"] = controls
     request = {"template_memory": 1, "presets": [preset], **request}
-    return gx100_cli.build_presets(request, self.memories, self.BANK_MAP, self.RIG_RULES)
+    return gx100_cli.build_presets(request, self.memories, self.BANK_MAP, self.RIG_RULES, {200},
+                                   SAMPLE_LIBRARY)
 
   def test_builds_slot_and_clears_assigns(self):
     """The preset lands in its slot with all assigns off."""
@@ -386,10 +417,10 @@ class BuildPresetsTest(unittest.TestCase):
     assign_switches = {memory.block(f"assign({i})")[0] for i in range(1, gx100.ASSIGN_COUNT + 1)}
     self.assertEqual(assign_switches, {0})
 
-  def test_slot_200_is_always_protected(self):
-    """Slot 200 is refused even when ``protected_slots`` omits it."""
+  def test_library_protected_memory_is_refused(self):
+    """A memory the library protects is refused even when the presets file omits it."""
     with self.assertRaises(SystemExit):
-      self.build(gx100_cli.PROTECTED_SLOT, " RUmine?", protected_slots=[])
+      self.build(200, " RUmine?", protected_slots=[])
 
   def test_protected_and_invalid_slots(self):
     """Listed protected slots and slots outside 1-200 are refused."""
@@ -405,9 +436,10 @@ class BuildPresetsTest(unittest.TestCase):
   def test_missing_source_file(self):
     """A source that does not exist is refused."""
     request = {"template_memory": 1, "presets": [
-      {"slot": 31, "name": "CNUMB VERSE", "effects": SAMPLE_EFFECTS, "source": "knowledge/tones/x.md#y"}]}
+      {"slot": 31, "name": "CNUMB VERSE", "effects": SAMPLE_EFFECTS, "source": "tones/x.md#y"}]}
     with self.assertRaisesRegex(SystemExit, "source"):
-      gx100_cli.build_presets(request, self.memories, self.BANK_MAP, self.RIG_RULES)
+      gx100_cli.build_presets(request, self.memories, self.BANK_MAP, self.RIG_RULES, {200},
+                              SAMPLE_LIBRARY)
 
   def test_unverified_effect_needs_allowance(self):
     """An effect without verified status needs ``allow_unverified``."""
@@ -467,20 +499,36 @@ class BuildPresetsTest(unittest.TestCase):
 
 
 class PresetSheetTest(unittest.TestCase):
-  """The preset sheet generated from a PRESETS.json."""
+  """The preset sheet generated from a presets file."""
 
   def test_sheet_has_matrix_and_presets(self):
     """The sheet lists every preset in the matrix and in its own section with its settings."""
     request = {"title": "Bank X", "presets": [{
       "slot": 31, "name": "CNUMB VERSE", "song": "Comfortably Numb verse",
-      "source": "knowledge/tones/pink-floyd.md", "effects": [
+      "source": "tones/sample.md#sample-song", "effects": [
         {"type": "X DISTORTION", "on": False, "params": {"TONE": -5}}, *SAMPLE_EFFECTS],
       "controls": {"exp1": "FOOT VOL", "switches": [{"source": "CTL1", "toggle": "X DISTORTION"}]}}]}
-    text = preset_sheet.render(request, ROOT / "out" / "x")
+    text = preset_sheet.render(request, ROOT / "out" / "x", library=SAMPLE_LIBRARY)
     for part in ("# Bank X", "| U08-3 | CNUMB VERSE | Comfortably Numb verse",
                  "(X DISTORTION) > COMPRESSOR", "## U08-3 CNUMB VERSE", "TONE -5",
-                 "](../../knowledge/tones/pink-floyd.md)", "CTL1 toggles X DISTORTION"):
+                 "](../../tests/fixtures/presets/2026-01-01-sample/tones/sample.md)",
+                 "Sample connection line.", "Sample control line.", "CTL1 toggles X DISTORTION"):
       self.assertIn(part, text)
+
+  def test_built_line_under_title(self):
+    """A release sheet says when and from what it was built, right under the title."""
+    request = {"presets": [{"slot": 1, "name": "ZEP RIFF HEAVY", "effects": SAMPLE_EFFECTS}]}
+    text = preset_sheet.render(request, ROOT / "out", "lib 2026-12-06", "Built 2026-12-06.",
+                               SAMPLE_LIBRARY)
+    self.assertTrue(text.startswith("# lib 2026-12-06\n\nBuilt 2026-12-06.\n"))
+
+  def test_release_paths_are_dated(self):
+    """A release takes the dated name of its library folder: folder, liveset and sheet."""
+    folder, tsl, md = gx100_cli.release_paths(SAMPLE_LIBRARY, "/x")
+    self.assertEqual(folder, pathlib.Path("/x/2026-01-01-sample"))
+    self.assertEqual((tsl.name, md.name), ("2026-01-01-sample.tsl", "2026-01-01-sample.md"))
+    with self.assertRaises(SystemExit):
+      gx100_cli.release_paths("presets/rock-br-fr-tones", "/x")
 
   def test_unheard_effects_listed_with_slots(self):
     """Effects never heard on the pedal are listed with their slots; hardware-tested ones are not."""
